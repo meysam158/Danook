@@ -1,6 +1,7 @@
 package com.example.util
 
 import java.text.SimpleDateFormat
+import java.util.Calendar
 import java.util.Date
 import java.util.Locale
 import kotlin.random.Random
@@ -106,3 +107,34 @@ fun generateParentalGateQuestion(): ParentalGateQuestion {
     val options = (wrongs + answer).shuffled()
     return ParentalGateQuestion(prompt, answer, options)
 }
+
+/**
+ * Returns the streak after an activity on [today].
+ * A missed calendar day resets the streak instead of extending it forever.
+ */
+fun calculateNextStreak(
+    currentStreak: Int,
+    lastActiveDay: String,
+    today: String = currentDayKey()
+): Int {
+    if (lastActiveDay == today) return currentStreak.coerceAtLeast(1)
+
+    val formatter = SimpleDateFormat("yyyy-MM-dd", Locale.US).apply {
+        isLenient = false
+    }
+    val todayDate = runCatching { formatter.parse(today) }.getOrNull() ?: return 1
+    val yesterdayKey = Calendar.getInstance().apply {
+        time = todayDate
+        add(Calendar.DAY_OF_YEAR, -1)
+    }.let { formatter.format(it.time) }
+
+    return if (lastActiveDay == yesterdayKey) currentStreak.coerceAtLeast(1) + 1 else 1
+}
+
+/**
+ * Coins are granted only on the first successful completion of a level.
+ * Replaying a level cannot be used to farm unlimited coins.
+ */
+fun completionCoinReward(alreadyCompleted: Boolean, rewardCoins: Int): Int =
+    if (alreadyCompleted) 0 else rewardCoins.coerceAtLeast(0)
+
