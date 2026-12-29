@@ -11,6 +11,8 @@ import com.example.data.db.RoomItemPurchaseEntity
 import com.example.data.model.DanookCatalog
 import com.example.data.model.GradeCurriculum
 import com.example.util.currentDayKey
+import com.example.util.calculateNextStreak
+import com.example.util.completionCoinReward
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.first
 import kotlinx.serialization.json.Json
@@ -82,6 +84,8 @@ class DanookRepository(
         ensureDailyMissions(profileId)
     }
 
+    suspend fun getProfileOnce(profileId: Long): ChildProfileEntity? = dao.getProfileOnce(profileId)
+
     suspend fun updateProfile(profile: ChildProfileEntity) {
         dao.updateProfile(profile)
     }
@@ -144,15 +148,15 @@ class DanookRepository(
                 subjectId = subjectId,
                 grade = grade,
                 stars = bestStars,
-                bestScorePercent = bestScore,
+                bestScorePercent = bestScore.coerceIn(0, 100),
                 completedCount = (prev?.completedCount ?: 0) + 1
             )
         )
 
         val profile = dao.getProfileOnce(profileId) ?: return
         val today = currentDayKey()
-        val newStreak = if (profile.lastActiveDay == today) profile.currentStreak else profile.currentStreak + 1
-        val newCoins = profile.coins + rewardCoins
+        val newStreak = calculateNextStreak(profile.currentStreak, profile.lastActiveDay, today)
+        val newCoins = profile.coins + completionCoinReward(prev != null, rewardCoins)
         val newTotalStars = profile.totalStars + starDiff
 
         dao.updateProfile(
