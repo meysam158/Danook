@@ -37,6 +37,7 @@ Static review of the Android project, Gradle configuration, Room persistence, cu
 ### Product and quality risks
 
 - The parental gate is a simple arithmetic question, not strong authentication. It is a friction layer, not a security boundary. Do not rely on it to protect sensitive operations without server/store-side purchase validation.
+- Parent area currently supports adding and switching child profiles but does not expose a profile/data deletion action. Add a clearly confirmed parent-only delete flow before release. Because automatic backup is disabled, uninstalling the app also removes locally stored progress; explain this clearly to parents or design a privacy-conscious export/restore path.
 - Room schema export is disabled and no migration path is currently defined. Before changing the schema, add explicit Room migrations and enable schema export/version control.
 - The session timer currently increments in the ViewModel while it exists, including periods when the app may be backgrounded. If the intended feature is actual foreground screen-time control, tie accounting to app foreground lifecycle and persist daily usage.
 - Add broader automated tests for repository reward transactions, multiple profiles, daily missions, VIP gating, curriculum parsing, and every mini-game's win conditions.
