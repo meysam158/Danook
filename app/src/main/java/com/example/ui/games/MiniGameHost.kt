@@ -33,7 +33,8 @@ enum class MiniGameType(val wireName: String) {
     BALLOON_POP("balloon_pop"),
     SHOP_ADDITION("danook_shop"),
     LAB_SIM("lab_sim"),
-    TIMELINE_MAP("timeline_map");
+    TIMELINE_MAP("timeline_map"),
+    UNSUPPORTED("unsupported");
 
     companion object {
         fun fromConfigType(raw: String): MiniGameType = when (raw.lowercase()) {
@@ -50,7 +51,7 @@ enum class MiniGameType(val wireName: String) {
             "danook_shop", "shop_addition" -> SHOP_ADDITION
             "lab_sim" -> LAB_SIM
             "timeline_map" -> TIMELINE_MAP
-            else -> TAP_PICTURE
+            else -> UNSUPPORTED
         }
     }
 }
@@ -79,6 +80,10 @@ fun MiniGameHost(
         MiniGameType.TIMELINE_MAP -> ComingSoonAdvancedModule(
             title = "نقشه جغرافیا و خط زمان (به‌زودی)",
             description = config.instruction.ifBlank { "این ماژول تعاملی برای پایه‌های چهارم تا ششم در نسخه بعدی فعال می‌شود." }
+        )
+        MiniGameType.UNSUPPORTED -> ComingSoonAdvancedModule(
+            title = "این بازی هنوز پشتیبانی نمی‌شود",
+            description = config.instruction.ifBlank { "این فعالیت پس از پیاده‌سازی و آزمون در نسخه بعدی فعال می‌شود." }
         )
     }
 }
