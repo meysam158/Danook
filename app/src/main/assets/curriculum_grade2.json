@@ -14,9 +14,9 @@
       "sourceRef": "کتاب رسمی فارسی دوم، کد 203، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
       "units": [
         {
-          "id": "farsi_g2_unit1",
+          "id": "farsi_g2_ch1",
           "unitNumber": 1,
-          "title": "فارسی دوم | بخش 1",
+          "title": "فصل ۱: نهادها",
           "isFree": true,
           "isPlayable": true,
           "status": "needs_review",
@@ -249,7 +249,18 @@
                   }
                 ]
               }
-            },
+            }
+          ]
+        },
+        {
+          "id": "farsi_g2_ch2",
+          "unitNumber": 2,
+          "title": "فصل ۲: بهداشت",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "کتاب رسمی فارسی دوم، کد 203، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
+          "levels": [
             {
               "id": "farsi_g2_l3",
               "levelNumber": 3,
@@ -363,18 +374,7 @@
                   }
                 ]
               }
-            }
-          ]
-        },
-        {
-          "id": "farsi_g2_unit2",
-          "unitNumber": 2,
-          "title": "فارسی دوم | بخش 2",
-          "isFree": true,
-          "isPlayable": true,
-          "status": "needs_review",
-          "sourceRef": "کتاب رسمی فارسی دوم، کد 203، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
-          "levels": [
+            },
             {
               "id": "farsi_g2_l4",
               "levelNumber": 4,
@@ -488,7 +488,18 @@
                   }
                 ]
               }
-            },
+            }
+          ]
+        },
+        {
+          "id": "farsi_g2_ch3",
+          "unitNumber": 3,
+          "title": "فصل ۳: اخلاق فردی و اجتماعی",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "کتاب رسمی فارسی دوم، کد 203، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
+          "levels": [
             {
               "id": "farsi_g2_l5",
               "levelNumber": 5,
@@ -716,18 +727,7 @@
                   }
                 ]
               }
-            }
-          ]
-        },
-        {
-          "id": "farsi_g2_unit3",
-          "unitNumber": 3,
-          "title": "فارسی دوم | بخش 3",
-          "isFree": true,
-          "isPlayable": true,
-          "status": "needs_review",
-          "sourceRef": "کتاب رسمی فارسی دوم، کد 203، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
-          "levels": [
+            },
             {
               "id": "farsi_g2_l7",
               "levelNumber": 7,
@@ -955,7 +955,18 @@
                   }
                 ]
               }
-            },
+            }
+          ]
+        },
+        {
+          "id": "farsi_g2_ch4",
+          "unitNumber": 4,
+          "title": "فصل ۴: راه زندگی",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "کتاب رسمی فارسی دوم، کد 203، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
+          "levels": [
             {
               "id": "farsi_g2_l9",
               "levelNumber": 9,
@@ -1073,9 +1084,9 @@
           ]
         },
         {
-          "id": "farsi_g2_unit4",
-          "unitNumber": 4,
-          "title": "فارسی دوم | بخش 4",
+          "id": "farsi_g2_ch5",
+          "unitNumber": 5,
+          "title": "فصل ۵: هنر و ادب",
           "isFree": true,
           "isPlayable": true,
           "status": "needs_review",
@@ -1426,9 +1437,9 @@
           ]
         },
         {
-          "id": "farsi_g2_unit5",
-          "unitNumber": 5,
-          "title": "فارسی دوم | بخش 5",
+          "id": "farsi_g2_ch6",
+          "unitNumber": 6,
+          "title": "فصل ۶: ایران من",
           "isFree": true,
           "isPlayable": true,
           "status": "needs_review",
@@ -1779,9 +1790,9 @@
           ]
         },
         {
-          "id": "farsi_g2_unit6",
-          "unitNumber": 6,
-          "title": "فارسی دوم | بخش 6",
+          "id": "farsi_g2_ch7",
+          "unitNumber": 7,
+          "title": "فصل ۷: طبیعت",
           "isFree": true,
           "isPlayable": true,
           "status": "needs_review",
@@ -2030,9 +2041,9 @@
       "sourceRef": "کتاب رسمی نگارش فارسی دوم، کد 204، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
       "units": [
         {
-          "id": "writing_g2_unit1",
+          "id": "writing_g2_ch1",
           "unitNumber": 1,
-          "title": "نگارش فارسی دوم | بخش 1",
+          "title": "فصل ۱: نهادها",
           "isFree": true,
           "isPlayable": true,
           "status": "needs_review",
@@ -2265,7 +2276,18 @@
                   }
                 ]
               }
-            },
+            }
+          ]
+        },
+        {
+          "id": "writing_g2_ch2",
+          "unitNumber": 2,
+          "title": "فصل ۲: بهداشت",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "کتاب رسمی نگارش فارسی دوم، کد 204، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
+          "levels": [
             {
               "id": "writing_g2_l3",
               "levelNumber": 3,
@@ -2379,18 +2401,7 @@
                   }
                 ]
               }
-            }
-          ]
-        },
-        {
-          "id": "writing_g2_unit2",
-          "unitNumber": 2,
-          "title": "نگارش فارسی دوم | بخش 2",
-          "isFree": true,
-          "isPlayable": true,
-          "status": "needs_review",
-          "sourceRef": "کتاب رسمی نگارش فارسی دوم، کد 204، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
-          "levels": [
+            },
             {
               "id": "writing_g2_l4",
               "levelNumber": 4,
@@ -2504,7 +2515,18 @@
                   }
                 ]
               }
-            },
+            }
+          ]
+        },
+        {
+          "id": "writing_g2_ch3",
+          "unitNumber": 3,
+          "title": "فصل ۳: اخلاق فردی و اجتماعی",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "کتاب رسمی نگارش فارسی دوم، کد 204، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
+          "levels": [
             {
               "id": "writing_g2_l5",
               "levelNumber": 5,
@@ -2732,18 +2754,7 @@
                   }
                 ]
               }
-            }
-          ]
-        },
-        {
-          "id": "writing_g2_unit3",
-          "unitNumber": 3,
-          "title": "نگارش فارسی دوم | بخش 3",
-          "isFree": true,
-          "isPlayable": true,
-          "status": "needs_review",
-          "sourceRef": "کتاب رسمی نگارش فارسی دوم، کد 204، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
-          "levels": [
+            },
             {
               "id": "writing_g2_l7",
               "levelNumber": 7,
@@ -2971,7 +2982,18 @@
                   }
                 ]
               }
-            },
+            }
+          ]
+        },
+        {
+          "id": "writing_g2_ch4",
+          "unitNumber": 4,
+          "title": "فصل ۴: راه زندگی",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "کتاب رسمی نگارش فارسی دوم، کد 204، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
+          "levels": [
             {
               "id": "writing_g2_l9",
               "levelNumber": 9,
@@ -3089,9 +3111,9 @@
           ]
         },
         {
-          "id": "writing_g2_unit4",
-          "unitNumber": 4,
-          "title": "نگارش فارسی دوم | بخش 4",
+          "id": "writing_g2_ch5",
+          "unitNumber": 5,
+          "title": "فصل ۵: هنر و ادب",
           "isFree": true,
           "isPlayable": true,
           "status": "needs_review",
@@ -3442,9 +3464,9 @@
           ]
         },
         {
-          "id": "writing_g2_unit5",
-          "unitNumber": 5,
-          "title": "نگارش فارسی دوم | بخش 5",
+          "id": "writing_g2_ch6",
+          "unitNumber": 6,
+          "title": "فصل ۶: ایران من",
           "isFree": true,
           "isPlayable": true,
           "status": "needs_review",
@@ -3795,9 +3817,9 @@
           ]
         },
         {
-          "id": "writing_g2_unit6",
-          "unitNumber": 6,
-          "title": "نگارش فارسی دوم | بخش 6",
+          "id": "writing_g2_ch7",
+          "unitNumber": 7,
+          "title": "فصل ۷: طبیعت",
           "isFree": true,
           "isPlayable": true,
           "status": "needs_review",
