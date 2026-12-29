@@ -1836,27 +1836,27 @@
       "iconMediaId": "globe",
       "colorKey": "green",
       "status": "needs_review",
-      "sourceRef": "کتاب رسمی مطالعات اجتماعی سوم، کد 307، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
+      "sourceRef": "کتاب رسمی مطالعات اجتماعی سوم، کد C307، سال تحصیلی ۱۴۰۵–۱۴۰۶؛ تمرین‌ها تألیفی و نیازمند تطبیق نهایی",
       "units": [
         {
-          "id": "social_g3_u1",
+          "id": "social_g3_ch1",
           "unitNumber": 1,
-          "title": "مطالعات اجتماعی | آموزش و تمرین",
+          "title": "فصل ۱: من بزرگ‌تر می‌شوم",
           "isFree": true,
           "isPlayable": true,
           "status": "needs_review",
-          "sourceRef": "تألیف اختصاصی دانوک",
+          "sourceRef": "کتاب رسمی مطالعات اجتماعی سوم، کد C307، سال ۱۴۰۵–۱۴۰۶",
           "levels": [
             {
               "id": "social_g3_l1",
               "levelNumber": 1,
-              "title": "نقشه و نشانه‌ها",
-              "learningGoal": "خواندن نشانه‌های نقشه",
+              "title": "آمدم به دنیا",
+              "learningGoal": "شناخت رویدادهای مهم زندگی و گذر زمان",
               "isPlayable": true,
               "status": "needs_review",
-              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "sourceRef": "کتاب رسمی مطالعات اجتماعی سوم، کد C307، سال ۱۴۰۵–۱۴۰۶؛ تمرین تعاملی دانوک تألیفی",
               "rewardCoins": 25,
-              "explanation": "در نقشه‌های معمول، رنگ آبی برای رودها و پهنه‌های آبی به‌کار می‌رود.",
+              "explanation": "عکس و خاطره به یادآوری رویدادهای زندگی کمک می‌کند.",
               "mediaIds": [
                 "book",
                 "star",
@@ -1866,39 +1866,39 @@
               "storySlides": [
                 {
                   "id": "story1",
-                  "text": "در این درس با «نقشه و نشانه‌ها» آشنا می‌شویم. با دقت نگاه کن و با دانوک تمرین کن!",
+                  "text": "در این درس با «آمدم به دنیا» آشنا می‌شویم.",
                   "audioId": "",
                   "mediaId": "book",
                   "mood": "HAPPY"
                 },
                 {
                   "id": "story2",
-                  "text": "در نقشه‌های معمول، رنگ آبی برای رودها و پهنه‌های آبی به‌کار می‌رود.",
+                  "text": "عکس و خاطره به یادآوری رویدادهای زندگی کمک می‌کند.",
                   "audioId": "",
                   "mediaId": "star",
                   "mood": "THINKING"
                 }
               ],
               "teachingCard": {
-                "title": "نقشه و نشانه‌ها",
-                "subtitle": "خواندن نشانه‌های نقشه",
+                "title": "آمدم به دنیا",
+                "subtitle": "شناخت رویدادهای مهم زندگی و گذر زمان",
                 "audioId": "",
                 "items": [
                   {
-                    "label": "نقشه و نشانه‌ها",
-                    "subLabel": "خواندن نشانه‌های نقشه",
+                    "label": "آمدم به دنیا",
+                    "subLabel": "شناخت رویدادهای مهم زندگی و گذر زمان",
                     "mediaId": "book",
                     "audioId": ""
                   },
                   {
                     "label": "نکته مهم",
-                    "subLabel": "در نقشه‌های معمول، رنگ آبی برای رودها و پهنه‌های آبی به‌کار می‌رود.",
+                    "subLabel": "عکس و خاطره به یادآوری رویدادهای زندگی کمک می‌کند.",
                     "mediaId": "star",
                     "audioId": ""
                   },
                   {
                     "label": "تمرین",
-                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "subLabel": "پاسخ درست را انتخاب کن.",
                     "mediaId": "number_3",
                     "audioId": ""
                   }
@@ -1908,25 +1908,25 @@
                 {
                   "id": "social_g3_l1_practice",
                   "type": "tap_correct",
-                  "instruction": "علامت آبی روی بسیاری از نقشه‌ها معمولاً چه چیزی را نشان می‌دهد؟",
-                  "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                  "instruction": "برای شناخت رویدادهای گذشته زندگی خود چه چیزی کمک می‌کند؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
                   "audioId": "",
                   "options": [
                     {
                       "id": "correct",
-                      "label": "آب‌ها",
+                      "label": "عکس‌ها و خاطره‌های خانواده",
                       "mediaId": "star",
                       "isCorrect": true
                     },
                     {
                       "id": "wrong1",
-                      "label": "کوه‌ها",
+                      "label": "حدس‌های بی‌دلیل",
                       "mediaId": "book",
                       "isCorrect": false
                     },
                     {
                       "id": "wrong2",
-                      "label": "جاده‌ها",
+                      "label": "داستان‌های نامرتبط",
                       "mediaId": "tree",
                       "isCorrect": false
                     }
@@ -1936,25 +1936,25 @@
               "finalChallenge": {
                 "id": "social_g3_l1_final",
                 "type": "tap_correct",
-                "instruction": "چالش پایانی: علامت آبی روی بسیاری از نقشه‌ها معمولاً چه چیزی را نشان می‌دهد؟",
-                "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                "instruction": "چالش پایانی: برای شناخت رویدادهای گذشته زندگی خود چه چیزی کمک می‌کند؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
                 "audioId": "",
                 "options": [
                   {
                     "id": "correct",
-                    "label": "آب‌ها",
+                    "label": "عکس‌ها و خاطره‌های خانواده",
                     "mediaId": "star",
                     "isCorrect": true
                   },
                   {
                     "id": "wrong1",
-                    "label": "کوه‌ها",
+                    "label": "حدس‌های بی‌دلیل",
                     "mediaId": "book",
                     "isCorrect": false
                   },
                   {
                     "id": "wrong2",
-                    "label": "جاده‌ها",
+                    "label": "داستان‌های نامرتبط",
                     "mediaId": "tree",
                     "isCorrect": false
                   }
@@ -1964,13 +1964,13 @@
             {
               "id": "social_g3_l2",
               "levelNumber": 2,
-              "title": "قانون و زندگی جمعی",
-              "learningGoal": "درک فایده قانون",
+              "title": "من بزرگ‌تر شده‌ام",
+              "learningGoal": "شناخت تغییرات جسمی و توانایی‌ها در گذر زمان",
               "isPlayable": true,
               "status": "needs_review",
-              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "sourceRef": "کتاب رسمی مطالعات اجتماعی سوم، کد C307، سال ۱۴۰۵–۱۴۰۶؛ تمرین تعاملی دانوک تألیفی",
               "rewardCoins": 30,
-              "explanation": "قانون‌های مشترک از جان و حقوق مردم محافظت می‌کنند.",
+              "explanation": "با رشد، توانایی‌ها و مسئولیت‌های ما تغییر می‌کنند.",
               "mediaIds": [
                 "book",
                 "star",
@@ -1980,39 +1980,39 @@
               "storySlides": [
                 {
                   "id": "story1",
-                  "text": "در این درس با «قانون و زندگی جمعی» آشنا می‌شویم. با دقت نگاه کن و با دانوک تمرین کن!",
+                  "text": "در این درس با «من بزرگ‌تر شده‌ام» آشنا می‌شویم.",
                   "audioId": "",
                   "mediaId": "book",
                   "mood": "HAPPY"
                 },
                 {
                   "id": "story2",
-                  "text": "قانون‌های مشترک از جان و حقوق مردم محافظت می‌کنند.",
+                  "text": "با رشد، توانایی‌ها و مسئولیت‌های ما تغییر می‌کنند.",
                   "audioId": "",
                   "mediaId": "star",
                   "mood": "THINKING"
                 }
               ],
               "teachingCard": {
-                "title": "قانون و زندگی جمعی",
-                "subtitle": "درک فایده قانون",
+                "title": "من بزرگ‌تر شده‌ام",
+                "subtitle": "شناخت تغییرات جسمی و توانایی‌ها در گذر زمان",
                 "audioId": "",
                 "items": [
                   {
-                    "label": "قانون و زندگی جمعی",
-                    "subLabel": "درک فایده قانون",
+                    "label": "من بزرگ‌تر شده‌ام",
+                    "subLabel": "شناخت تغییرات جسمی و توانایی‌ها در گذر زمان",
                     "mediaId": "book",
                     "audioId": ""
                   },
                   {
                     "label": "نکته مهم",
-                    "subLabel": "قانون‌های مشترک از جان و حقوق مردم محافظت می‌کنند.",
+                    "subLabel": "با رشد، توانایی‌ها و مسئولیت‌های ما تغییر می‌کنند.",
                     "mediaId": "star",
                     "audioId": ""
                   },
                   {
                     "label": "تمرین",
-                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "subLabel": "پاسخ درست را انتخاب کن.",
                     "mediaId": "number_3",
                     "audioId": ""
                   }
@@ -2022,13 +2022,833 @@
                 {
                   "id": "social_g3_l2_practice",
                   "type": "tap_correct",
-                  "instruction": "قانون‌های راهنمایی و رانندگی چه کمکی می‌کنند؟",
-                  "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                  "instruction": "کدام مورد نشانه رشد و بزرگ‌تر شدن است؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
                   "audioId": "",
                   "options": [
                     {
                       "id": "correct",
-                      "label": "رفت‌وآمد را ایمن‌تر می‌کنند.",
+                      "label": "یادگیری مهارت‌های تازه",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "کاهش تجربه‌ها",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "فراموش کردن همه چیز",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "social_g3_l2_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام مورد نشانه رشد و بزرگ‌تر شدن است؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "یادگیری مهارت‌های تازه",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "کاهش تجربه‌ها",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "فراموش کردن همه چیز",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "social_g3_l3",
+              "levelNumber": 3,
+              "title": "آیا ما مثل هم هستیم؟",
+              "learningGoal": "درک تفاوت‌های فردی و احترام به دیگران",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی مطالعات اجتماعی سوم، کد C307، سال ۱۴۰۵–۱۴۰۶؛ تمرین تعاملی دانوک تألیفی",
+              "rewardCoins": 35,
+              "explanation": "تفاوت‌های فردی طبیعی‌اند و احترام به آن‌ها ضروری است.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «آیا ما مثل هم هستیم؟» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "تفاوت‌های فردی طبیعی‌اند و احترام به آن‌ها ضروری است.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "آیا ما مثل هم هستیم؟",
+                "subtitle": "درک تفاوت‌های فردی و احترام به دیگران",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "آیا ما مثل هم هستیم؟",
+                    "subLabel": "درک تفاوت‌های فردی و احترام به دیگران",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "تفاوت‌های فردی طبیعی‌اند و احترام به آن‌ها ضروری است.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "social_g3_l3_practice",
+                  "type": "tap_correct",
+                  "instruction": "در برابر تفاوت سلیقه و توانایی دوستان چه کنیم؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "به تفاوت‌ها احترام بگذاریم.",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "همه را مجبور به یکسان بودن کنیم.",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "دیگران را مسخره کنیم.",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "social_g3_l3_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: در برابر تفاوت سلیقه و توانایی دوستان چه کنیم؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "به تفاوت‌ها احترام بگذاریم.",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "همه را مجبور به یکسان بودن کنیم.",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "دیگران را مسخره کنیم.",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "social_g3_ch2",
+          "unitNumber": 2,
+          "title": "فصل ۲: خانواده",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "کتاب رسمی مطالعات اجتماعی سوم، کد C307، سال ۱۴۰۵–۱۴۰۶",
+          "levels": [
+            {
+              "id": "social_g3_l4",
+              "levelNumber": 4,
+              "title": "اعضای خانواده",
+              "learningGoal": "شناخت نقش و همکاری اعضای خانواده",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی مطالعات اجتماعی سوم، کد C307، سال ۱۴۰۵–۱۴۰۶؛ تمرین تعاملی دانوک تألیفی",
+              "rewardCoins": 25,
+              "explanation": "اعضای خانواده با همکاری زندگی را بهتر می‌کنند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «اعضای خانواده» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "اعضای خانواده با همکاری زندگی را بهتر می‌کنند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "اعضای خانواده",
+                "subtitle": "شناخت نقش و همکاری اعضای خانواده",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "اعضای خانواده",
+                    "subLabel": "شناخت نقش و همکاری اعضای خانواده",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "اعضای خانواده با همکاری زندگی را بهتر می‌کنند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "social_g3_l4_practice",
+                  "type": "tap_correct",
+                  "instruction": "کدام رفتار به همکاری در خانواده کمک می‌کند؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "تقسیم کارها",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "بی‌توجهی به مسئولیت",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "ایجاد اختلاف",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "social_g3_l4_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام رفتار به همکاری در خانواده کمک می‌کند؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "تقسیم کارها",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "بی‌توجهی به مسئولیت",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "ایجاد اختلاف",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "social_g3_l5",
+              "levelNumber": 5,
+              "title": "خانواده‌ام را دوست دارم",
+              "learningGoal": "شناخت راه‌های ابراز محبت در خانواده",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی مطالعات اجتماعی سوم، کد C307، سال ۱۴۰۵–۱۴۰۶؛ تمرین تعاملی دانوک تألیفی",
+              "rewardCoins": 30,
+              "explanation": "محبت با رفتار مسئولانه و محترمانه نشان داده می‌شود.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «خانواده‌ام را دوست دارم» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "محبت با رفتار مسئولانه و محترمانه نشان داده می‌شود.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "خانواده‌ام را دوست دارم",
+                "subtitle": "شناخت راه‌های ابراز محبت در خانواده",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "خانواده‌ام را دوست دارم",
+                    "subLabel": "شناخت راه‌های ابراز محبت در خانواده",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "محبت با رفتار مسئولانه و محترمانه نشان داده می‌شود.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "social_g3_l5_practice",
+                  "type": "tap_correct",
+                  "instruction": "کدام رفتار محبت به خانواده را نشان می‌دهد؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "گفت‌وگوی محترمانه و کمک",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "بی‌احترامی",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "نادیده گرفتن نیاز دیگران",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "social_g3_l5_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام رفتار محبت به خانواده را نشان می‌دهد؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "گفت‌وگوی محترمانه و کمک",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "بی‌احترامی",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "نادیده گرفتن نیاز دیگران",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "social_g3_l6",
+              "levelNumber": 6,
+              "title": "تغییر در خانواده",
+              "learningGoal": "شناخت تغییرات و سازگاری در خانواده",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی مطالعات اجتماعی سوم، کد C307، سال ۱۴۰۵–۱۴۰۶؛ تمرین تعاملی دانوک تألیفی",
+              "rewardCoins": 35,
+              "explanation": "خانواده با همکاری می‌تواند با تغییرات سازگار شود.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «تغییر در خانواده» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "خانواده با همکاری می‌تواند با تغییرات سازگار شود.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "تغییر در خانواده",
+                "subtitle": "شناخت تغییرات و سازگاری در خانواده",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "تغییر در خانواده",
+                    "subLabel": "شناخت تغییرات و سازگاری در خانواده",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "خانواده با همکاری می‌تواند با تغییرات سازگار شود.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "social_g3_l6_practice",
+                  "type": "tap_correct",
+                  "instruction": "وقتی عضوی به خانواده اضافه می‌شود چه کاری بهتر است؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "با همکاری با شرایط تازه سازگار شویم.",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "از او دوری کنیم.",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "مسئولیت‌ها را رها کنیم.",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "social_g3_l6_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: وقتی عضوی به خانواده اضافه می‌شود چه کاری بهتر است؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "با همکاری با شرایط تازه سازگار شویم.",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "از او دوری کنیم.",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "مسئولیت‌ها را رها کنیم.",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "social_g3_l7",
+              "levelNumber": 7,
+              "title": "از بزرگ‌ترها قدردانی کنیم",
+              "learningGoal": "شناخت احترام و قدردانی",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی مطالعات اجتماعی سوم، کد C307، سال ۱۴۰۵–۱۴۰۶؛ تمرین تعاملی دانوک تألیفی",
+              "rewardCoins": 40,
+              "explanation": "قدردانی با احترام و توجه در رفتار روزانه دیده می‌شود.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «از بزرگ‌ترها قدردانی کنیم» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "قدردانی با احترام و توجه در رفتار روزانه دیده می‌شود.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "از بزرگ‌ترها قدردانی کنیم",
+                "subtitle": "شناخت احترام و قدردانی",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "از بزرگ‌ترها قدردانی کنیم",
+                    "subLabel": "شناخت احترام و قدردانی",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "قدردانی با احترام و توجه در رفتار روزانه دیده می‌شود.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "social_g3_l7_practice",
+                  "type": "tap_correct",
+                  "instruction": "کدام کار نشانه قدردانی از بزرگ‌ترهاست؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "تشکر و کمک کردن",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "بی‌احترامی",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "قطع کردن حرفشان",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "social_g3_l7_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام کار نشانه قدردانی از بزرگ‌ترهاست؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "تشکر و کمک کردن",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "بی‌احترامی",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "قطع کردن حرفشان",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "social_g3_ch3",
+          "unitNumber": 3,
+          "title": "فصل ۳: همکاری در خانواده",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "کتاب رسمی مطالعات اجتماعی سوم، کد C307، سال ۱۴۰۵–۱۴۰۶",
+          "levels": [
+            {
+              "id": "social_g3_l8",
+              "levelNumber": 8,
+              "title": "چرا با هم همکاری می‌کنیم؟",
+              "learningGoal": "درک فایده همکاری در کارهای جمعی",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی مطالعات اجتماعی سوم، کد C307، سال ۱۴۰۵–۱۴۰۶؛ تمرین تعاملی دانوک تألیفی",
+              "rewardCoins": 25,
+              "explanation": "تقسیم مسئولیت باعث مشارکت و نظم می‌شود.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «چرا با هم همکاری می‌کنیم؟» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "تقسیم مسئولیت باعث مشارکت و نظم می‌شود.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "چرا با هم همکاری می‌کنیم؟",
+                "subtitle": "درک فایده همکاری در کارهای جمعی",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "چرا با هم همکاری می‌کنیم؟",
+                    "subLabel": "درک فایده همکاری در کارهای جمعی",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "تقسیم مسئولیت باعث مشارکت و نظم می‌شود.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "social_g3_l8_practice",
+                  "type": "tap_correct",
+                  "instruction": "در یک کار گروهی چرا مسئولیت‌ها را تقسیم می‌کنیم؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "تا کار بهتر و منظم‌تر پیش برود.",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "تا کسی کاری انجام ندهد.",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "تا اختلاف بیشتر شود.",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "social_g3_l8_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: در یک کار گروهی چرا مسئولیت‌ها را تقسیم می‌کنیم؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "تا کار بهتر و منظم‌تر پیش برود.",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "تا کسی کاری انجام ندهد.",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "تا اختلاف بیشتر شود.",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "social_g3_l9",
+              "levelNumber": 9,
+              "title": "مقررات خانه ما",
+              "learningGoal": "شناخت نقش مقررات در زندگی خانوادگی",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی مطالعات اجتماعی سوم، کد C307، سال ۱۴۰۵–۱۴۰۶؛ تمرین تعاملی دانوک تألیفی",
+              "rewardCoins": 30,
+              "explanation": "مقررات روشن به همکاری و آرامش خانواده کمک می‌کند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «مقررات خانه ما» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "مقررات روشن به همکاری و آرامش خانواده کمک می‌کند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "مقررات خانه ما",
+                "subtitle": "شناخت نقش مقررات در زندگی خانوادگی",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "مقررات خانه ما",
+                    "subLabel": "شناخت نقش مقررات در زندگی خانوادگی",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "مقررات روشن به همکاری و آرامش خانواده کمک می‌کند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "social_g3_l9_practice",
+                  "type": "tap_correct",
+                  "instruction": "مقررات خانه چه فایده‌ای دارند؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "زندگی را منظم‌تر و ایمن‌تر می‌کنند.",
                       "mediaId": "star",
                       "isCorrect": true
                     },
@@ -2040,7 +2860,7 @@
                     },
                     {
                       "id": "wrong2",
-                      "label": "چراغ‌ها را خاموش می‌کنند.",
+                      "label": "همه مسئولیت‌ها را حذف می‌کنند.",
                       "mediaId": "tree",
                       "isCorrect": false
                     }
@@ -2048,15 +2868,15 @@
                 }
               ],
               "finalChallenge": {
-                "id": "social_g3_l2_final",
+                "id": "social_g3_l9_final",
                 "type": "tap_correct",
-                "instruction": "چالش پایانی: قانون‌های راهنمایی و رانندگی چه کمکی می‌کنند؟",
-                "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                "instruction": "چالش پایانی: مقررات خانه چه فایده‌ای دارند؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
                 "audioId": "",
                 "options": [
                   {
                     "id": "correct",
-                    "label": "رفت‌وآمد را ایمن‌تر می‌کنند.",
+                    "label": "زندگی را منظم‌تر و ایمن‌تر می‌کنند.",
                     "mediaId": "star",
                     "isCorrect": true
                   },
@@ -2068,23 +2888,34 @@
                   },
                   {
                     "id": "wrong2",
-                    "label": "چراغ‌ها را خاموش می‌کنند.",
+                    "label": "همه مسئولیت‌ها را حذف می‌کنند.",
                     "mediaId": "tree",
                     "isCorrect": false
                   }
                 ]
               }
-            },
+            }
+          ]
+        },
+        {
+          "id": "social_g3_ch4",
+          "unitNumber": 4,
+          "title": "فصل ۴: نیازهای خانواده",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "کتاب رسمی مطالعات اجتماعی سوم، کد C307، سال ۱۴۰۵–۱۴۰۶",
+          "levels": [
             {
-              "id": "social_g3_l3",
-              "levelNumber": 3,
-              "title": "میراث فرهنگی",
-              "learningGoal": "حفاظت از آثار تاریخی",
+              "id": "social_g3_l10",
+              "levelNumber": 10,
+              "title": "نیازهای خانواده چگونه تأمین می‌شود؟",
+              "learningGoal": "شناخت نیازها و تلاش اعضای خانواده",
               "isPlayable": true,
               "status": "needs_review",
-              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
-              "rewardCoins": 35,
-              "explanation": "آثار تاریخی بخشی از میراث مشترک جامعه‌اند.",
+              "sourceRef": "کتاب رسمی مطالعات اجتماعی سوم، کد C307، سال ۱۴۰۵–۱۴۰۶؛ تمرین تعاملی دانوک تألیفی",
+              "rewardCoins": 25,
+              "explanation": "خانواده برای نیازهای ضروری برنامه‌ریزی می‌کند.",
               "mediaIds": [
                 "book",
                 "star",
@@ -2094,39 +2925,39 @@
               "storySlides": [
                 {
                   "id": "story1",
-                  "text": "در این درس با «میراث فرهنگی» آشنا می‌شویم. با دقت نگاه کن و با دانوک تمرین کن!",
+                  "text": "در این درس با «نیازهای خانواده چگونه تأمین می‌شود؟» آشنا می‌شویم.",
                   "audioId": "",
                   "mediaId": "book",
                   "mood": "HAPPY"
                 },
                 {
                   "id": "story2",
-                  "text": "آثار تاریخی بخشی از میراث مشترک جامعه‌اند.",
+                  "text": "خانواده برای نیازهای ضروری برنامه‌ریزی می‌کند.",
                   "audioId": "",
                   "mediaId": "star",
                   "mood": "THINKING"
                 }
               ],
               "teachingCard": {
-                "title": "میراث فرهنگی",
-                "subtitle": "حفاظت از آثار تاریخی",
+                "title": "نیازهای خانواده چگونه تأمین می‌شود؟",
+                "subtitle": "شناخت نیازها و تلاش اعضای خانواده",
                 "audioId": "",
                 "items": [
                   {
-                    "label": "میراث فرهنگی",
-                    "subLabel": "حفاظت از آثار تاریخی",
+                    "label": "نیازهای خانواده چگونه تأمین می‌شود؟",
+                    "subLabel": "شناخت نیازها و تلاش اعضای خانواده",
                     "mediaId": "book",
                     "audioId": ""
                   },
                   {
                     "label": "نکته مهم",
-                    "subLabel": "آثار تاریخی بخشی از میراث مشترک جامعه‌اند.",
+                    "subLabel": "خانواده برای نیازهای ضروری برنامه‌ریزی می‌کند.",
                     "mediaId": "star",
                     "audioId": ""
                   },
                   {
                     "label": "تمرین",
-                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "subLabel": "پاسخ درست را انتخاب کن.",
                     "mediaId": "number_3",
                     "audioId": ""
                   }
@@ -2134,27 +2965,27 @@
               },
               "miniGames": [
                 {
-                  "id": "social_g3_l3_practice",
+                  "id": "social_g3_l10_practice",
                   "type": "tap_correct",
-                  "instruction": "برای نگهداری از یک بنای تاریخی چه کنیم؟",
-                  "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                  "instruction": "کدام مورد از نیازهای اساسی خانواده است؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
                   "audioId": "",
                   "options": [
                     {
                       "id": "correct",
-                      "label": "روی آن یادگاری ننویسیم.",
+                      "label": "خوراک و پوشاک",
                       "mediaId": "star",
                       "isCorrect": true
                     },
                     {
                       "id": "wrong1",
-                      "label": "به آن آسیب بزنیم.",
+                      "label": "اسباب‌بازی بی‌پایان",
                       "mediaId": "book",
                       "isCorrect": false
                     },
                     {
                       "id": "wrong2",
-                      "label": "سنگ‌هایش را جدا کنیم.",
+                      "label": "وسایل غیرضروری",
                       "mediaId": "tree",
                       "isCorrect": false
                     }
@@ -2162,27 +2993,1542 @@
                 }
               ],
               "finalChallenge": {
-                "id": "social_g3_l3_final",
+                "id": "social_g3_l10_final",
                 "type": "tap_correct",
-                "instruction": "چالش پایانی: برای نگهداری از یک بنای تاریخی چه کنیم؟",
-                "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                "instruction": "چالش پایانی: کدام مورد از نیازهای اساسی خانواده است؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
                 "audioId": "",
                 "options": [
                   {
                     "id": "correct",
-                    "label": "روی آن یادگاری ننویسیم.",
+                    "label": "خوراک و پوشاک",
                     "mediaId": "star",
                     "isCorrect": true
                   },
                   {
                     "id": "wrong1",
-                    "label": "به آن آسیب بزنیم.",
+                    "label": "اسباب‌بازی بی‌پایان",
                     "mediaId": "book",
                     "isCorrect": false
                   },
                   {
                     "id": "wrong2",
-                    "label": "سنگ‌هایش را جدا کنیم.",
+                    "label": "وسایل غیرضروری",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "social_g3_l11",
+              "levelNumber": 11,
+              "title": "منابع",
+              "learningGoal": "شناخت منابع مورد استفاده در زندگی",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی مطالعات اجتماعی سوم، کد C307، سال ۱۴۰۵–۱۴۰۶؛ تمرین تعاملی دانوک تألیفی",
+              "rewardCoins": 30,
+              "explanation": "منابع طبیعی باید با دقت و مسئولانه مصرف شوند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «منابع» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "منابع طبیعی باید با دقت و مسئولانه مصرف شوند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "منابع",
+                "subtitle": "شناخت منابع مورد استفاده در زندگی",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "منابع",
+                    "subLabel": "شناخت منابع مورد استفاده در زندگی",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "منابع طبیعی باید با دقت و مسئولانه مصرف شوند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "social_g3_l11_practice",
+                  "type": "tap_correct",
+                  "instruction": "آب و انرژی از چه نوع منابعی هستند؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "منابع طبیعی",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "اسباب‌بازی",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "وسایل تزئینی",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "social_g3_l11_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: آب و انرژی از چه نوع منابعی هستند؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "منابع طبیعی",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "اسباب‌بازی",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "وسایل تزئینی",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "social_g3_l12",
+              "levelNumber": 12,
+              "title": "درست مصرف کنیم",
+              "learningGoal": "شناخت مصرف به‌اندازه و پرهیز از اسراف",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی مطالعات اجتماعی سوم، کد C307، سال ۱۴۰۵–۱۴۰۶؛ تمرین تعاملی دانوک تألیفی",
+              "rewardCoins": 35,
+              "explanation": "مصرف به‌اندازه از منابع و هزینه خانواده مراقبت می‌کند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «درست مصرف کنیم» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "مصرف به‌اندازه از منابع و هزینه خانواده مراقبت می‌کند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "درست مصرف کنیم",
+                "subtitle": "شناخت مصرف به‌اندازه و پرهیز از اسراف",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "درست مصرف کنیم",
+                    "subLabel": "شناخت مصرف به‌اندازه و پرهیز از اسراف",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "مصرف به‌اندازه از منابع و هزینه خانواده مراقبت می‌کند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "social_g3_l12_practice",
+                  "type": "tap_correct",
+                  "instruction": "کدام رفتار نمونه مصرف درست است؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "خاموش کردن چراغ اضافی",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "باز گذاشتن شیر آب",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "دور ریختن غذای سالم",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "social_g3_l12_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام رفتار نمونه مصرف درست است؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "خاموش کردن چراغ اضافی",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "باز گذاشتن شیر آب",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "دور ریختن غذای سالم",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "social_g3_l13",
+              "levelNumber": 13,
+              "title": "بازیافت",
+              "learningGoal": "شناخت جداسازی و بازیافت زباله",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی مطالعات اجتماعی سوم، کد C307، سال ۱۴۰۵–۱۴۰۶؛ تمرین تعاملی دانوک تألیفی",
+              "rewardCoins": 40,
+              "explanation": "جداسازی کاغذ و مواد قابل بازیافت به کاهش زباله کمک می‌کند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «بازیافت» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "جداسازی کاغذ و مواد قابل بازیافت به کاهش زباله کمک می‌کند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "بازیافت",
+                "subtitle": "شناخت جداسازی و بازیافت زباله",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "بازیافت",
+                    "subLabel": "شناخت جداسازی و بازیافت زباله",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "جداسازی کاغذ و مواد قابل بازیافت به کاهش زباله کمک می‌کند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "social_g3_l13_practice",
+                  "type": "tap_correct",
+                  "instruction": "کدام مورد را می‌توان برای بازیافت جداگانه جمع‌آوری کرد؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "کاغذ تمیز",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "غذای فاسد مخلوط با همه زباله‌ها",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "دستمال آلوده",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "social_g3_l13_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام مورد را می‌توان برای بازیافت جداگانه جمع‌آوری کرد؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "کاغذ تمیز",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "غذای فاسد مخلوط با همه زباله‌ها",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "دستمال آلوده",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "social_g3_ch5",
+          "unitNumber": 5,
+          "title": "فصل ۵: خانه ما",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "کتاب رسمی مطالعات اجتماعی سوم، کد C307، سال ۱۴۰۵–۱۴۰۶",
+          "levels": [
+            {
+              "id": "social_g3_l14",
+              "levelNumber": 14,
+              "title": "خانه‌ام را دوست دارم",
+              "learningGoal": "شناخت نقش خانه در زندگی",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی مطالعات اجتماعی سوم، کد C307، سال ۱۴۰۵–۱۴۰۶؛ تمرین تعاملی دانوک تألیفی",
+              "rewardCoins": 25,
+              "explanation": "خانه محیطی برای زندگی، آرامش و امنیت خانواده است.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «خانه‌ام را دوست دارم» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "خانه محیطی برای زندگی، آرامش و امنیت خانواده است.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "خانه‌ام را دوست دارم",
+                "subtitle": "شناخت نقش خانه در زندگی",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "خانه‌ام را دوست دارم",
+                    "subLabel": "شناخت نقش خانه در زندگی",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "خانه محیطی برای زندگی، آرامش و امنیت خانواده است.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "social_g3_l14_practice",
+                  "type": "tap_correct",
+                  "instruction": "خانه چه نیازی را برای اعضای خانواده برطرف می‌کند؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "سرپناه و امنیت",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "وسیله رفت‌وآمد",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "محل خرید",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "social_g3_l14_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: خانه چه نیازی را برای اعضای خانواده برطرف می‌کند؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "سرپناه و امنیت",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "وسیله رفت‌وآمد",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "محل خرید",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "social_g3_l15",
+              "levelNumber": 15,
+              "title": "خانه‌ها با هم تفاوت دارند",
+              "learningGoal": "شناخت تنوع خانه‌ها و شرایط زندگی",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی مطالعات اجتماعی سوم، کد C307، سال ۱۴۰۵–۱۴۰۶؛ تمرین تعاملی دانوک تألیفی",
+              "rewardCoins": 30,
+              "explanation": "شرایط طبیعی و نیازهای مردم بر شکل خانه اثر می‌گذارد.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «خانه‌ها با هم تفاوت دارند» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "شرایط طبیعی و نیازهای مردم بر شکل خانه اثر می‌گذارد.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "خانه‌ها با هم تفاوت دارند",
+                "subtitle": "شناخت تنوع خانه‌ها و شرایط زندگی",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "خانه‌ها با هم تفاوت دارند",
+                    "subLabel": "شناخت تنوع خانه‌ها و شرایط زندگی",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "شرایط طبیعی و نیازهای مردم بر شکل خانه اثر می‌گذارد.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "social_g3_l15_practice",
+                  "type": "tap_correct",
+                  "instruction": "چرا شکل خانه‌ها در مناطق مختلف فرق می‌کند؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "آب‌وهوا و شرایط زندگی متفاوت است.",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "همه جا آب‌وهوا یکسان است.",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "خانه‌ها هیچ کاربردی ندارند.",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "social_g3_l15_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: چرا شکل خانه‌ها در مناطق مختلف فرق می‌کند؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "آب‌وهوا و شرایط زندگی متفاوت است.",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "همه جا آب‌وهوا یکسان است.",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "خانه‌ها هیچ کاربردی ندارند.",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "social_g3_l16",
+              "levelNumber": 16,
+              "title": "خانه شما چه شکلی است؟",
+              "learningGoal": "توصیف محیط زندگی با ویژگی‌ها",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی مطالعات اجتماعی سوم، کد C307، سال ۱۴۰۵–۱۴۰۶؛ تمرین تعاملی دانوک تألیفی",
+              "rewardCoins": 35,
+              "explanation": "ویژگی‌های قابل مشاهده به توصیف دقیق خانه کمک می‌کند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «خانه شما چه شکلی است؟» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "ویژگی‌های قابل مشاهده به توصیف دقیق خانه کمک می‌کند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "خانه شما چه شکلی است؟",
+                "subtitle": "توصیف محیط زندگی با ویژگی‌ها",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "خانه شما چه شکلی است؟",
+                    "subLabel": "توصیف محیط زندگی با ویژگی‌ها",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "ویژگی‌های قابل مشاهده به توصیف دقیق خانه کمک می‌کند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "social_g3_l16_practice",
+                  "type": "tap_correct",
+                  "instruction": "برای توصیف خانه کدام ویژگی را بیان می‌کنیم؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "تعداد اتاق‌ها و شکل آن",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "نام یک سیاره",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "رنگ یک خوراکی",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "social_g3_l16_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: برای توصیف خانه کدام ویژگی را بیان می‌کنیم؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "تعداد اتاق‌ها و شکل آن",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "نام یک سیاره",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "رنگ یک خوراکی",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "social_g3_l17",
+              "levelNumber": 17,
+              "title": "از خانه محافظت کنیم",
+              "learningGoal": "شناخت ایمنی و مراقبت از خانه",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی مطالعات اجتماعی سوم، کد C307، سال ۱۴۰۵–۱۴۰۶؛ تمرین تعاملی دانوک تألیفی",
+              "rewardCoins": 40,
+              "explanation": "رعایت نکات ایمنی از اعضای خانواده محافظت می‌کند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «از خانه محافظت کنیم» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "رعایت نکات ایمنی از اعضای خانواده محافظت می‌کند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "از خانه محافظت کنیم",
+                "subtitle": "شناخت ایمنی و مراقبت از خانه",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "از خانه محافظت کنیم",
+                    "subLabel": "شناخت ایمنی و مراقبت از خانه",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "رعایت نکات ایمنی از اعضای خانواده محافظت می‌کند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "social_g3_l17_practice",
+                  "type": "tap_correct",
+                  "instruction": "برای پیشگیری از حادثه در خانه چه کنیم؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "وسایل خطرناک را دور از دسترس نگه داریم.",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "با پریز برق بازی کنیم.",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "روی وسایل ناپایدار برویم.",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "social_g3_l17_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: برای پیشگیری از حادثه در خانه چه کنیم؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "وسایل خطرناک را دور از دسترس نگه داریم.",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "با پریز برق بازی کنیم.",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "روی وسایل ناپایدار برویم.",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "social_g3_ch6",
+          "unitNumber": 6,
+          "title": "فصل ۶: مدرسه ما",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "کتاب رسمی مطالعات اجتماعی سوم، کد C307، سال ۱۴۰۵–۱۴۰۶",
+          "levels": [
+            {
+              "id": "social_g3_l18",
+              "levelNumber": 18,
+              "title": "مدرسه دوست‌داشتنی ما",
+              "learningGoal": "شناخت مسئولیت‌های دانش‌آموز در مدرسه",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی مطالعات اجتماعی سوم، کد C307، سال ۱۴۰۵–۱۴۰۶؛ تمرین تعاملی دانوک تألیفی",
+              "rewardCoins": 25,
+              "explanation": "مدرسه فضای مشترک است و همه در نگهداری آن مسئول‌اند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «مدرسه دوست‌داشتنی ما» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "مدرسه فضای مشترک است و همه در نگهداری آن مسئول‌اند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "مدرسه دوست‌داشتنی ما",
+                "subtitle": "شناخت مسئولیت‌های دانش‌آموز در مدرسه",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "مدرسه دوست‌داشتنی ما",
+                    "subLabel": "شناخت مسئولیت‌های دانش‌آموز در مدرسه",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "مدرسه فضای مشترک است و همه در نگهداری آن مسئول‌اند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "social_g3_l18_practice",
+                  "type": "tap_correct",
+                  "instruction": "کدام رفتار به حفظ مدرسه کمک می‌کند؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "مراقبت از کلاس و حیاط",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "نوشتن روی دیوار",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "شکستن وسایل",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "social_g3_l18_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام رفتار به حفظ مدرسه کمک می‌کند؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "مراقبت از کلاس و حیاط",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "نوشتن روی دیوار",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "شکستن وسایل",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "social_g3_l19",
+              "levelNumber": 19,
+              "title": "مکان‌های مدرسه را بشناسیم",
+              "learningGoal": "شناخت کارکرد بخش‌های مدرسه",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی مطالعات اجتماعی سوم، کد C307، سال ۱۴۰۵–۱۴۰۶؛ تمرین تعاملی دانوک تألیفی",
+              "rewardCoins": 30,
+              "explanation": "هر بخش مدرسه کارکرد مشخصی دارد.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «مکان‌های مدرسه را بشناسیم» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "هر بخش مدرسه کارکرد مشخصی دارد.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "مکان‌های مدرسه را بشناسیم",
+                "subtitle": "شناخت کارکرد بخش‌های مدرسه",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "مکان‌های مدرسه را بشناسیم",
+                    "subLabel": "شناخت کارکرد بخش‌های مدرسه",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "هر بخش مدرسه کارکرد مشخصی دارد.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "social_g3_l19_practice",
+                  "type": "tap_correct",
+                  "instruction": "برای امانت گرفتن کتاب به کدام بخش می‌رویم؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "کتابخانه",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "آشپزخانه",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "پارکینگ",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "social_g3_l19_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: برای امانت گرفتن کتاب به کدام بخش می‌رویم؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "کتابخانه",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "آشپزخانه",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "پارکینگ",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "social_g3_ch7",
+          "unitNumber": 7,
+          "title": "فصل ۷: از خانه تا مدرسه",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "کتاب رسمی مطالعات اجتماعی سوم، کد C307، سال ۱۴۰۵–۱۴۰۶",
+          "levels": [
+            {
+              "id": "social_g3_l20",
+              "levelNumber": 20,
+              "title": "خانه شما کجاست؟",
+              "learningGoal": "شناخت نشانی و مکان‌یابی",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی مطالعات اجتماعی سوم، کد C307، سال ۱۴۰۵–۱۴۰۶؛ تمرین تعاملی دانوک تألیفی",
+              "rewardCoins": 25,
+              "explanation": "نشانی دقیق، پیدا کردن مکان را آسان می‌کند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «خانه شما کجاست؟» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "نشانی دقیق، پیدا کردن مکان را آسان می‌کند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "خانه شما کجاست؟",
+                "subtitle": "شناخت نشانی و مکان‌یابی",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "خانه شما کجاست؟",
+                    "subLabel": "شناخت نشانی و مکان‌یابی",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "نشانی دقیق، پیدا کردن مکان را آسان می‌کند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "social_g3_l20_practice",
+                  "type": "tap_correct",
+                  "instruction": "برای پیدا کردن یک خانه چه اطلاعاتی کمک می‌کند؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "نشانی و نام خیابان",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "رنگ لباس",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "نام یک خوراکی",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "social_g3_l20_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: برای پیدا کردن یک خانه چه اطلاعاتی کمک می‌کند؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "نشانی و نام خیابان",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "رنگ لباس",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "نام یک خوراکی",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "social_g3_l21",
+              "levelNumber": 21,
+              "title": "جهت‌های اصلی",
+              "learningGoal": "شناخت شمال، جنوب، شرق و غرب",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی مطالعات اجتماعی سوم، کد C307، سال ۱۴۰۵–۱۴۰۶؛ تمرین تعاملی دانوک تألیفی",
+              "rewardCoins": 30,
+              "explanation": "طلوع خورشید در شرق به تشخیص جهت‌ها کمک می‌کند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «جهت‌های اصلی» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "طلوع خورشید در شرق به تشخیص جهت‌ها کمک می‌کند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "جهت‌های اصلی",
+                "subtitle": "شناخت شمال، جنوب، شرق و غرب",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "جهت‌های اصلی",
+                    "subLabel": "شناخت شمال، جنوب، شرق و غرب",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "طلوع خورشید در شرق به تشخیص جهت‌ها کمک می‌کند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "social_g3_l21_practice",
+                  "type": "tap_correct",
+                  "instruction": "خورشید معمولاً از کدام جهت طلوع می‌کند؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "شرق",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "غرب",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "شمال",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "social_g3_l21_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: خورشید معمولاً از کدام جهت طلوع می‌کند؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "شرق",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "غرب",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "شمال",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "social_g3_l22",
+              "levelNumber": 22,
+              "title": "پست",
+              "learningGoal": "شناخت خدمات ارتباطی و ارسال نامه",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی مطالعات اجتماعی سوم، کد C307، سال ۱۴۰۵–۱۴۰۶؛ تمرین تعاملی دانوک تألیفی",
+              "rewardCoins": 35,
+              "explanation": "پست نامه و بسته را به نشانی گیرنده می‌رساند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «پست» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "پست نامه و بسته را به نشانی گیرنده می‌رساند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "پست",
+                "subtitle": "شناخت خدمات ارتباطی و ارسال نامه",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "پست",
+                    "subLabel": "شناخت خدمات ارتباطی و ارسال نامه",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "پست نامه و بسته را به نشانی گیرنده می‌رساند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "social_g3_l22_practice",
+                  "type": "tap_correct",
+                  "instruction": "برای فرستادن نامه به شهر دیگر از چه خدمتی استفاده می‌کنیم؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "خدمات پستی",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "خدمات آتش‌نشانی",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "خدمات درمانی",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "social_g3_l22_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: برای فرستادن نامه به شهر دیگر از چه خدمتی استفاده می‌کنیم؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "خدمات پستی",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "خدمات آتش‌نشانی",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "خدمات درمانی",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "social_g3_l23",
+              "levelNumber": 23,
+              "title": "ایمنی در کوچه و خیابان",
+              "learningGoal": "شناخت رفتار ایمن هنگام رفت‌وآمد",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی مطالعات اجتماعی سوم، کد C307، سال ۱۴۰۵–۱۴۰۶؛ تمرین تعاملی دانوک تألیفی",
+              "rewardCoins": 40,
+              "explanation": "رعایت قوانین عبور و مرور از تصادف پیشگیری می‌کند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «ایمنی در کوچه و خیابان» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "رعایت قوانین عبور و مرور از تصادف پیشگیری می‌کند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "ایمنی در کوچه و خیابان",
+                "subtitle": "شناخت رفتار ایمن هنگام رفت‌وآمد",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "ایمنی در کوچه و خیابان",
+                    "subLabel": "شناخت رفتار ایمن هنگام رفت‌وآمد",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "رعایت قوانین عبور و مرور از تصادف پیشگیری می‌کند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "social_g3_l23_practice",
+                  "type": "tap_correct",
+                  "instruction": "برای عبور از خیابان چه کاری درست است؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "از محل خط‌کشی و با توجه به چراغ عبور کنیم.",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "از میان خودروها بدویم.",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "بدون نگاه کردن عبور کنیم.",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "social_g3_l23_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: برای عبور از خیابان چه کاری درست است؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "از محل خط‌کشی و با توجه به چراغ عبور کنیم.",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "از میان خودروها بدویم.",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "بدون نگاه کردن عبور کنیم.",
                     "mediaId": "tree",
                     "isCorrect": false
                   }
