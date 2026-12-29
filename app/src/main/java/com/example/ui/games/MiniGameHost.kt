@@ -16,9 +16,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.example.data.model.MiniGameConfig
-import com.example.ui.components.TactileButton
 import com.example.ui.theme.DanookPurple
-import com.example.ui.theme.DanookPurpleDark
 import com.example.ui.theme.InkDark
 import com.example.ui.theme.SoftBorder
 
@@ -76,13 +74,11 @@ fun MiniGameHost(
         MiniGameType.SHOP_ADDITION -> DanookShopGame(config, callbacks)
         MiniGameType.LAB_SIM -> ComingSoonAdvancedModule(
             title = "آزمایشگاه و شبیه‌سازی علوم (به‌زودی)",
-            description = config.instruction.ifBlank { "این ماژول تعاملی برای پایه‌های چهارم تا ششم در نسخه بعدی فعال می‌شود." },
-            onContinue = callbacks::onGameWon
+            description = config.instruction.ifBlank { "این ماژول تعاملی برای پایه‌های چهارم تا ششم در نسخه بعدی فعال می‌شود." }
         )
         MiniGameType.TIMELINE_MAP -> ComingSoonAdvancedModule(
             title = "نقشه جغرافیا و خط زمان (به‌زودی)",
-            description = config.instruction.ifBlank { "این ماژول تعاملی برای پایه‌های چهارم تا ششم در نسخه بعدی فعال می‌شود." },
-            onContinue = callbacks::onGameWon
+            description = config.instruction.ifBlank { "این ماژول تعاملی برای پایه‌های چهارم تا ششم در نسخه بعدی فعال می‌شود." }
         )
     }
 }
@@ -90,8 +86,7 @@ fun MiniGameHost(
 @Composable
 private fun ComingSoonAdvancedModule(
     title: String,
-    description: String,
-    onContinue: () -> Unit
+    description: String
 ) {
     Surface(
         modifier = Modifier.fillMaxWidth(),
@@ -106,15 +101,12 @@ private fun ComingSoonAdvancedModule(
         ) {
             Text(title, style = MaterialTheme.typography.headlineMedium, color = DanookPurple, textAlign = TextAlign.Center)
             Text(description, style = MaterialTheme.typography.bodyMedium, color = InkDark, textAlign = TextAlign.Center)
-            TactileButton(
-                onClick = onContinue,
-                backgroundColor = DanookPurple,
-                borderColor = DanookPurpleDark,
-                minHeight = 56.dp,
-                modifier = Modifier.fillMaxWidth()
-            ) {
-                Text("بازگشت و ادامه", style = MaterialTheme.typography.labelLarge)
-            }
+            Text(
+                "این بازی هنوز آماده نیست و تا زمان تکمیل، امکان عبور از آن وجود ندارد.",
+                style = MaterialTheme.typography.bodySmall,
+                color = InkDark,
+                textAlign = TextAlign.Center
+            )
         }
     }
 }
