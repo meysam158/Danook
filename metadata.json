@@ -1,0 +1,6 @@
+{
+  "name": "دانوک",
+  "description": "اپلیکیشن آموزشی شاد، آفلاین و بازی‌محور برای دانش‌آموزان اول تا ششم دبستان ایران",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

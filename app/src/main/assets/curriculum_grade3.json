@@ -1,0 +1,13 @@
+{
+  "grade": 3,
+  "title": "پایه سوم",
+  "landTitle": "سرزمین سوم: جنگل قصه‌ها",
+  "status": "needs_review",
+  "sourceRef": "chap.sch.ir — کتب درسی پایه سوم دبستان (نیازمند بررسی نهایی)",
+  "subjects": [
+    { "id": "farsi", "title": "فارسی سوم", "iconMediaId": "book", "colorKey": "pink", "status": "needs_review", "units": [{ "id": "fa_g3_u1", "unitNumber": 1, "title": "نهادها (به‌زودی)", "isFree": true, "isPlayable": false, "status": "needs_review", "levels": [{ "id": "fa_g3_u1_l1", "levelNumber": 1, "title": "قصه محله ما", "learningGoal": "به‌زودی", "isPlayable": false, "status": "needs_review" }] }] },
+    { "id": "math", "title": "ریاضی سوم", "iconMediaId": "number_3", "colorKey": "turquoise", "status": "needs_review", "units": [{ "id": "ma_g3_u1", "unitNumber": 1, "title": "الگوها و عددهای چندرقمی (به‌زودی)", "isFree": true, "isPlayable": false, "status": "needs_review", "levels": [{ "id": "ma_g3_u1_l1", "levelNumber": 1, "title": "ماشین ورودی و خروجی", "learningGoal": "به‌زودی", "isPlayable": false, "status": "needs_review" }] }] },
+    { "id": "science", "title": "علوم سوم", "iconMediaId": "tree", "colorKey": "green", "status": "needs_review", "units": [{ "id": "sc_g3_u1", "unitNumber": 1, "title": "خوراکی‌ها (به‌زودی)", "isFree": true, "isPlayable": false, "status": "needs_review", "levels": [{ "id": "sc_g3_u1_l1", "levelNumber": 1, "title": "گروه‌های غذایی", "learningGoal": "به‌زودی", "isPlayable": false, "status": "needs_review" }] }] },
+    { "id": "quran", "title": "قرآن و هدیه‌ها", "iconMediaId": "star", "colorKey": "purple", "status": "needs_review", "units": [{ "id": "qr_g3_u1", "unitNumber": 1, "title": "سپاسگزاری (به‌زودی)", "isFree": true, "isPlayable": false, "status": "needs_review", "levels": [{ "id": "qr_g3_u1_l1", "levelNumber": 1, "title": "آسمان و زمین", "learningGoal": "به‌زودی", "isPlayable": false, "status": "needs_review" }] }] }
+  ]
+}

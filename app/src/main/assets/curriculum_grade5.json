@@ -1,0 +1,13 @@
+{
+  "grade": 5,
+  "title": "پایه پنجم",
+  "landTitle": "سرزمین پنجم: شهر ستاره‌ها",
+  "status": "needs_review",
+  "sourceRef": "chap.sch.ir — کتب درسی پایه پنجم دبستان (نیازمند بررسی نهایی)",
+  "subjects": [
+    { "id": "farsi", "title": "فارسی پنجم", "iconMediaId": "book", "colorKey": "pink", "status": "needs_review", "units": [{ "id": "fa_g5_u1", "unitNumber": 1, "title": "آفرینش (به‌زودی)", "isFree": true, "isPlayable": false, "status": "needs_review", "levels": [{ "id": "fa_g5_u1_l1", "levelNumber": 1, "title": "درک متن و واژگان", "learningGoal": "به‌زودی", "isPlayable": false, "status": "needs_review" }] }] },
+    { "id": "math", "title": "ریاضی پنجم", "iconMediaId": "number_3", "colorKey": "turquoise", "status": "needs_review", "units": [{ "id": "ma_g5_u1", "unitNumber": 1, "title": "عددنویسی و الگوها (به‌زودی)", "isFree": true, "isPlayable": false, "status": "needs_review", "levels": [{ "id": "ma_g5_u1_l1", "levelNumber": 1, "title": "کسر و پازل عددی", "learningGoal": "به‌زودی", "isPlayable": false, "status": "needs_review" }] }] },
+    { "id": "science", "title": "علوم پنجم", "iconMediaId": "tree", "colorKey": "green", "status": "needs_review", "units": [{ "id": "sc_g5_u1", "unitNumber": 1, "title": "شبیه‌سازی و آزمایش (به‌زودی)", "isFree": true, "isPlayable": false, "status": "needs_review", "levels": [{ "id": "sc_g5_u1_l1", "levelNumber": 1, "title": "زنگ تفکر علمی", "learningGoal": "به‌زودی", "isPlayable": false, "status": "needs_review" }] }] },
+    { "id": "quran", "title": "قرآن، هدیه‌ها و مطالعات", "iconMediaId": "star", "colorKey": "purple", "status": "needs_review", "units": [{ "id": "qr_g5_u1", "unitNumber": 1, "title": "خط زمان تاریخ (به‌زودی)", "isFree": true, "isPlayable": false, "status": "needs_review", "levels": [{ "id": "qr_g5_u1_l1", "levelNumber": 1, "title": "سفر در تاریخ ایران", "learningGoal": "به‌زودی", "isPlayable": false, "status": "needs_review" }] }] }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "grade": 6,
+  "title": "پایه ششم",
+  "landTitle": "سرزمین ششم: قلعه قهرمانان",
+  "status": "needs_review",
+  "sourceRef": "chap.sch.ir — کتب درسی پایه ششم دبستان (نیازمند بررسی نهایی)",
+  "subjects": [
+    { "id": "farsi", "title": "فارسی ششم", "iconMediaId": "book", "colorKey": "pink", "status": "needs_review", "units": [{ "id": "fa_g6_u1", "unitNumber": 1, "title": "شناخت (به‌زودی)", "isFree": true, "isPlayable": false, "status": "needs_review", "levels": [{ "id": "fa_g6_u1_l1", "levelNumber": 1, "title": "آزمون تعاملی فصل", "learningGoal": "به‌زودی", "isPlayable": false, "status": "needs_review" }] }] },
+    { "id": "math", "title": "ریاضی ششم", "iconMediaId": "number_3", "colorKey": "turquoise", "status": "needs_review", "units": [{ "id": "ma_g6_u1", "unitNumber": 1, "title": "عدد و الگوها (به‌زودی)", "isFree": true, "isPlayable": false, "status": "needs_review", "levels": [{ "id": "ma_g6_u1_l1", "levelNumber": 1, "title": "معمای بخش‌پذیری", "learningGoal": "به‌زودی", "isPlayable": false, "status": "needs_review" }] }] },
+    { "id": "science", "title": "علوم ششم", "iconMediaId": "tree", "colorKey": "green", "status": "needs_review", "units": [{ "id": "sc_g6_u1", "unitNumber": 1, "title": "پژوهش و آزمایشگاه (به‌زودی)", "isFree": true, "isPlayable": false, "status": "needs_review", "levels": [{ "id": "sc_g6_u1_l1", "levelNumber": 1, "title": "زنگ کاوش", "learningGoal": "به‌زودی", "isPlayable": false, "status": "needs_review" }] }] },
+    { "id": "quran", "title": "قرآن، هدیه‌ها و مطالعات", "iconMediaId": "star", "colorKey": "purple", "status": "needs_review", "units": [{ "id": "qr_g6_u1", "unitNumber": 1, "title": "نقشه جهان و تاریخ (به‌زودی)", "isFree": true, "isPlayable": false, "status": "needs_review", "levels": [{ "id": "qr_g6_u1_l1", "levelNumber": 1, "title": "آشنایی با قاره‌ها", "learningGoal": "به‌زودی", "isPlayable": false, "status": "needs_review" }] }] }
+  ]
+}

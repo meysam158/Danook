@@ -1,0 +1,13 @@
+{
+  "grade": 4,
+  "title": "پایه چهارم",
+  "landTitle": "سرزمین چهارم: کوهستان علم",
+  "status": "needs_review",
+  "sourceRef": "chap.sch.ir — کتب درسی پایه چهارم دبستان (نیازمند بررسی نهایی)",
+  "subjects": [
+    { "id": "farsi", "title": "فارسی چهارم", "iconMediaId": "book", "colorKey": "pink", "status": "needs_review", "units": [{ "id": "fa_g4_u1", "unitNumber": 1, "title": "آفرینش (به‌زودی)", "isFree": true, "isPlayable": false, "status": "needs_review", "levels": [{ "id": "fa_g4_u1_l1", "levelNumber": 1, "title": "شعر و درک مطلب", "learningGoal": "به‌زودی", "isPlayable": false, "status": "needs_review" }] }] },
+    { "id": "math", "title": "ریاضی چهارم", "iconMediaId": "number_3", "colorKey": "turquoise", "status": "needs_review", "units": [{ "id": "ma_g4_u1", "unitNumber": 1, "title": "اعداد و الگوها (به‌زودی)", "isFree": true, "isPlayable": false, "status": "needs_review", "levels": [{ "id": "ma_g4_u1_l1", "levelNumber": 1, "title": "معمای عددهای بزرگ", "learningGoal": "به‌زودی", "isPlayable": false, "status": "needs_review" }] }] },
+    { "id": "science", "title": "علوم چهارم", "iconMediaId": "tree", "colorKey": "green", "status": "needs_review", "units": [{ "id": "sc_g4_u1", "unitNumber": 1, "title": "شبیه‌سازی علمی (به‌زودی)", "isFree": true, "isPlayable": false, "status": "needs_review", "levels": [{ "id": "sc_g4_u1_l1", "levelNumber": 1, "title": "آزمایشگاه زنگ علوم", "learningGoal": "به‌زودی", "isPlayable": false, "status": "needs_review" }] }] },
+    { "id": "quran", "title": "قرآن، هدیه‌ها و مطالعات", "iconMediaId": "star", "colorKey": "purple", "status": "needs_review", "units": [{ "id": "qr_g4_u1", "unitNumber": 1, "title": "نقشه جغرافیا و تاریخ (به‌زودی)", "isFree": true, "isPlayable": false, "status": "needs_review", "levels": [{ "id": "qr_g4_u1_l1", "levelNumber": 1, "title": "ایران زیبا", "learningGoal": "به‌زودی", "isPlayable": false, "status": "needs_review" }] }] }
+  ]
+}

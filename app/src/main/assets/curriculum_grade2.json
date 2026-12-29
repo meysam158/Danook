@@ -1,0 +1,49 @@
+{
+  "grade": 2,
+  "title": "پایه دوم",
+  "landTitle": "سرزمین دوم: دشت رنگین‌کمان",
+  "status": "needs_review",
+  "sourceRef": "chap.sch.ir — کتب درسی پایه دوم دبستان (نیازمند بررسی نهایی)",
+  "subjects": [
+    {
+      "id": "farsi",
+      "title": "فارسی دوم",
+      "iconMediaId": "book",
+      "colorKey": "pink",
+      "status": "needs_review",
+      "units": [
+        { "id": "fa_g2_u1", "unitNumber": 1, "title": "کتابخانه کلاس ما (به‌زودی)", "isFree": true, "isPlayable": false, "status": "needs_review", "levels": [{ "id": "fa_g2_u1_l1", "levelNumber": 1, "title": "داستان آغاز سال", "learningGoal": "به‌زودی", "isPlayable": false, "status": "needs_review" }] }
+      ]
+    },
+    {
+      "id": "math",
+      "title": "ریاضی دوم",
+      "iconMediaId": "number_3",
+      "colorKey": "turquoise",
+      "status": "needs_review",
+      "units": [
+        { "id": "ma_g2_u1", "unitNumber": 1, "title": "عدد و الگوهای دو رقمی (به‌زودی)", "isFree": true, "isPlayable": false, "status": "needs_review", "levels": [{ "id": "ma_g2_u1_l1", "levelNumber": 1, "title": "ده‌تایی و یکی", "learningGoal": "به‌زودی", "isPlayable": false, "status": "needs_review" }] }
+      ]
+    },
+    {
+      "id": "science",
+      "title": "علوم دوم",
+      "iconMediaId": "tree",
+      "colorKey": "green",
+      "status": "needs_review",
+      "units": [
+        { "id": "sc_g2_u1", "unitNumber": 1, "title": "زنگ علوم (به‌زودی)", "isFree": true, "isPlayable": false, "status": "needs_review", "levels": [{ "id": "sc_g2_u1_l1", "levelNumber": 1, "title": "آب و هوا", "learningGoal": "به‌زودی", "isPlayable": false, "status": "needs_review" }] }
+      ]
+    },
+    {
+      "id": "quran",
+      "title": "قرآن و هدیه‌ها",
+      "iconMediaId": "star",
+      "colorKey": "purple",
+      "status": "needs_review",
+      "units": [
+        { "id": "qr_g2_u1", "unitNumber": 1, "title": "داستان‌های مهربانی (به‌زودی)", "isFree": true, "isPlayable": false, "status": "needs_review", "levels": [{ "id": "qr_g2_u1_l1", "levelNumber": 1, "title": "نعمت‌های خدا", "learningGoal": "به‌زودی", "isPlayable": false, "status": "needs_review" }] }
+      ]
+    }
+  ]
+}

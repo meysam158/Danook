@@ -1,0 +1,645 @@
+{
+  "grade": 1,
+  "title": "پایه اول",
+  "landTitle": "سرزمین اول: باغ دانه‌ها",
+  "status": "verified",
+  "subjects": [
+    {
+      "id": "farsi",
+      "title": "فارسی اول",
+      "iconMediaId": "book",
+      "colorKey": "pink",
+      "status": "verified",
+      "units": [
+        {
+          "id": "fa_g1_u1",
+          "unitNumber": 1,
+          "title": "فصل ۱: نگاره‌ها (آغاز)",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "verified",
+          "levels": [
+            {
+              "id": "fa_g1_u1_l1",
+              "levelNumber": 1,
+              "title": "سلام به مدرسه و صداها",
+              "learningGoal": "آشنایی با وسایل مدرسه، شنیدن دقیق و جفت‌سازی تصاویر مرتبط",
+              "isPlayable": true,
+              "status": "verified",
+              "rewardCoins": 25,
+              "explanation": "در این درس کودک با دیدن تصاویر مدرسه و شنیدن صداها آماده شروع نوشتن و خواندن می‌شود.",
+              "mediaIds": ["school", "book", "pencil", "bag", "sun", "apple"],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "سلام دوست مهربونم! امروز اولین روز باغ مدرسه‌ست. دانوک خیلی هیجان‌زده‌ست!",
+                  "audioId": "vo_fa_l1_s1",
+                  "mediaId": "school",
+                  "mood": "WAVE"
+                },
+                {
+                  "id": "s2",
+                  "text": "دانوک کیفش رو پر از مداد و کتاب کرده تا با تو کلی بازی جدید یاد بگیره!",
+                  "audioId": "vo_fa_l1_s2",
+                  "mediaId": "bag",
+                  "mood": "HAPPY"
+                }
+              ],
+              "teachingCard": {
+                "title": "وسایل مدرسه را بشناسیم",
+                "subtitle": "روی هر تصویر بزن تا اسمش را بشنوی",
+                "audioId": "vo_fa_l1_teach",
+                "items": [
+                  { "label": "کتاب", "subLabel": "قصه می‌خوانیم", "mediaId": "book", "audioId": "vo_word_ketab" },
+                  { "label": "مداد", "subLabel": "خط می‌کشیم", "mediaId": "pencil", "audioId": "vo_word_medad" },
+                  { "label": "کیف", "subLabel": "وسایل را می‌گذاریم", "mediaId": "bag", "audioId": "vo_word_kif" },
+                  { "label": "سیب", "subLabel": "خوراکی سالم", "mediaId": "apple", "audioId": "vo_word_sib" }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "fa_l1_g1",
+                  "type": "tap_correct",
+                  "instruction": "کدام تصویر «کتاب» است؟ رویش بزن!",
+                  "hint": "کتابی که پر از قصه‌های قشنگه!",
+                  "audioId": "vo_fa_l1_g1",
+                  "options": [
+                    { "id": "o1", "label": "توپ", "mediaId": "ball", "isCorrect": false },
+                    { "id": "o2", "label": "کتاب", "mediaId": "book", "isCorrect": true },
+                    { "id": "o3", "label": "درخت", "mediaId": "tree", "isCorrect": false },
+                    { "id": "o4", "label": "گل", "mediaId": "flower", "isCorrect": false }
+                  ]
+                },
+                {
+                  "id": "fa_l1_g2",
+                  "type": "matching_pairs",
+                  "instruction": "هر وسیله را به جفت خودش وصل کن!",
+                  "hint": "روی یکی از کارت‌های راست و بعد جفتش در چپ بزن.",
+                  "audioId": "vo_fa_l1_g2",
+                  "pairs": [
+                    { "id": "p1", "leftLabel": "مداد", "leftMediaId": "pencil", "rightLabel": "کتاب", "rightMediaId": "book" },
+                    { "id": "p2", "leftLabel": "سیب", "leftMediaId": "apple", "rightLabel": "درخت", "rightMediaId": "tree" },
+                    { "id": "p3", "leftLabel": "ماهی", "leftMediaId": "fish", "rightLabel": "آب", "rightMediaId": "water" }
+                  ]
+                },
+                {
+                  "id": "fa_l1_g3",
+                  "type": "listen_choose",
+                  "instruction": "گوش کن و تصویر «سیب» را انتخاب کن!",
+                  "hint": "دکمه بلندگو را بزن و سیب قرمز خوشمزه را پیدا کن.",
+                  "audioId": "vo_fa_l1_g3",
+                  "targetValue": "سیب",
+                  "options": [
+                    { "id": "o1", "label": "سیب", "mediaId": "apple", "audioId": "vo_word_sib", "isCorrect": true },
+                    { "id": "o2", "label": "خورشید", "mediaId": "sun", "audioId": "vo_word_khorshid", "isCorrect": false },
+                    { "id": "o3", "label": "پروانه", "mediaId": "butterfly", "audioId": "vo_word_parvaneh", "isCorrect": false }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "fa_l1_final",
+                "type": "balloon_pop",
+                "instruction": "بادکنک‌های حرف «ب» را بترکان!",
+                "hint": "دنبال بادکنک‌هایی بگرد که «ب» دارند.",
+                "audioId": "vo_fa_l1_final",
+                "targetValue": "ب",
+                "options": [
+                  { "id": "b1", "label": "ب", "isCorrect": true },
+                  { "id": "b2", "label": "م", "isCorrect": false },
+                  { "id": "b3", "label": "ب", "isCorrect": true },
+                  { "id": "b4", "label": "س", "isCorrect": false },
+                  { "id": "b5", "label": "ب", "isCorrect": true },
+                  { "id": "b6", "label": "آ", "isCorrect": false }
+                ]
+              }
+            },
+            {
+              "id": "fa_g1_u1_l2",
+              "levelNumber": 2,
+              "title": "بازی با نشانه «آ / ا»",
+              "learningGoal": "آشنایی با نوشتن حرف «آ»، دسته‌بندی واژه‌ها و تقویت حافظه دیداری",
+              "isPlayable": true,
+              "status": "verified",
+              "rewardCoins": 30,
+              "explanation": "نشانه «آ» اولین حرفی است که بچه‌ها در نگاره‌ها با آن آشنا می‌شوند و مثل کلاه قشنگ روی سر الف می‌نشیند.",
+              "mediaIds": ["water", "apple", "sun", "star", "cloud"],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "امروز یک حرف خیلی باحال با خودش کلاه آورده! اسمش «آ» هست، مثل «آسمان» و «آب»!",
+                  "audioId": "vo_fa_l2_s1",
+                  "mediaId": "water",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "بیا با انگشت‌مون مسیر درخشان «آ» رو بکشیم و کلی ستاره جمع کنیم.",
+                  "audioId": "vo_fa_l2_s2",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "واژه‌هایی که با «آ» شروع می‌شوند",
+                "subtitle": "گوش کن و تکرار کن",
+                "audioId": "vo_fa_l2_teach",
+                "items": [
+                  { "label": "آب", "subLabel": "صدای اول: آ", "mediaId": "water", "audioId": "vo_word_ab" },
+                  { "label": "آفتاب", "subLabel": "صدای اول: آ", "mediaId": "sun", "audioId": "vo_word_aftab" },
+                  { "label": "آسمان", "subLabel": "صدای اول: آ", "mediaId": "cloud", "audioId": "vo_word_aseman" },
+                  { "label": "آناناس", "subLabel": "میوه شیرین", "mediaId": "apple", "audioId": "vo_word_sib" }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "fa_l2_g1",
+                  "type": "letter_tracing",
+                  "instruction": "با انگشت روی حرف «آ» بکش!",
+                  "hint": "اول خط راست را از بالا به پایین بکش و بعد کلاهش را.",
+                  "audioId": "vo_fa_l2_g1",
+                  "targetValue": "آ"
+                },
+                {
+                  "id": "fa_l2_g2",
+                  "type": "drag_drop",
+                  "instruction": "هر تصویر را در سبد درستش بگذار!",
+                  "hint": "«آب» و «آفتاب» صدای اول‌شان «آ» است.",
+                  "audioId": "vo_fa_l2_g2",
+                  "baskets": [
+                    { "id": "b_aa", "label": "شروع با «آ»", "mediaId": "water" },
+                    { "id": "b_s", "label": "شروع با «س»", "mediaId": "apple" }
+                  ],
+                  "options": [
+                    { "id": "d1", "label": "آب", "mediaId": "water", "basketId": "b_aa" },
+                    { "id": "d2", "label": "سیب", "mediaId": "apple", "basketId": "b_s" },
+                    { "id": "d3", "label": "آفتاب", "mediaId": "sun", "basketId": "b_aa" },
+                    { "id": "d4", "label": "ستاره", "mediaId": "star", "basketId": "b_s" }
+                  ]
+                },
+                {
+                  "id": "fa_l2_g3",
+                  "type": "memory_cards",
+                  "instruction": "کارت‌های جفت را پیدا کن!",
+                  "hint": "روی دو کارت بزن و جای آن‌ها را یادت نگه دار.",
+                  "audioId": "vo_fa_l2_g3",
+                  "pairs": [
+                    { "id": "m1", "leftLabel": "آب", "leftMediaId": "water", "rightLabel": "آب", "rightMediaId": "water" },
+                    { "id": "m2", "leftLabel": "آفتاب", "leftMediaId": "sun", "rightLabel": "آفتاب", "rightMediaId": "sun" },
+                    { "id": "m3", "leftLabel": "ستاره", "leftMediaId": "star", "rightLabel": "ستاره", "rightMediaId": "star" }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "fa_l2_final",
+                "type": "balloon_pop",
+                "instruction": "بادکنک‌های «آ» را بترکان!",
+                "hint": "به کلاه بالای «آ» خوب نگاه کن!",
+                "audioId": "vo_fa_l2_final",
+                "targetValue": "آ",
+                "options": [
+                  { "id": "b1", "label": "آ", "isCorrect": true },
+                  { "id": "b2", "label": "د", "isCorrect": false },
+                  { "id": "b3", "label": "آ", "isCorrect": true },
+                  { "id": "b4", "label": "ر", "isCorrect": false },
+                  { "id": "b5", "label": "آ", "isCorrect": true },
+                  { "id": "b6", "label": "ب", "isCorrect": false }
+                ]
+              }
+            },
+            {
+              "id": "fa_g1_u1_l3",
+              "levelNumber": 3,
+              "title": "اولین واژه من: «آب» و «ب»",
+              "learningGoal": "ساخت واژه دوحرفی «آب»، نوشتن حرف «ب» و تشخیص شنیداری",
+              "isPlayable": true,
+              "status": "verified",
+              "rewardCoins": 35,
+              "explanation": "ترکیب دو نشانه ساده «آ» و «ب» نخستین تجربه خواندن مستقل کودک است.",
+              "mediaIds": ["water", "bird", "house", "flower"],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "وای! پرنده کوچولو تشنه شده و دنبال یک قطره «آب» خنک می‌گرده.",
+                  "audioId": "vo_fa_l3_s1",
+                  "mediaId": "bird",
+                  "mood": "THINKING"
+                },
+                {
+                  "id": "s2",
+                  "text": "بیا با کنار هم گذاشتن حرف‌های «آ» و «ب» براش کلمه جادویی «آب» رو بسازیم!",
+                  "audioId": "vo_fa_l3_s2",
+                  "mediaId": "water",
+                  "mood": "HAPPY"
+                }
+              ],
+              "teachingCard": {
+                "title": "ترکیب جادویی «آ» + «ب»",
+                "subtitle": "از راست به چپ می‌خوانیم",
+                "audioId": "vo_fa_l3_teach",
+                "items": [
+                  { "label": "آ", "subLabel": "حرف اول", "mediaId": "sun", "audioId": "vo_letter_aa" },
+                  { "label": "ب", "subLabel": "حرف دوم", "mediaId": "bird", "audioId": "vo_letter_b" },
+                  { "label": "آب", "subLabel": "کلمه ساخته‌شده", "mediaId": "water", "audioId": "vo_word_ab" }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "fa_l3_g1",
+                  "type": "word_builder",
+                  "instruction": "با کاشی‌های حروف کلمه «آب» را بساز!",
+                  "hint": "اول «آ» و بعد «ب» را بزن.",
+                  "audioId": "vo_fa_l3_g1",
+                  "targetValue": "آب",
+                  "letters": ["آ", "ب", "س", "م"],
+                  "mediaId": "water"
+                },
+                {
+                  "id": "fa_l3_g2",
+                  "type": "letter_tracing",
+                  "instruction": "روی حرف «ب» با انگشت بکش!",
+                  "hint": "مثل یک قایق با یک نقطه زیرش!",
+                  "audioId": "vo_fa_l3_g2",
+                  "targetValue": "ب"
+                },
+                {
+                  "id": "fa_l3_g3",
+                  "type": "listen_choose",
+                  "instruction": "کدام تصویر «پرنده» است؟",
+                  "hint": "پرنده بال دارد و آواز می‌خواند!",
+                  "audioId": "vo_fa_l3_g3",
+                  "targetValue": "پرنده",
+                  "options": [
+                    { "id": "o1", "label": "خانه", "mediaId": "house", "isCorrect": false },
+                    { "id": "o2", "label": "پرنده", "mediaId": "bird", "isCorrect": true },
+                    { "id": "o3", "label": "نان", "mediaId": "bread", "isCorrect": false }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "fa_l3_final",
+                "type": "word_builder",
+                "instruction": "چالش پایانی: کلمه «بابا» را بساز!",
+                "hint": "ب + ا + ب + ا = بابا!",
+                "audioId": "vo_fa_l3_final",
+                "targetValue": "بابا",
+                "letters": ["ب", "ا", "ب", "ا", "د"],
+                "mediaId": "smile"
+              }
+            }
+          ]
+        },
+        {
+          "id": "fa_g1_u2",
+          "unitNumber": 2,
+          "title": "فصل ۲: نشانه‌های تازه (ب، م، س)",
+          "isFree": false,
+          "isPlayable": false,
+          "status": "needs_review",
+          "sourceRef": "chap.sch.ir — فارسی اول فصل ۲ (نیازمند بررسی توالی نشانه‌ها)",
+          "levels": [
+            { "id": "fa_g1_u2_l1", "levelNumber": 1, "title": "نشانه ب و م", "learningGoal": "نیازمند بررسی نهایی ترتیب نشانه‌ها", "isPlayable": false, "status": "needs_review" },
+            { "id": "fa_g1_u2_l2", "levelNumber": 2, "title": "نشانه س و د", "learningGoal": "نیازمند بررسی نهایی", "isPlayable": false, "status": "needs_review" }
+          ]
+        },
+        {
+          "id": "fa_g1_u3",
+          "unitNumber": 3,
+          "title": "فصل ۳: داستان‌های کوتاه من",
+          "isFree": false,
+          "isPlayable": false,
+          "status": "needs_review",
+          "sourceRef": "chap.sch.ir — فارسی اول فصل ۳ (نیازمند بررسی نهایی)",
+          "levels": [
+            { "id": "fa_g1_u3_l1", "levelNumber": 1, "title": "خواندن جمله‌های ساده", "learningGoal": "نیازمند بررسی نهایی", "isPlayable": false, "status": "needs_review" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "title": "ریاضی اول",
+      "iconMediaId": "number_3",
+      "colorKey": "turquoise",
+      "status": "verified",
+      "units": [
+        {
+          "id": "ma_g1_u1",
+          "unitNumber": 1,
+          "title": "فصل ۱: عدد و رقم ۱ تا ۵ و الگوها",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "verified",
+          "levels": [
+            {
+              "id": "ma_g1_u1_l1",
+              "levelNumber": 1,
+              "title": "شمارش ۱ تا ۳ با دانوک",
+              "learningGoal": "شمارش اشیاء یک‌به‌یک و شناخت عددهای ۱، ۲ و ۳",
+              "isPlayable": true,
+              "status": "verified",
+              "rewardCoins": 25,
+              "explanation": "کودک با لمس هر شیء و شنیدن نام عدد، مفهوم شمارش یک‌به‌یک (تطابق یک به یک) را یاد می‌گیرد.",
+              "mediaIds": ["apple", "star", "ball", "train"],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "دانوک می‌خواد برای پیک‌نیک سیب‌های قشنگ باغ رو بشماره. کمکش می‌کنی؟",
+                  "audioId": "vo_ma_l1_s1",
+                  "mediaId": "apple",
+                  "mood": "WAVE"
+                },
+                {
+                  "id": "s2",
+                  "text": "بگو: یک، دو، سه! آفرین، شمارش خیلی لذت‌بخشه!",
+                  "audioId": "vo_ma_l1_s2",
+                  "mediaId": "star",
+                  "mood": "HAPPY"
+                }
+              ],
+              "teachingCard": {
+                "title": "عددهای ۱ تا ۳",
+                "subtitle": "روی هر عدد بزن تا بشنوی",
+                "audioId": "vo_ma_l1_teach",
+                "items": [
+                  { "label": "۱ (یک)", "subLabel": "یک خورشید", "mediaId": "sun", "audioId": "vo_num_1" },
+                  { "label": "۲ (دو)", "subLabel": "دو پرنده", "mediaId": "bird", "audioId": "vo_num_2" },
+                  { "label": "۳ (سه)", "subLabel": "سه سیب", "mediaId": "apple", "audioId": "vo_num_3" }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "ma_l1_g1",
+                  "type": "counting_objects",
+                  "instruction": "روی سیب‌ها یکی‌یکی بزن تا ۳ تا بشماریم!",
+                  "hint": "هر سیب را فقط یک بار لمس کن تا روشن شود.",
+                  "audioId": "vo_ma_l1_g1",
+                  "targetNumber": 3,
+                  "mediaId": "apple"
+                },
+                {
+                  "id": "ma_l1_g2",
+                  "type": "tap_correct",
+                  "instruction": "عدد «۲» را پیدا کن و رویش بزن!",
+                  "hint": "عدد دو مثل یک سرکج قشنگه!",
+                  "audioId": "vo_ma_l1_g2",
+                  "options": [
+                    { "id": "n1", "label": "۱", "mediaId": "number_1", "isCorrect": false },
+                    { "id": "n2", "label": "۲", "mediaId": "number_2", "isCorrect": true },
+                    { "id": "n3", "label": "۳", "mediaId": "number_3", "isCorrect": false }
+                  ]
+                },
+                {
+                  "id": "ma_l1_g3",
+                  "type": "memory_cards",
+                  "instruction": "جفت کارت‌های عددها را پیدا کن!",
+                  "hint": "هر عدد دو تا کارت هم‌شکل دارد.",
+                  "audioId": "vo_ma_l1_g3",
+                  "pairs": [
+                    { "id": "p1", "leftLabel": "۱", "leftMediaId": "number_1", "rightLabel": "۱", "rightMediaId": "number_1" },
+                    { "id": "p2", "leftLabel": "۲", "leftMediaId": "number_2", "rightLabel": "۲", "rightMediaId": "number_2" },
+                    { "id": "p3", "leftLabel": "۳", "leftMediaId": "number_3", "rightLabel": "۳", "rightMediaId": "number_3" }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "ma_l1_final",
+                "type": "number_train",
+                "instruction": "واگن‌های قطار را از کوچک به بزرگ بچین!",
+                "hint": "اول ۱، بعد ۲ و آخر ۳!",
+                "audioId": "vo_ma_l1_final",
+                "numbers": [3, 1, 2],
+                "ascending": true
+              }
+            },
+            {
+              "id": "ma_g1_u1_l2",
+              "levelNumber": 2,
+              "title": "شمارش ۴ و ۵ و قطار عددها",
+              "learningGoal": "شناخت عددهای ۴ و ۵، مرتب‌سازی صعودی و دسته‌بندی عددی",
+              "isPlayable": true,
+              "status": "verified",
+              "rewardCoins": 30,
+              "explanation": "تسلط بر شمارش و ترتیب عددهای ۱ تا ۵ پایه درک جمع و تفریق در فصل‌های بعدی است.",
+              "mediaIds": ["star", "ball", "train", "flower"],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "قطار رنگارنگ عددها رسیده به ایستگاه! واگن‌های ۴ و ۵ هم می‌خوان سوار شن!",
+                  "audioId": "vo_ma_l2_s1",
+                  "mediaId": "train",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "بیا ستاره‌های شب رو بشماریم و واگن‌ها رو درست بچینیم.",
+                  "audioId": "vo_ma_l2_s2",
+                  "mediaId": "star",
+                  "mood": "VICTORY_DANCE"
+                }
+              ],
+              "teachingCard": {
+                "title": "عددهای ۴ و ۵",
+                "subtitle": "یک دست کامل ۵ انگشت دارد!",
+                "audioId": "vo_ma_l2_teach",
+                "items": [
+                  { "label": "۴ (چهار)", "subLabel": "چهار گل", "mediaId": "number_4", "audioId": "vo_num_4" },
+                  { "label": "۵ (پنج)", "subLabel": "پنج ستاره", "mediaId": "number_5", "audioId": "vo_num_5" }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "ma_l2_g1",
+                  "type": "counting_objects",
+                  "instruction": "۵ ستاره درخشان را یکی‌یکی بشمار!",
+                  "hint": "روی هر ستاره بزن تا رنگش روشن شود.",
+                  "audioId": "vo_ma_l2_g1",
+                  "targetNumber": 5,
+                  "mediaId": "star"
+                },
+                {
+                  "id": "ma_l2_g2",
+                  "type": "number_train",
+                  "instruction": "واگن‌ها را از ۱ تا ۵ مرتب کن!",
+                  "hint": "از کوچک‌ترین عدد شروع کن.",
+                  "audioId": "vo_ma_l2_g2",
+                  "numbers": [4, 2, 5, 1, 3],
+                  "ascending": true
+                },
+                {
+                  "id": "ma_l2_g3",
+                  "type": "drag_drop",
+                  "instruction": "عددهای کوچک و بزرگ را در سبد درستشان بگذار!",
+                  "hint": "۱ و ۲ کوچک‌تر از ۳ هستند، ۴ و ۵ بزرگ‌تر از ۳!",
+                  "audioId": "vo_ma_l2_g3",
+                  "baskets": [
+                    { "id": "b_small", "label": "کوچک‌تر از ۳", "mediaId": "number_1" },
+                    { "id": "b_big", "label": "بزرگ‌تر از ۳", "mediaId": "number_5" }
+                  ],
+                  "options": [
+                    { "id": "d1", "label": "۱", "mediaId": "number_1", "basketId": "b_small" },
+                    { "id": "d2", "label": "۲", "mediaId": "number_2", "basketId": "b_small" },
+                    { "id": "d3", "label": "۴", "mediaId": "number_4", "basketId": "b_big" },
+                    { "id": "d4", "label": "۵", "mediaId": "number_5", "basketId": "b_big" }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "ma_l2_final",
+                "type": "balloon_pop",
+                "instruction": "بادکنک‌های عدد «۵» را بترکان!",
+                "hint": "عدد پنج مثل یک قلب برعکسه!",
+                "audioId": "vo_ma_l2_final",
+                "targetValue": "۵",
+                "options": [
+                  { "id": "b1", "label": "۵", "isCorrect": true },
+                  { "id": "b2", "label": "۲", "isCorrect": false },
+                  { "id": "b3", "label": "۴", "isCorrect": false },
+                  { "id": "b4", "label": "۵", "isCorrect": true },
+                  { "id": "b5", "label": "۳", "isCorrect": false },
+                  { "id": "b6", "label": "۵", "isCorrect": true }
+                ]
+              }
+            },
+            {
+              "id": "ma_g1_u1_l3",
+              "levelNumber": 3,
+              "title": "الگوها و فروشگاه خوراکی دانوک",
+              "learningGoal": "درک الگوهای تکرارشونده و ترکیب سکه‌ها تا مجموع ۵",
+              "isPlayable": true,
+              "status": "verified",
+              "rewardCoins": 35,
+              "explanation": "فروشگاه بازی دانوک جمع ساده عددهای ۱ تا ۵ را در موقعیت واقعی و شاد تمرین می‌دهد.",
+              "mediaIds": ["cookie", "milk", "flower", "ball", "teddy"],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "امروز نوبت بازی مغازه‌ست! می‌خوایم با سکه‌های رنگی برای دانوک خوراکی خوشمزه بخریم!",
+                  "audioId": "vo_ma_l3_s1",
+                  "mediaId": "cookie",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "یادت باشه همیشه قیمت روی خوراکی رو با سکه‌هات بسنجی!",
+                  "audioId": "vo_ma_l3_s2",
+                  "mediaId": "milk",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "جمع ساده با سکه",
+                "subtitle": "دو تا سکه ۱ + یک سکه ۲ = ۴ سکه",
+                "audioId": "vo_ma_l3_teach",
+                "items": [
+                  { "label": "کلوچه", "subLabel": "۳ سکه", "mediaId": "cookie", "audioId": "vo_word_cookie" },
+                  { "label": "شیر", "subLabel": "۴ سکه", "mediaId": "milk", "audioId": "vo_word_milk" },
+                  { "label": "توپ", "subLabel": "۵ سکه", "mediaId": "ball", "audioId": "vo_word_ball" }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "ma_l3_g1",
+                  "type": "matching_pairs",
+                  "instruction": "هر الگو را به جفت خودش وصل کن!",
+                  "hint": "شکل‌ها و رنگ‌های مشابه را جفت کن.",
+                  "audioId": "vo_ma_l3_g1",
+                  "pairs": [
+                    { "id": "p1", "leftLabel": "گل", "leftMediaId": "flower", "rightLabel": "پروانه", "rightMediaId": "butterfly" },
+                    { "id": "p2", "leftLabel": "شیر", "leftMediaId": "milk", "rightLabel": "کلوچه", "rightMediaId": "cookie" },
+                    { "id": "p3", "leftLabel": "خورشید", "leftMediaId": "sun", "rightLabel": "ابر", "rightMediaId": "cloud" }
+                  ]
+                },
+                {
+                  "id": "ma_l3_g2",
+                  "type": "danook_shop",
+                  "instruction": "برای دانوک یک «کلوچه» ۳ سکه‌ای بخر!",
+                  "hint": "روی سکه‌ها بزن تا جمعشان دقیقاً ۳ شود.",
+                  "audioId": "vo_ma_l3_g2",
+                  "targetValue": "کلوچه خوشمزه",
+                  "targetNumber": 3,
+                  "mediaId": "cookie",
+                  "shopCoins": [1, 1, 2, 3]
+                },
+                {
+                  "id": "ma_l3_g3",
+                  "type": "number_train",
+                  "instruction": "قطار را از بزرگ به کوچک بچین!",
+                  "hint": "این بار از ۴ شروع کن و به سمت ۱ برو.",
+                  "audioId": "vo_ma_l3_g3",
+                  "numbers": [2, 4, 1, 3],
+                  "ascending": false
+                }
+              ],
+              "finalChallenge": {
+                "id": "ma_l3_final",
+                "type": "danook_shop",
+                "instruction": "چالش پایانی: یک «خرس مهربان» ۵ سکه‌ای بخر!",
+                "hint": "می‌توانی ۳ و ۲ یا ۲ و ۲ و ۱ را انتخاب کنی!",
+                "audioId": "vo_ma_l3_final",
+                "targetValue": "خرس مهربان",
+                "targetNumber": 5,
+                "mediaId": "teddy",
+                "shopCoins": [1, 2, 2, 3, 1]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ma_g1_u2",
+          "unitNumber": 2,
+          "title": "فصل ۲: جمع و تفریق (به‌زودی)",
+          "isFree": false,
+          "isPlayable": false,
+          "status": "needs_review",
+          "sourceRef": "chap.sch.ir — ریاضی اول فصل ۲ (نیازمند بررسی نهایی)",
+          "levels": [
+            { "id": "ma_g1_u2_l1", "levelNumber": 1, "title": "جمع با انگشت‌ها", "learningGoal": "نیازمند بررسی نهایی", "isPlayable": false, "status": "needs_review" },
+            { "id": "ma_g1_u2_l2", "levelNumber": 2, "title": "تفریق داستانی", "learningGoal": "نیازمند بررسی نهایی", "isPlayable": false, "status": "needs_review" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "title": "علوم اول",
+      "iconMediaId": "tree",
+      "colorKey": "green",
+      "status": "needs_review",
+      "sourceRef": "chap.sch.ir — علوم اول دبستان (نیازمند بررسی نهایی)",
+      "units": [
+        {
+          "id": "sc_g1_u1",
+          "unitNumber": 1,
+          "title": "زنگ علوم: دنیای زنده (به‌زودی)",
+          "isFree": true,
+          "isPlayable": false,
+          "status": "needs_review",
+          "levels": [
+            { "id": "sc_g1_u1_l1", "levelNumber": 1, "title": "گیاهان و حیوانات باغ", "learningGoal": "نیازمند بررسی نهایی", "isPlayable": false, "status": "needs_review" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quran",
+      "title": "قرآن و هدیه‌ها",
+      "iconMediaId": "star",
+      "colorKey": "purple",
+      "status": "needs_review",
+      "sourceRef": "chap.sch.ir — قرآن و هدیه‌های آسمان اول دبستان (نیازمند بررسی نهایی)",
+      "units": [
+        {
+          "id": "qr_g1_u1",
+          "unitNumber": 1,
+          "title": "با یاد خدا (به‌زودی)",
+          "isFree": true,
+          "isPlayable": false,
+          "status": "needs_review",
+          "levels": [
+            { "id": "qr_g1_u1_l1", "levelNumber": 1, "title": "مهربانی با هم", "learningGoal": "نیازمند بررسی نهایی", "isPlayable": false, "status": "needs_review" }
+          ]
+        }
+      ]
+    }
+  ]
+}
