@@ -6,11 +6,13 @@ plugins {
 }
 
 android {
+  // Keep the namespace aligned with the existing Kotlin source packages.
+  // The installed Android package identity is configured separately below.
   namespace = "com.example"
   compileSdk { version = release(37) { minorApiLevel = 0 } }
 
   defaultConfig {
-    applicationId = "com.aistudio.danook.krvqzm"
+    applicationId = "ir.hooshina.danook"
     minSdk = 24
     targetSdk = 37
     versionCode = 1
