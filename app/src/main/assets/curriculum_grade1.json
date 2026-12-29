@@ -1201,7 +1201,10 @@
             }
           ]
         }
-      ]
+      ],
+      "bookCode": 103,
+      "officialBookUrl": "https://chap.sch.ir/books/14143",
+      "sourceRef": "کتاب رسمی فارسی اول، کد 103، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق"
     },
     {
       "id": "math",
@@ -1882,7 +1885,10 @@
             }
           ]
         }
-      ]
+      ],
+      "bookCode": 105,
+      "officialBookUrl": "https://chap.sch.ir/books/14145",
+      "sourceRef": "کتاب رسمی ریاضی اول، کد 105، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق"
     },
     {
       "id": "science",
@@ -1890,7 +1896,7 @@
       "iconMediaId": "tree",
       "colorKey": "green",
       "status": "needs_review",
-      "sourceRef": "chap.sch.ir — علوم اول دبستان (نیازمند بررسی نهایی)",
+      "sourceRef": "کتاب رسمی علوم اول، کد 106، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
       "units": [
         {
           "id": "sc_g1_u1",
@@ -2223,7 +2229,9 @@
             }
           ]
         }
-      ]
+      ],
+      "bookCode": 106,
+      "officialBookUrl": "https://chap.sch.ir/books/14146"
     },
     {
       "id": "quran",
@@ -2231,7 +2239,7 @@
       "iconMediaId": "star",
       "colorKey": "purple",
       "status": "needs_review",
-      "sourceRef": "chap.sch.ir — قرآن و هدیه‌های آسمان اول دبستان (نیازمند بررسی نهایی)",
+      "sourceRef": "کتاب رسمی قرآن و هدیه‌ها، کد 101، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
       "units": [
         {
           "id": "qr_g1_u1",
@@ -2564,8 +2572,354 @@
             }
           ]
         }
+      ],
+      "bookCode": 101,
+      "officialBookUrl": "https://chap.sch.ir/books/14142"
+    },
+    {
+      "id": "writing",
+      "title": "نگارش فارسی اول",
+      "iconMediaId": "book",
+      "colorKey": "pink",
+      "status": "needs_review",
+      "bookCode": 104,
+      "officialBookUrl": "https://chap.sch.ir/books/14144",
+      "sourceRef": "کتاب رسمی نگارش فارسی اول، کد ۱۰۴، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
+      "units": [
+        {
+          "id": "writing_g1_u1",
+          "unitNumber": 1,
+          "title": "آمادگی نوشتن",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "کتاب نگارش فارسی اول",
+          "levels": [
+            {
+              "id": "writing_g1_extra1",
+              "levelNumber": 1,
+              "title": "شکل و صدای نشانه",
+              "learningGoal": "پیوند نشانه و صدا",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق با کتاب رسمی ۱۴۰۵–۱۴۰۶",
+              "rewardCoins": 30,
+              "explanation": "ماه با صدای م شروع می‌شود.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "در این درس با «شکل و صدای نشانه» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "ماه با صدای م شروع می‌شود.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "شکل و صدای نشانه",
+                "subtitle": "پیوند نشانه و صدا",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "شکل و صدای نشانه",
+                    "subLabel": "پیوند نشانه و صدا",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته",
+                    "subLabel": "ماه با صدای م شروع می‌شود.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "writing_g1_extra1_practice",
+                  "type": "tap_correct",
+                  "instruction": "کدام واژه با صدای «م» آغاز می‌شود؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "a",
+                      "label": "ماه",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "b",
+                      "label": "سیب",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "c",
+                      "label": "باد",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "writing_g1_extra1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام واژه با صدای «م» آغاز می‌شود؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "ماه",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "b",
+                    "label": "سیب",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "c",
+                    "label": "باد",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "writing_g1_extra2",
+              "levelNumber": 2,
+              "title": "واژه‌سازی",
+              "learningGoal": "ترکیب نشانه‌ها",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق با کتاب رسمی ۱۴۰۵–۱۴۰۶",
+              "rewardCoins": 30,
+              "explanation": "حروف وقتی درست کنار هم قرار بگیرند واژه می‌سازند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "در این درس با «واژه‌سازی» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "حروف وقتی درست کنار هم قرار بگیرند واژه می‌سازند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "واژه‌سازی",
+                "subtitle": "ترکیب نشانه‌ها",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "واژه‌سازی",
+                    "subLabel": "ترکیب نشانه‌ها",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته",
+                    "subLabel": "حروف وقتی درست کنار هم قرار بگیرند واژه می‌سازند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "writing_g1_extra2_practice",
+                  "type": "tap_correct",
+                  "instruction": "کدام گزینه یک واژه کامل است؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "a",
+                      "label": "بابا",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "b",
+                      "label": "ب ب",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "c",
+                      "label": "آ ا",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "writing_g1_extra2_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام گزینه یک واژه کامل است؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "بابا",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "b",
+                    "label": "ب ب",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "c",
+                    "label": "آ ا",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "writing_g1_extra3",
+              "levelNumber": 3,
+              "title": "جمله‌نویسی آغازین",
+              "learningGoal": "درک و ساخت جمله ساده",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق با کتاب رسمی ۱۴۰۵–۱۴۰۶",
+              "rewardCoins": 30,
+              "explanation": "جمله کوتاه باید پیام روشن داشته باشد.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "در این درس با «جمله‌نویسی آغازین» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "جمله کوتاه باید پیام روشن داشته باشد.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "جمله‌نویسی آغازین",
+                "subtitle": "درک و ساخت جمله ساده",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "جمله‌نویسی آغازین",
+                    "subLabel": "درک و ساخت جمله ساده",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته",
+                    "subLabel": "جمله کوتاه باید پیام روشن داشته باشد.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "writing_g1_extra3_practice",
+                  "type": "tap_correct",
+                  "instruction": "کدام جمله معنی کامل دارد؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "a",
+                      "label": "بابا آمد.",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "b",
+                      "label": "بابا آ",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "c",
+                      "label": "آمد بابا؟",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "writing_g1_extra3_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام جمله معنی کامل دارد؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "بابا آمد.",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "b",
+                    "label": "بابا آ",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "c",
+                    "label": "آمد بابا؟",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        }
       ]
     }
   ],
-  "sourceRef": "محتوای ترکیبی پایه اول؛ بخش‌های تازه تألیفی و نیازمند تطبیق با کتاب رسمی ۱۴۰۵–۱۴۰۶"
+  "sourceRef": "فهرست رسمی کتاب‌های پایه اول، سال ۱۴۰۵–۱۴۰۶، پایگاه chap.sch.ir؛ محتوای تعاملی دانوک تألیفی و نیازمند تطبیق درس‌به‌درس."
 }

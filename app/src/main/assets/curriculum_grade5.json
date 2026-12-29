@@ -3,7 +3,7 @@
   "title": "پایه پنجم",
   "landTitle": "سرزمین پنجم: شهر ستاره‌ها",
   "status": "needs_review",
-  "sourceRef": "محتوای تألیفی دانوک برای پایه‌های ابتدایی؛ نیازمند بازبینی در برابر نسخه رسمی کتاب‌ها در chap.sch.ir",
+  "sourceRef": "فهرست رسمی کتاب‌های پایه پنجم، سال ۱۴۰۵–۱۴۰۶، پایگاه chap.sch.ir؛ محتوای تعاملی دانوک تألیفی و نیازمند تطبیق درس‌به‌درس.",
   "subjects": [
     {
       "id": "farsi",
@@ -11,7 +11,7 @@
       "iconMediaId": "book",
       "colorKey": "pink",
       "status": "needs_review",
-      "sourceRef": "محتوای تألیفی و تمرینی دانوک؛ نیازمند تطبیق با چاپ رسمی کتاب درسی ۱۴۰۵–۱۴۰۶",
+      "sourceRef": "کتاب رسمی فارسی پنجم، کد 503، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
       "units": [
         {
           "id": "farsi_g5_u1",
@@ -366,7 +366,9 @@
             }
           ]
         }
-      ]
+      ],
+      "bookCode": 503,
+      "officialBookUrl": "https://chap.sch.ir/books/14175"
     },
     {
       "id": "writing",
@@ -374,7 +376,7 @@
       "iconMediaId": "book",
       "colorKey": "pink",
       "status": "needs_review",
-      "sourceRef": "محتوای تألیفی و تمرینی دانوک؛ نیازمند تطبیق با چاپ رسمی کتاب درسی ۱۴۰۵–۱۴۰۶",
+      "sourceRef": "کتاب رسمی نگارش فارسی پنجم، کد 504، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
       "units": [
         {
           "id": "writing_g5_u1",
@@ -729,7 +731,9 @@
             }
           ]
         }
-      ]
+      ],
+      "bookCode": 504,
+      "officialBookUrl": "https://chap.sch.ir/books/14176"
     },
     {
       "id": "math",
@@ -737,7 +741,7 @@
       "iconMediaId": "number_3",
       "colorKey": "turquoise",
       "status": "needs_review",
-      "sourceRef": "محتوای تألیفی و تمرینی دانوک؛ نیازمند تطبیق با چاپ رسمی کتاب درسی ۱۴۰۵–۱۴۰۶",
+      "sourceRef": "کتاب رسمی ریاضی پنجم، کد 505، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
       "units": [
         {
           "id": "math_g5_u1",
@@ -1092,7 +1096,9 @@
             }
           ]
         }
-      ]
+      ],
+      "bookCode": 505,
+      "officialBookUrl": "https://chap.sch.ir/books/14177"
     },
     {
       "id": "science",
@@ -1100,7 +1106,7 @@
       "iconMediaId": "tree",
       "colorKey": "green",
       "status": "needs_review",
-      "sourceRef": "محتوای تألیفی و تمرینی دانوک؛ نیازمند تطبیق با چاپ رسمی کتاب درسی ۱۴۰۵–۱۴۰۶",
+      "sourceRef": "کتاب رسمی علوم تجربی پنجم، کد 506، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
       "units": [
         {
           "id": "science_g5_u1",
@@ -1455,33 +1461,35 @@
             }
           ]
         }
-      ]
+      ],
+      "bookCode": 506,
+      "officialBookUrl": "https://chap.sch.ir/books/14178"
     },
     {
-      "id": "quran",
-      "title": "آموزش قرآن و هدیه‌های آسمان پنجم",
+      "id": "hediye",
+      "title": "هدیه‌های آسمان پنجم",
       "iconMediaId": "star",
       "colorKey": "purple",
       "status": "needs_review",
-      "sourceRef": "محتوای تألیفی و تمرینی دانوک؛ نیازمند تطبیق با چاپ رسمی کتاب درسی ۱۴۰۵–۱۴۰۶",
+      "sourceRef": "کتاب رسمی هدیه‌های آسمان پنجم، کد 502، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
       "units": [
         {
-          "id": "quran_g5_u1",
+          "id": "hediye_g5_u1",
           "unitNumber": 1,
-          "title": "آموزش قرآن و هدیه‌های آسمان | آموزش و تمرین",
+          "title": "هدیه‌های آسمان | آموزش و تمرین",
           "isFree": true,
           "isPlayable": true,
           "status": "needs_review",
-          "sourceRef": "تألیف اختصاصی دانوک",
+          "sourceRef": "کتاب رسمی هدیه‌های آسمان، کد 502، سال ۱۴۰۵–۱۴۰۶",
           "levels": [
             {
-              "id": "quran_g5_l1",
+              "id": "hediye_g5_l1",
               "levelNumber": 1,
               "title": "آداب قرآن",
               "learningGoal": "احترام به قرآن",
               "isPlayable": true,
               "status": "needs_review",
-              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "sourceRef": "کتاب رسمی هدیه‌های آسمان، کد 502، سال ۱۴۰۵–۱۴۰۶",
               "rewardCoins": 25,
               "explanation": "خواندن همراه با احترام و توجه، ادب مطالعه قرآن است.",
               "mediaIds": [
@@ -1533,7 +1541,7 @@
               },
               "miniGames": [
                 {
-                  "id": "quran_g5_l1_practice",
+                  "id": "hediye_g5_l1_practice",
                   "type": "tap_correct",
                   "instruction": "هنگام خواندن قرآن کدام رفتار مناسب‌تر است؟",
                   "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
@@ -1561,7 +1569,7 @@
                 }
               ],
               "finalChallenge": {
-                "id": "quran_g5_l1_final",
+                "id": "hediye_g5_l1_final",
                 "type": "tap_correct",
                 "instruction": "چالش پایانی: هنگام خواندن قرآن کدام رفتار مناسب‌تر است؟",
                 "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
@@ -1589,13 +1597,13 @@
               }
             },
             {
-              "id": "quran_g5_l2",
+              "id": "hediye_g5_l2",
               "levelNumber": 2,
               "title": "سپاسگزاری",
               "learningGoal": "شکر نعمت‌ها",
               "isPlayable": true,
               "status": "needs_review",
-              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "sourceRef": "کتاب رسمی هدیه‌های آسمان، کد 502، سال ۱۴۰۵–۱۴۰۶",
               "rewardCoins": 30,
               "explanation": "شکر نعمت در رفتار درست و مراقبت از آن هم دیده می‌شود.",
               "mediaIds": [
@@ -1647,7 +1655,7 @@
               },
               "miniGames": [
                 {
-                  "id": "quran_g5_l2_practice",
+                  "id": "hediye_g5_l2_practice",
                   "type": "tap_correct",
                   "instruction": "برای سپاس از نعمت آب چه کنیم؟",
                   "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
@@ -1675,7 +1683,7 @@
                 }
               ],
               "finalChallenge": {
-                "id": "quran_g5_l2_final",
+                "id": "hediye_g5_l2_final",
                 "type": "tap_correct",
                 "instruction": "چالش پایانی: برای سپاس از نعمت آب چه کنیم؟",
                 "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
@@ -1703,13 +1711,13 @@
               }
             },
             {
-              "id": "quran_g5_l3",
+              "id": "hediye_g5_l3",
               "levelNumber": 3,
               "title": "راستگویی",
               "learningGoal": "درستکاری در زندگی",
               "isPlayable": true,
               "status": "needs_review",
-              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "sourceRef": "کتاب رسمی هدیه‌های آسمان، کد 502، سال ۱۴۰۵–۱۴۰۶",
               "rewardCoins": 35,
               "explanation": "راستگویی اعتماد می‌سازد و راه جبران را باز می‌کند.",
               "mediaIds": [
@@ -1761,7 +1769,7 @@
               },
               "miniGames": [
                 {
-                  "id": "quran_g5_l3_practice",
+                  "id": "hediye_g5_l3_practice",
                   "type": "tap_correct",
                   "instruction": "اگر اشتباهی کردیم، کدام رفتار درست است؟",
                   "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
@@ -1789,7 +1797,7 @@
                 }
               ],
               "finalChallenge": {
-                "id": "quran_g5_l3_final",
+                "id": "hediye_g5_l3_final",
                 "type": "tap_correct",
                 "instruction": "چالش پایانی: اگر اشتباهی کردیم، کدام رفتار درست است؟",
                 "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
@@ -1818,7 +1826,9 @@
             }
           ]
         }
-      ]
+      ],
+      "bookCode": 502,
+      "officialBookUrl": "https://chap.sch.ir/books/14992"
     },
     {
       "id": "social",
@@ -1826,7 +1836,7 @@
       "iconMediaId": "globe",
       "colorKey": "green",
       "status": "needs_review",
-      "sourceRef": "محتوای تألیفی و تمرینی دانوک؛ نیازمند تطبیق با چاپ رسمی کتاب درسی ۱۴۰۵–۱۴۰۶",
+      "sourceRef": "کتاب رسمی مطالعات اجتماعی پنجم، کد 507، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
       "units": [
         {
           "id": "social_g5_u1",
@@ -2173,6 +2183,352 @@
                   {
                     "id": "wrong2",
                     "label": "سنگ‌هایش را جدا کنیم.",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "bookCode": 507,
+      "officialBookUrl": "https://chap.sch.ir/books/14179"
+    },
+    {
+      "id": "quran",
+      "title": "آموزش قرآن پنجم",
+      "iconMediaId": "star",
+      "colorKey": "purple",
+      "status": "needs_review",
+      "bookCode": 501,
+      "officialBookUrl": "https://chap.sch.ir/books/14174",
+      "sourceRef": "کتاب رسمی آموزش قرآن، کد 501، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
+      "units": [
+        {
+          "id": "quran_g5_u1",
+          "unitNumber": 1,
+          "title": "روخوانی و فهم پیام",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "کتاب آموزش قرآن پنجم",
+          "levels": [
+            {
+              "id": "quran_g5_extra1",
+              "levelNumber": 1,
+              "title": "روان‌خوانی",
+              "learningGoal": "افزایش دقت و روانی",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق با کتاب رسمی ۱۴۰۵–۱۴۰۶",
+              "rewardCoins": 30,
+              "explanation": "روانی باید همراه با درستی خواندن باشد.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "در این درس با «روان‌خوانی» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "روانی باید همراه با درستی خواندن باشد.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "روان‌خوانی",
+                "subtitle": "افزایش دقت و روانی",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "روان‌خوانی",
+                    "subLabel": "افزایش دقت و روانی",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته",
+                    "subLabel": "روانی باید همراه با درستی خواندن باشد.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "quran_g5_extra1_practice",
+                  "type": "tap_correct",
+                  "instruction": "برای روان‌خوانی بهتر چه کنیم؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "a",
+                      "label": "درست و پیوسته تمرین کنیم.",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "b",
+                      "label": "کلمات را حذف کنیم.",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "c",
+                      "label": "فقط سرعت را زیاد کنیم.",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "quran_g5_extra1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: برای روان‌خوانی بهتر چه کنیم؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "درست و پیوسته تمرین کنیم.",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "b",
+                    "label": "کلمات را حذف کنیم.",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "c",
+                    "label": "فقط سرعت را زیاد کنیم.",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "quran_g5_extra2",
+              "levelNumber": 2,
+              "title": "آیات و پیام",
+              "learningGoal": "درک مفهوم کلی",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق با کتاب رسمی ۱۴۰۵–۱۴۰۶",
+              "rewardCoins": 30,
+              "explanation": "توجه به معنا فهم پیام را عمیق‌تر می‌کند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "در این درس با «آیات و پیام» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "توجه به معنا فهم پیام را عمیق‌تر می‌کند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "آیات و پیام",
+                "subtitle": "درک مفهوم کلی",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "آیات و پیام",
+                    "subLabel": "درک مفهوم کلی",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته",
+                    "subLabel": "توجه به معنا فهم پیام را عمیق‌تر می‌کند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "quran_g5_extra2_practice",
+                  "type": "tap_correct",
+                  "instruction": "برای فهم پیام آیات چه چیزی مفید است؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "a",
+                      "label": "توجه به معنا و توضیح درس",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "b",
+                      "label": "فقط نگاه به شماره آیه",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "c",
+                      "label": "نادیده گرفتن واژه‌ها",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "quran_g5_extra2_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: برای فهم پیام آیات چه چیزی مفید است؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "توجه به معنا و توضیح درس",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "b",
+                    "label": "فقط نگاه به شماره آیه",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "c",
+                    "label": "نادیده گرفتن واژه‌ها",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "quran_g5_extra3",
+              "levelNumber": 3,
+              "title": "تلاوت مسئولانه",
+              "learningGoal": "رعایت احترام در قرائت",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق با کتاب رسمی ۱۴۰۵–۱۴۰۶",
+              "rewardCoins": 30,
+              "explanation": "تمرین گروهی به احترام و همکاری نیاز دارد.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "در این درس با «تلاوت مسئولانه» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "تمرین گروهی به احترام و همکاری نیاز دارد.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "تلاوت مسئولانه",
+                "subtitle": "رعایت احترام در قرائت",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "تلاوت مسئولانه",
+                    "subLabel": "رعایت احترام در قرائت",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته",
+                    "subLabel": "تمرین گروهی به احترام و همکاری نیاز دارد.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "quran_g5_extra3_practice",
+                  "type": "tap_correct",
+                  "instruction": "هنگام تمرین گروهی قرائت چه کنیم؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "a",
+                      "label": "نوبت و احترام دیگران را رعایت کنیم.",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "b",
+                      "label": "صدای دیگران را قطع کنیم.",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "c",
+                      "label": "مسخره کنیم.",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "quran_g5_extra3_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: هنگام تمرین گروهی قرائت چه کنیم؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "نوبت و احترام دیگران را رعایت کنیم.",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "b",
+                    "label": "صدای دیگران را قطع کنیم.",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "c",
+                    "label": "مسخره کنیم.",
                     "mediaId": "tree",
                     "isCorrect": false
                   }

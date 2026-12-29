@@ -3,7 +3,7 @@
   "title": "پایه سوم",
   "landTitle": "سرزمین سوم: جنگل قصه‌ها",
   "status": "needs_review",
-  "sourceRef": "محتوای تألیفی دانوک برای پایه‌های ابتدایی؛ نیازمند بازبینی در برابر نسخه رسمی کتاب‌ها در chap.sch.ir",
+  "sourceRef": "فهرست رسمی کتاب‌های پایه سوم، سال ۱۴۰۵–۱۴۰۶، پایگاه chap.sch.ir؛ محتوای تعاملی دانوک تألیفی و نیازمند تطبیق درس‌به‌درس.",
   "subjects": [
     {
       "id": "farsi",
@@ -11,7 +11,7 @@
       "iconMediaId": "book",
       "colorKey": "pink",
       "status": "needs_review",
-      "sourceRef": "محتوای تألیفی و تمرینی دانوک؛ نیازمند تطبیق با چاپ رسمی کتاب درسی ۱۴۰۵–۱۴۰۶",
+      "sourceRef": "کتاب رسمی فارسی سوم، کد 303، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
       "units": [
         {
           "id": "farsi_g3_u1",
@@ -366,7 +366,9 @@
             }
           ]
         }
-      ]
+      ],
+      "bookCode": 303,
+      "officialBookUrl": "https://chap.sch.ir/books/14157"
     },
     {
       "id": "writing",
@@ -374,7 +376,7 @@
       "iconMediaId": "book",
       "colorKey": "pink",
       "status": "needs_review",
-      "sourceRef": "محتوای تألیفی و تمرینی دانوک؛ نیازمند تطبیق با چاپ رسمی کتاب درسی ۱۴۰۵–۱۴۰۶",
+      "sourceRef": "کتاب رسمی نگارش فارسی سوم، کد 304، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
       "units": [
         {
           "id": "writing_g3_u1",
@@ -729,7 +731,9 @@
             }
           ]
         }
-      ]
+      ],
+      "bookCode": 304,
+      "officialBookUrl": "https://chap.sch.ir/books/14158"
     },
     {
       "id": "math",
@@ -737,7 +741,7 @@
       "iconMediaId": "number_3",
       "colorKey": "turquoise",
       "status": "needs_review",
-      "sourceRef": "محتوای تألیفی و تمرینی دانوک؛ نیازمند تطبیق با چاپ رسمی کتاب درسی ۱۴۰۵–۱۴۰۶",
+      "sourceRef": "کتاب رسمی ریاضی سوم، کد 305، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
       "units": [
         {
           "id": "math_g3_u1",
@@ -1092,7 +1096,9 @@
             }
           ]
         }
-      ]
+      ],
+      "bookCode": 305,
+      "officialBookUrl": "https://chap.sch.ir/books/14159"
     },
     {
       "id": "science",
@@ -1100,7 +1106,7 @@
       "iconMediaId": "tree",
       "colorKey": "green",
       "status": "needs_review",
-      "sourceRef": "محتوای تألیفی و تمرینی دانوک؛ نیازمند تطبیق با چاپ رسمی کتاب درسی ۱۴۰۵–۱۴۰۶",
+      "sourceRef": "کتاب رسمی علوم تجربی سوم، کد 306، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
       "units": [
         {
           "id": "science_g3_u1",
@@ -1455,33 +1461,35 @@
             }
           ]
         }
-      ]
+      ],
+      "bookCode": 306,
+      "officialBookUrl": "https://chap.sch.ir/books/14160"
     },
     {
-      "id": "quran",
-      "title": "آموزش قرآن و هدیه‌های آسمان سوم",
+      "id": "hediye",
+      "title": "هدیه‌های آسمان سوم",
       "iconMediaId": "star",
       "colorKey": "purple",
       "status": "needs_review",
-      "sourceRef": "محتوای تألیفی و تمرینی دانوک؛ نیازمند تطبیق با چاپ رسمی کتاب درسی ۱۴۰۵–۱۴۰۶",
+      "sourceRef": "کتاب رسمی هدیه‌های آسمان سوم، کد 302، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
       "units": [
         {
-          "id": "quran_g3_u1",
+          "id": "hediye_g3_u1",
           "unitNumber": 1,
-          "title": "آموزش قرآن و هدیه‌های آسمان | آموزش و تمرین",
+          "title": "هدیه‌های آسمان | آموزش و تمرین",
           "isFree": true,
           "isPlayable": true,
           "status": "needs_review",
-          "sourceRef": "تألیف اختصاصی دانوک",
+          "sourceRef": "کتاب رسمی هدیه‌های آسمان، کد 302، سال ۱۴۰۵–۱۴۰۶",
           "levels": [
             {
-              "id": "quran_g3_l1",
+              "id": "hediye_g3_l1",
               "levelNumber": 1,
               "title": "آداب قرآن",
               "learningGoal": "احترام به قرآن",
               "isPlayable": true,
               "status": "needs_review",
-              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "sourceRef": "کتاب رسمی هدیه‌های آسمان، کد 302، سال ۱۴۰۵–۱۴۰۶",
               "rewardCoins": 25,
               "explanation": "خواندن همراه با احترام و توجه، ادب مطالعه قرآن است.",
               "mediaIds": [
@@ -1533,7 +1541,7 @@
               },
               "miniGames": [
                 {
-                  "id": "quran_g3_l1_practice",
+                  "id": "hediye_g3_l1_practice",
                   "type": "tap_correct",
                   "instruction": "هنگام خواندن قرآن کدام رفتار مناسب‌تر است؟",
                   "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
@@ -1561,7 +1569,7 @@
                 }
               ],
               "finalChallenge": {
-                "id": "quran_g3_l1_final",
+                "id": "hediye_g3_l1_final",
                 "type": "tap_correct",
                 "instruction": "چالش پایانی: هنگام خواندن قرآن کدام رفتار مناسب‌تر است؟",
                 "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
@@ -1589,13 +1597,13 @@
               }
             },
             {
-              "id": "quran_g3_l2",
+              "id": "hediye_g3_l2",
               "levelNumber": 2,
               "title": "سپاسگزاری",
               "learningGoal": "شکر نعمت‌ها",
               "isPlayable": true,
               "status": "needs_review",
-              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "sourceRef": "کتاب رسمی هدیه‌های آسمان، کد 302، سال ۱۴۰۵–۱۴۰۶",
               "rewardCoins": 30,
               "explanation": "شکر نعمت در رفتار درست و مراقبت از آن هم دیده می‌شود.",
               "mediaIds": [
@@ -1647,7 +1655,7 @@
               },
               "miniGames": [
                 {
-                  "id": "quran_g3_l2_practice",
+                  "id": "hediye_g3_l2_practice",
                   "type": "tap_correct",
                   "instruction": "برای سپاس از نعمت آب چه کنیم؟",
                   "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
@@ -1675,7 +1683,7 @@
                 }
               ],
               "finalChallenge": {
-                "id": "quran_g3_l2_final",
+                "id": "hediye_g3_l2_final",
                 "type": "tap_correct",
                 "instruction": "چالش پایانی: برای سپاس از نعمت آب چه کنیم؟",
                 "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
@@ -1703,13 +1711,13 @@
               }
             },
             {
-              "id": "quran_g3_l3",
+              "id": "hediye_g3_l3",
               "levelNumber": 3,
               "title": "راستگویی",
               "learningGoal": "درستکاری در زندگی",
               "isPlayable": true,
               "status": "needs_review",
-              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "sourceRef": "کتاب رسمی هدیه‌های آسمان، کد 302، سال ۱۴۰۵–۱۴۰۶",
               "rewardCoins": 35,
               "explanation": "راستگویی اعتماد می‌سازد و راه جبران را باز می‌کند.",
               "mediaIds": [
@@ -1761,7 +1769,7 @@
               },
               "miniGames": [
                 {
-                  "id": "quran_g3_l3_practice",
+                  "id": "hediye_g3_l3_practice",
                   "type": "tap_correct",
                   "instruction": "اگر اشتباهی کردیم، کدام رفتار درست است؟",
                   "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
@@ -1789,7 +1797,7 @@
                 }
               ],
               "finalChallenge": {
-                "id": "quran_g3_l3_final",
+                "id": "hediye_g3_l3_final",
                 "type": "tap_correct",
                 "instruction": "چالش پایانی: اگر اشتباهی کردیم، کدام رفتار درست است؟",
                 "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
@@ -1818,7 +1826,9 @@
             }
           ]
         }
-      ]
+      ],
+      "bookCode": 302,
+      "officialBookUrl": "https://chap.sch.ir/books/14156"
     },
     {
       "id": "social",
@@ -1826,7 +1836,7 @@
       "iconMediaId": "globe",
       "colorKey": "green",
       "status": "needs_review",
-      "sourceRef": "محتوای تألیفی و تمرینی دانوک؛ نیازمند تطبیق با چاپ رسمی کتاب درسی ۱۴۰۵–۱۴۰۶",
+      "sourceRef": "کتاب رسمی مطالعات اجتماعی سوم، کد 307، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
       "units": [
         {
           "id": "social_g3_u1",
@@ -2173,6 +2183,352 @@
                   {
                     "id": "wrong2",
                     "label": "سنگ‌هایش را جدا کنیم.",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "bookCode": 307,
+      "officialBookUrl": "https://chap.sch.ir/books/14161"
+    },
+    {
+      "id": "quran",
+      "title": "آموزش قرآن سوم",
+      "iconMediaId": "star",
+      "colorKey": "purple",
+      "status": "needs_review",
+      "bookCode": 301,
+      "officialBookUrl": "https://chap.sch.ir/books/14155",
+      "sourceRef": "کتاب رسمی آموزش قرآن، کد 301، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
+      "units": [
+        {
+          "id": "quran_g3_u1",
+          "unitNumber": 1,
+          "title": "روخوانی و فهم پیام",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "کتاب آموزش قرآن سوم",
+          "levels": [
+            {
+              "id": "quran_g3_extra1",
+              "levelNumber": 1,
+              "title": "روخوانی پیوسته",
+              "learningGoal": "ترکیب حروف و نشانه‌ها",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق با کتاب رسمی ۱۴۰۵–۱۴۰۶",
+              "rewardCoins": 30,
+              "explanation": "شناخت شکل حروف و اتصال آن‌ها به روخوانی کمک می‌کند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "در این درس با «روخوانی پیوسته» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "شناخت شکل حروف و اتصال آن‌ها به روخوانی کمک می‌کند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "روخوانی پیوسته",
+                "subtitle": "ترکیب حروف و نشانه‌ها",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "روخوانی پیوسته",
+                    "subLabel": "ترکیب حروف و نشانه‌ها",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته",
+                    "subLabel": "شناخت شکل حروف و اتصال آن‌ها به روخوانی کمک می‌کند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "quran_g3_extra1_practice",
+                  "type": "tap_correct",
+                  "instruction": "برای خواندن پیوسته واژه قرآنی چه مهارتی لازم است؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "a",
+                      "label": "شناخت حروف و اتصال آن‌ها",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "b",
+                      "label": "حفظ رنگ صفحه",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "c",
+                      "label": "شمردن سطرها",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "quran_g3_extra1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: برای خواندن پیوسته واژه قرآنی چه مهارتی لازم است؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "شناخت حروف و اتصال آن‌ها",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "b",
+                    "label": "حفظ رنگ صفحه",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "c",
+                    "label": "شمردن سطرها",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "quran_g3_extra2",
+              "levelNumber": 2,
+              "title": "تلاوت با توجه",
+              "learningGoal": "گوش دادن و خواندن درست",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق با کتاب رسمی ۱۴۰۵–۱۴۰۶",
+              "rewardCoins": 30,
+              "explanation": "شنیدن الگوی درست و تمرین، خواندن را بهتر می‌کند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "در این درس با «تلاوت با توجه» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "شنیدن الگوی درست و تمرین، خواندن را بهتر می‌کند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "تلاوت با توجه",
+                "subtitle": "گوش دادن و خواندن درست",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "تلاوت با توجه",
+                    "subLabel": "گوش دادن و خواندن درست",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته",
+                    "subLabel": "شنیدن الگوی درست و تمرین، خواندن را بهتر می‌کند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "quran_g3_extra2_practice",
+                  "type": "tap_correct",
+                  "instruction": "پس از شنیدن قرائت آموزگار چه کنیم؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "a",
+                      "label": "همان بخش را با دقت تمرین کنیم.",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "b",
+                      "label": "بدون توجه صفحه را ورق بزنیم.",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "c",
+                      "label": "صدای دیگران را قطع کنیم.",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "quran_g3_extra2_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: پس از شنیدن قرائت آموزگار چه کنیم؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "همان بخش را با دقت تمرین کنیم.",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "b",
+                    "label": "بدون توجه صفحه را ورق بزنیم.",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "c",
+                    "label": "صدای دیگران را قطع کنیم.",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "quran_g3_extra3",
+              "levelNumber": 3,
+              "title": "پیام سوره",
+              "learningGoal": "توجه به معنای کلی",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق با کتاب رسمی ۱۴۰۵–۱۴۰۶",
+              "rewardCoins": 30,
+              "explanation": "آشنایی با پیام کلی، ارتباط با متن را بیشتر می‌کند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "در این درس با «پیام سوره» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "آشنایی با پیام کلی، ارتباط با متن را بیشتر می‌کند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "پیام سوره",
+                "subtitle": "توجه به معنای کلی",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "پیام سوره",
+                    "subLabel": "توجه به معنای کلی",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته",
+                    "subLabel": "آشنایی با پیام کلی، ارتباط با متن را بیشتر می‌کند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "quran_g3_extra3_practice",
+                  "type": "tap_correct",
+                  "instruction": "چرا خوب است معنای کلی سوره را هم بدانیم؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "a",
+                      "label": "تا پیام آن را بهتر بفهمیم.",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "b",
+                      "label": "فقط سریع‌تر بخوانیم.",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "c",
+                      "label": "تعداد حروف را فراموش کنیم.",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "quran_g3_extra3_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: چرا خوب است معنای کلی سوره را هم بدانیم؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "تا پیام آن را بهتر بفهمیم.",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "b",
+                    "label": "فقط سریع‌تر بخوانیم.",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "c",
+                    "label": "تعداد حروف را فراموش کنیم.",
                     "mediaId": "tree",
                     "isCorrect": false
                   }

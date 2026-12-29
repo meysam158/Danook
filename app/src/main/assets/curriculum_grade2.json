@@ -3,7 +3,7 @@
   "title": "پایه دوم",
   "landTitle": "سرزمین دوم: دشت رنگین‌کمان",
   "status": "needs_review",
-  "sourceRef": "محتوای تألیفی دانوک برای پایه‌های ابتدایی؛ نیازمند بازبینی در برابر نسخه رسمی کتاب‌ها در chap.sch.ir",
+  "sourceRef": "فهرست رسمی کتاب‌های پایه دوم، سال ۱۴۰۵–۱۴۰۶، پایگاه chap.sch.ir؛ محتوای تعاملی دانوک تألیفی و نیازمند تطبیق درس‌به‌درس.",
   "subjects": [
     {
       "id": "farsi",
@@ -11,7 +11,7 @@
       "iconMediaId": "book",
       "colorKey": "pink",
       "status": "needs_review",
-      "sourceRef": "محتوای تألیفی و تمرینی دانوک؛ نیازمند تطبیق با چاپ رسمی کتاب درسی ۱۴۰۵–۱۴۰۶",
+      "sourceRef": "کتاب رسمی فارسی دوم، کد 203، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
       "units": [
         {
           "id": "farsi_g2_u1",
@@ -366,7 +366,9 @@
             }
           ]
         }
-      ]
+      ],
+      "bookCode": 203,
+      "officialBookUrl": "https://chap.sch.ir/books/14149"
     },
     {
       "id": "writing",
@@ -374,7 +376,7 @@
       "iconMediaId": "book",
       "colorKey": "pink",
       "status": "needs_review",
-      "sourceRef": "محتوای تألیفی و تمرینی دانوک؛ نیازمند تطبیق با چاپ رسمی کتاب درسی ۱۴۰۵–۱۴۰۶",
+      "sourceRef": "کتاب رسمی نگارش فارسی دوم، کد 204، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
       "units": [
         {
           "id": "writing_g2_u1",
@@ -729,7 +731,9 @@
             }
           ]
         }
-      ]
+      ],
+      "bookCode": 204,
+      "officialBookUrl": "https://chap.sch.ir/books/14150"
     },
     {
       "id": "math",
@@ -737,7 +741,7 @@
       "iconMediaId": "number_3",
       "colorKey": "turquoise",
       "status": "needs_review",
-      "sourceRef": "محتوای تألیفی و تمرینی دانوک؛ نیازمند تطبیق با چاپ رسمی کتاب درسی ۱۴۰۵–۱۴۰۶",
+      "sourceRef": "کتاب رسمی ریاضی دوم، کد 205، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
       "units": [
         {
           "id": "math_g2_u1",
@@ -1092,7 +1096,9 @@
             }
           ]
         }
-      ]
+      ],
+      "bookCode": 205,
+      "officialBookUrl": "https://chap.sch.ir/books/14151"
     },
     {
       "id": "science",
@@ -1100,7 +1106,7 @@
       "iconMediaId": "tree",
       "colorKey": "green",
       "status": "needs_review",
-      "sourceRef": "محتوای تألیفی و تمرینی دانوک؛ نیازمند تطبیق با چاپ رسمی کتاب درسی ۱۴۰۵–۱۴۰۶",
+      "sourceRef": "کتاب رسمی علوم تجربی دوم، کد 206، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
       "units": [
         {
           "id": "science_g2_u1",
@@ -1455,33 +1461,35 @@
             }
           ]
         }
-      ]
+      ],
+      "bookCode": 206,
+      "officialBookUrl": "https://chap.sch.ir/books/14152"
     },
     {
-      "id": "quran",
-      "title": "آموزش قرآن و هدیه‌های آسمان دوم",
+      "id": "hediye",
+      "title": "هدیه‌های آسمان دوم",
       "iconMediaId": "star",
       "colorKey": "purple",
       "status": "needs_review",
-      "sourceRef": "محتوای تألیفی و تمرینی دانوک؛ نیازمند تطبیق با چاپ رسمی کتاب درسی ۱۴۰۵–۱۴۰۶",
+      "sourceRef": "کتاب رسمی هدیه‌های آسمان دوم، کد 202، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
       "units": [
         {
-          "id": "quran_g2_u1",
+          "id": "hediye_g2_u1",
           "unitNumber": 1,
-          "title": "آموزش قرآن و هدیه‌های آسمان | آموزش و تمرین",
+          "title": "هدیه‌های آسمان | آموزش و تمرین",
           "isFree": true,
           "isPlayable": true,
           "status": "needs_review",
-          "sourceRef": "تألیف اختصاصی دانوک",
+          "sourceRef": "کتاب رسمی هدیه‌های آسمان، کد 202، سال ۱۴۰۵–۱۴۰۶",
           "levels": [
             {
-              "id": "quran_g2_l1",
+              "id": "hediye_g2_l1",
               "levelNumber": 1,
               "title": "آداب قرآن",
               "learningGoal": "احترام به قرآن",
               "isPlayable": true,
               "status": "needs_review",
-              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "sourceRef": "کتاب رسمی هدیه‌های آسمان، کد 202، سال ۱۴۰۵–۱۴۰۶",
               "rewardCoins": 25,
               "explanation": "خواندن همراه با احترام و توجه، ادب مطالعه قرآن است.",
               "mediaIds": [
@@ -1533,7 +1541,7 @@
               },
               "miniGames": [
                 {
-                  "id": "quran_g2_l1_practice",
+                  "id": "hediye_g2_l1_practice",
                   "type": "tap_correct",
                   "instruction": "هنگام خواندن قرآن کدام رفتار مناسب‌تر است؟",
                   "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
@@ -1561,7 +1569,7 @@
                 }
               ],
               "finalChallenge": {
-                "id": "quran_g2_l1_final",
+                "id": "hediye_g2_l1_final",
                 "type": "tap_correct",
                 "instruction": "چالش پایانی: هنگام خواندن قرآن کدام رفتار مناسب‌تر است؟",
                 "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
@@ -1589,13 +1597,13 @@
               }
             },
             {
-              "id": "quran_g2_l2",
+              "id": "hediye_g2_l2",
               "levelNumber": 2,
               "title": "سپاسگزاری",
               "learningGoal": "شکر نعمت‌ها",
               "isPlayable": true,
               "status": "needs_review",
-              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "sourceRef": "کتاب رسمی هدیه‌های آسمان، کد 202، سال ۱۴۰۵–۱۴۰۶",
               "rewardCoins": 30,
               "explanation": "شکر نعمت در رفتار درست و مراقبت از آن هم دیده می‌شود.",
               "mediaIds": [
@@ -1647,7 +1655,7 @@
               },
               "miniGames": [
                 {
-                  "id": "quran_g2_l2_practice",
+                  "id": "hediye_g2_l2_practice",
                   "type": "tap_correct",
                   "instruction": "برای سپاس از نعمت آب چه کنیم؟",
                   "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
@@ -1675,7 +1683,7 @@
                 }
               ],
               "finalChallenge": {
-                "id": "quran_g2_l2_final",
+                "id": "hediye_g2_l2_final",
                 "type": "tap_correct",
                 "instruction": "چالش پایانی: برای سپاس از نعمت آب چه کنیم؟",
                 "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
@@ -1703,13 +1711,13 @@
               }
             },
             {
-              "id": "quran_g2_l3",
+              "id": "hediye_g2_l3",
               "levelNumber": 3,
               "title": "راستگویی",
               "learningGoal": "درستکاری در زندگی",
               "isPlayable": true,
               "status": "needs_review",
-              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "sourceRef": "کتاب رسمی هدیه‌های آسمان، کد 202، سال ۱۴۰۵–۱۴۰۶",
               "rewardCoins": 35,
               "explanation": "راستگویی اعتماد می‌سازد و راه جبران را باز می‌کند.",
               "mediaIds": [
@@ -1761,7 +1769,7 @@
               },
               "miniGames": [
                 {
-                  "id": "quran_g2_l3_practice",
+                  "id": "hediye_g2_l3_practice",
                   "type": "tap_correct",
                   "instruction": "اگر اشتباهی کردیم، کدام رفتار درست است؟",
                   "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
@@ -1789,7 +1797,7 @@
                 }
               ],
               "finalChallenge": {
-                "id": "quran_g2_l3_final",
+                "id": "hediye_g2_l3_final",
                 "type": "tap_correct",
                 "instruction": "چالش پایانی: اگر اشتباهی کردیم، کدام رفتار درست است؟",
                 "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
@@ -1810,6 +1818,352 @@
                   {
                     "id": "wrong2",
                     "label": "دیگری را مقصر کنیم.",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "bookCode": 202,
+      "officialBookUrl": "https://chap.sch.ir/books/14148"
+    },
+    {
+      "id": "quran",
+      "title": "آموزش قرآن دوم",
+      "iconMediaId": "star",
+      "colorKey": "purple",
+      "status": "needs_review",
+      "bookCode": 201,
+      "officialBookUrl": "https://chap.sch.ir/books/14147",
+      "sourceRef": "کتاب رسمی آموزش قرآن، کد 201، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
+      "units": [
+        {
+          "id": "quran_g2_u1",
+          "unitNumber": 1,
+          "title": "روخوانی و فهم پیام",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "کتاب آموزش قرآن دوم",
+          "levels": [
+            {
+              "id": "quran_g2_extra1",
+              "levelNumber": 1,
+              "title": "حرکت‌های کوتاه",
+              "learningGoal": "شناخت فتحه و کسره",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق با کتاب رسمی ۱۴۰۵–۱۴۰۶",
+              "rewardCoins": 30,
+              "explanation": "حرکت‌ها به درست خواندن حروف کمک می‌کنند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "در این درس با «حرکت‌های کوتاه» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "حرکت‌ها به درست خواندن حروف کمک می‌کنند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "حرکت‌های کوتاه",
+                "subtitle": "شناخت فتحه و کسره",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "حرکت‌های کوتاه",
+                    "subLabel": "شناخت فتحه و کسره",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته",
+                    "subLabel": "حرکت‌ها به درست خواندن حروف کمک می‌کنند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "quran_g2_extra1_practice",
+                  "type": "tap_correct",
+                  "instruction": "برای درست خواندن واژه قرآنی چه چیزی را باید بشناسیم؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "a",
+                      "label": "حرکت حروف",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "b",
+                      "label": "رنگ جلد",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "c",
+                      "label": "شماره صفحه",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "quran_g2_extra1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: برای درست خواندن واژه قرآنی چه چیزی را باید بشناسیم؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "حرکت حروف",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "b",
+                    "label": "رنگ جلد",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "c",
+                    "label": "شماره صفحه",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "quran_g2_extra2",
+              "levelNumber": 2,
+              "title": "تشدید و سکون",
+              "learningGoal": "آشنایی با نشانه‌های روخوانی",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق با کتاب رسمی ۱۴۰۵–۱۴۰۶",
+              "rewardCoins": 30,
+              "explanation": "شناخت نشانه‌ها پایه روخوانی درست است.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "در این درس با «تشدید و سکون» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "شناخت نشانه‌ها پایه روخوانی درست است.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "تشدید و سکون",
+                "subtitle": "آشنایی با نشانه‌های روخوانی",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "تشدید و سکون",
+                    "subLabel": "آشنایی با نشانه‌های روخوانی",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته",
+                    "subLabel": "شناخت نشانه‌ها پایه روخوانی درست است.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "quran_g2_extra2_practice",
+                  "type": "tap_correct",
+                  "instruction": "در آموزش روخوانی، نشانه‌ها چه کمکی می‌کنند؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "a",
+                      "label": "شیوه خواندن حرف را نشان می‌دهند.",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "b",
+                      "label": "معنی رنگ‌ها را می‌گویند.",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "c",
+                      "label": "تعداد صفحه‌ها را مشخص می‌کنند.",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "quran_g2_extra2_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: در آموزش روخوانی، نشانه‌ها چه کمکی می‌کنند؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "شیوه خواندن حرف را نشان می‌دهند.",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "b",
+                    "label": "معنی رنگ‌ها را می‌گویند.",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "c",
+                    "label": "تعداد صفحه‌ها را مشخص می‌کنند.",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "quran_g2_extra3",
+              "levelNumber": 3,
+              "title": "سوره‌های کوتاه",
+              "learningGoal": "تمرین روخوانی و حفظ داوطلبانه",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق با کتاب رسمی ۱۴۰۵–۱۴۰۶",
+              "rewardCoins": 30,
+              "explanation": "تمرین مرحله‌ای به خواندن درست کمک می‌کند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "در این درس با «سوره‌های کوتاه» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "تمرین مرحله‌ای به خواندن درست کمک می‌کند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "سوره‌های کوتاه",
+                "subtitle": "تمرین روخوانی و حفظ داوطلبانه",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "سوره‌های کوتاه",
+                    "subLabel": "تمرین روخوانی و حفظ داوطلبانه",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته",
+                    "subLabel": "تمرین مرحله‌ای به خواندن درست کمک می‌کند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "quran_g2_extra3_practice",
+                  "type": "tap_correct",
+                  "instruction": "برای تمرین یک سوره کوتاه چه کار کنیم؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "a",
+                      "label": "با دقت گوش کنیم و بخش‌بخش بخوانیم.",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "b",
+                      "label": "با عجله از روی آن بگذریم.",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "c",
+                      "label": "کلمات را حدس بزنیم.",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "quran_g2_extra3_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: برای تمرین یک سوره کوتاه چه کار کنیم؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "با دقت گوش کنیم و بخش‌بخش بخوانیم.",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "b",
+                    "label": "با عجله از روی آن بگذریم.",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "c",
+                    "label": "کلمات را حدس بزنیم.",
                     "mediaId": "tree",
                     "isCorrect": false
                   }

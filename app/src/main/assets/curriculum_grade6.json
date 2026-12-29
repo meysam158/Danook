@@ -3,7 +3,7 @@
   "title": "پایه ششم",
   "landTitle": "سرزمین ششم: قلعه قهرمانان",
   "status": "needs_review",
-  "sourceRef": "محتوای تألیفی دانوک برای پایه‌های ابتدایی؛ نیازمند بازبینی در برابر نسخه رسمی کتاب‌ها در chap.sch.ir",
+  "sourceRef": "فهرست رسمی کتاب‌های پایه ششم، سال ۱۴۰۵–۱۴۰۶، پایگاه chap.sch.ir؛ محتوای تعاملی دانوک تألیفی و نیازمند تطبیق درس‌به‌درس.",
   "subjects": [
     {
       "id": "farsi",
@@ -11,7 +11,7 @@
       "iconMediaId": "book",
       "colorKey": "pink",
       "status": "needs_review",
-      "sourceRef": "محتوای تألیفی و تمرینی دانوک؛ نیازمند تطبیق با چاپ رسمی کتاب درسی ۱۴۰۵–۱۴۰۶",
+      "sourceRef": "کتاب رسمی فارسی ششم، کد 603، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
       "units": [
         {
           "id": "farsi_g6_u1",
@@ -366,7 +366,9 @@
             }
           ]
         }
-      ]
+      ],
+      "bookCode": 603,
+      "officialBookUrl": "https://chap.sch.ir/books/14185"
     },
     {
       "id": "writing",
@@ -374,7 +376,7 @@
       "iconMediaId": "book",
       "colorKey": "pink",
       "status": "needs_review",
-      "sourceRef": "محتوای تألیفی و تمرینی دانوک؛ نیازمند تطبیق با چاپ رسمی کتاب درسی ۱۴۰۵–۱۴۰۶",
+      "sourceRef": "کتاب رسمی نگارش فارسی ششم، کد 604، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
       "units": [
         {
           "id": "writing_g6_u1",
@@ -729,7 +731,9 @@
             }
           ]
         }
-      ]
+      ],
+      "bookCode": 604,
+      "officialBookUrl": "https://chap.sch.ir/books/14186"
     },
     {
       "id": "math",
@@ -737,7 +741,7 @@
       "iconMediaId": "number_3",
       "colorKey": "turquoise",
       "status": "needs_review",
-      "sourceRef": "محتوای تألیفی و تمرینی دانوک؛ نیازمند تطبیق با چاپ رسمی کتاب درسی ۱۴۰۵–۱۴۰۶",
+      "sourceRef": "کتاب رسمی ریاضی ششم، کد 605، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
       "units": [
         {
           "id": "math_g6_u1",
@@ -1092,7 +1096,9 @@
             }
           ]
         }
-      ]
+      ],
+      "bookCode": 605,
+      "officialBookUrl": "https://chap.sch.ir/books/14187"
     },
     {
       "id": "science",
@@ -1100,7 +1106,7 @@
       "iconMediaId": "tree",
       "colorKey": "green",
       "status": "needs_review",
-      "sourceRef": "محتوای تألیفی و تمرینی دانوک؛ نیازمند تطبیق با چاپ رسمی کتاب درسی ۱۴۰۵–۱۴۰۶",
+      "sourceRef": "کتاب رسمی علوم تجربی ششم، کد 606، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
       "units": [
         {
           "id": "science_g6_u1",
@@ -1455,33 +1461,35 @@
             }
           ]
         }
-      ]
+      ],
+      "bookCode": 606,
+      "officialBookUrl": "https://chap.sch.ir/books/14188"
     },
     {
-      "id": "quran",
-      "title": "آموزش قرآن و هدیه‌های آسمان ششم",
+      "id": "hediye",
+      "title": "هدیه‌های آسمان ششم",
       "iconMediaId": "star",
       "colorKey": "purple",
       "status": "needs_review",
-      "sourceRef": "محتوای تألیفی و تمرینی دانوک؛ نیازمند تطبیق با چاپ رسمی کتاب درسی ۱۴۰۵–۱۴۰۶",
+      "sourceRef": "کتاب رسمی هدیه‌های آسمان ششم، کد 602، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
       "units": [
         {
-          "id": "quran_g6_u1",
+          "id": "hediye_g6_u1",
           "unitNumber": 1,
-          "title": "آموزش قرآن و هدیه‌های آسمان | آموزش و تمرین",
+          "title": "هدیه‌های آسمان | آموزش و تمرین",
           "isFree": true,
           "isPlayable": true,
           "status": "needs_review",
-          "sourceRef": "تألیف اختصاصی دانوک",
+          "sourceRef": "کتاب رسمی هدیه‌های آسمان، کد 602، سال ۱۴۰۵–۱۴۰۶",
           "levels": [
             {
-              "id": "quran_g6_l1",
+              "id": "hediye_g6_l1",
               "levelNumber": 1,
               "title": "آداب قرآن",
               "learningGoal": "احترام به قرآن",
               "isPlayable": true,
               "status": "needs_review",
-              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "sourceRef": "کتاب رسمی هدیه‌های آسمان، کد 602، سال ۱۴۰۵–۱۴۰۶",
               "rewardCoins": 25,
               "explanation": "خواندن همراه با احترام و توجه، ادب مطالعه قرآن است.",
               "mediaIds": [
@@ -1533,7 +1541,7 @@
               },
               "miniGames": [
                 {
-                  "id": "quran_g6_l1_practice",
+                  "id": "hediye_g6_l1_practice",
                   "type": "tap_correct",
                   "instruction": "هنگام خواندن قرآن کدام رفتار مناسب‌تر است؟",
                   "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
@@ -1561,7 +1569,7 @@
                 }
               ],
               "finalChallenge": {
-                "id": "quran_g6_l1_final",
+                "id": "hediye_g6_l1_final",
                 "type": "tap_correct",
                 "instruction": "چالش پایانی: هنگام خواندن قرآن کدام رفتار مناسب‌تر است؟",
                 "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
@@ -1589,13 +1597,13 @@
               }
             },
             {
-              "id": "quran_g6_l2",
+              "id": "hediye_g6_l2",
               "levelNumber": 2,
               "title": "سپاسگزاری",
               "learningGoal": "شکر نعمت‌ها",
               "isPlayable": true,
               "status": "needs_review",
-              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "sourceRef": "کتاب رسمی هدیه‌های آسمان، کد 602، سال ۱۴۰۵–۱۴۰۶",
               "rewardCoins": 30,
               "explanation": "شکر نعمت در رفتار درست و مراقبت از آن هم دیده می‌شود.",
               "mediaIds": [
@@ -1647,7 +1655,7 @@
               },
               "miniGames": [
                 {
-                  "id": "quran_g6_l2_practice",
+                  "id": "hediye_g6_l2_practice",
                   "type": "tap_correct",
                   "instruction": "برای سپاس از نعمت آب چه کنیم؟",
                   "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
@@ -1675,7 +1683,7 @@
                 }
               ],
               "finalChallenge": {
-                "id": "quran_g6_l2_final",
+                "id": "hediye_g6_l2_final",
                 "type": "tap_correct",
                 "instruction": "چالش پایانی: برای سپاس از نعمت آب چه کنیم؟",
                 "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
@@ -1703,13 +1711,13 @@
               }
             },
             {
-              "id": "quran_g6_l3",
+              "id": "hediye_g6_l3",
               "levelNumber": 3,
               "title": "راستگویی",
               "learningGoal": "درستکاری در زندگی",
               "isPlayable": true,
               "status": "needs_review",
-              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "sourceRef": "کتاب رسمی هدیه‌های آسمان، کد 602، سال ۱۴۰۵–۱۴۰۶",
               "rewardCoins": 35,
               "explanation": "راستگویی اعتماد می‌سازد و راه جبران را باز می‌کند.",
               "mediaIds": [
@@ -1761,7 +1769,7 @@
               },
               "miniGames": [
                 {
-                  "id": "quran_g6_l3_practice",
+                  "id": "hediye_g6_l3_practice",
                   "type": "tap_correct",
                   "instruction": "اگر اشتباهی کردیم، کدام رفتار درست است؟",
                   "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
@@ -1789,7 +1797,7 @@
                 }
               ],
               "finalChallenge": {
-                "id": "quran_g6_l3_final",
+                "id": "hediye_g6_l3_final",
                 "type": "tap_correct",
                 "instruction": "چالش پایانی: اگر اشتباهی کردیم، کدام رفتار درست است؟",
                 "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
@@ -1818,7 +1826,9 @@
             }
           ]
         }
-      ]
+      ],
+      "bookCode": 602,
+      "officialBookUrl": "https://chap.sch.ir/books/14184"
     },
     {
       "id": "social",
@@ -1826,7 +1836,7 @@
       "iconMediaId": "globe",
       "colorKey": "green",
       "status": "needs_review",
-      "sourceRef": "محتوای تألیفی و تمرینی دانوک؛ نیازمند تطبیق با چاپ رسمی کتاب درسی ۱۴۰۵–۱۴۰۶",
+      "sourceRef": "کتاب رسمی مطالعات اجتماعی ششم، کد 607، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
       "units": [
         {
           "id": "social_g6_u1",
@@ -2173,6 +2183,1040 @@
                   {
                     "id": "wrong2",
                     "label": "سنگ‌هایش را جدا کنیم.",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "bookCode": 607,
+      "officialBookUrl": "https://chap.sch.ir/books/14189"
+    },
+    {
+      "id": "quran",
+      "title": "آموزش قرآن ششم",
+      "iconMediaId": "star",
+      "colorKey": "purple",
+      "status": "needs_review",
+      "bookCode": 601,
+      "officialBookUrl": "https://chap.sch.ir/books/14183",
+      "sourceRef": "کتاب رسمی آموزش قرآن، کد 601، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
+      "units": [
+        {
+          "id": "quran_g6_u1",
+          "unitNumber": 1,
+          "title": "روخوانی و فهم پیام",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "کتاب آموزش قرآن ششم",
+          "levels": [
+            {
+              "id": "quran_g6_extra1",
+              "levelNumber": 1,
+              "title": "روخوانی دقیق",
+              "learningGoal": "دقت در قواعد خواندن",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق با کتاب رسمی ۱۴۰۵–۱۴۰۶",
+              "rewardCoins": 30,
+              "explanation": "بازگشت به نشانه‌ها راه اصلاح خطاست.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "در این درس با «روخوانی دقیق» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "بازگشت به نشانه‌ها راه اصلاح خطاست.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "روخوانی دقیق",
+                "subtitle": "دقت در قواعد خواندن",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "روخوانی دقیق",
+                    "subLabel": "دقت در قواعد خواندن",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته",
+                    "subLabel": "بازگشت به نشانه‌ها راه اصلاح خطاست.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "quran_g6_extra1_practice",
+                  "type": "tap_correct",
+                  "instruction": "برای اصلاح اشتباه در قرائت چه کنیم؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "a",
+                      "label": "به نشانه‌ها برگردیم و دوباره بخوانیم.",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "b",
+                      "label": "واژه را حدس بزنیم.",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "c",
+                      "label": "از تمرین دست بکشیم.",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "quran_g6_extra1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: برای اصلاح اشتباه در قرائت چه کنیم؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "به نشانه‌ها برگردیم و دوباره بخوانیم.",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "b",
+                    "label": "واژه را حدس بزنیم.",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "c",
+                    "label": "از تمرین دست بکشیم.",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "quran_g6_extra2",
+              "levelNumber": 2,
+              "title": "تلاوت و فهم",
+              "learningGoal": "پیوند خواندن و معنا",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق با کتاب رسمی ۱۴۰۵–۱۴۰۶",
+              "rewardCoins": 30,
+              "explanation": "خواندن و فهم معنا دو بخش مکمل یادگیری‌اند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "در این درس با «تلاوت و فهم» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "خواندن و فهم معنا دو بخش مکمل یادگیری‌اند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "تلاوت و فهم",
+                "subtitle": "پیوند خواندن و معنا",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "تلاوت و فهم",
+                    "subLabel": "پیوند خواندن و معنا",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته",
+                    "subLabel": "خواندن و فهم معنا دو بخش مکمل یادگیری‌اند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "quran_g6_extra2_practice",
+                  "type": "tap_correct",
+                  "instruction": "چرا توجه به معنای آیات مهم است؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "a",
+                      "label": "تا پیام را بهتر درک کنیم.",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "b",
+                      "label": "تا متن کوتاه‌تر شود.",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "c",
+                      "label": "برای حذف تمرین خواندن.",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "quran_g6_extra2_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: چرا توجه به معنای آیات مهم است؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "تا پیام را بهتر درک کنیم.",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "b",
+                    "label": "تا متن کوتاه‌تر شود.",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "c",
+                    "label": "برای حذف تمرین خواندن.",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "quran_g6_extra3",
+              "levelNumber": 3,
+              "title": "عمل به پیام",
+              "learningGoal": "کاربرد آموزه‌ها",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق با کتاب رسمی ۱۴۰۵–۱۴۰۶",
+              "rewardCoins": 30,
+              "explanation": "آموخته‌های اخلاقی باید در زندگی اجرا شوند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "در این درس با «عمل به پیام» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "آموخته‌های اخلاقی باید در زندگی اجرا شوند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "عمل به پیام",
+                "subtitle": "کاربرد آموزه‌ها",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "عمل به پیام",
+                    "subLabel": "کاربرد آموزه‌ها",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته",
+                    "subLabel": "آموخته‌های اخلاقی باید در زندگی اجرا شوند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "quran_g6_extra3_practice",
+                  "type": "tap_correct",
+                  "instruction": "اگر پیام درس به درستکاری دعوت کند چه کنیم؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "a",
+                      "label": "درستکارانه رفتار کنیم.",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "b",
+                      "label": "دیگران را فریب دهیم.",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "c",
+                      "label": "قانون را نادیده بگیریم.",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "quran_g6_extra3_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: اگر پیام درس به درستکاری دعوت کند چه کنیم؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "درستکارانه رفتار کنیم.",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "b",
+                    "label": "دیگران را فریب دهیم.",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "c",
+                    "label": "قانون را نادیده بگیریم.",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thinking",
+      "title": "تفکر و پژوهش ششم",
+      "iconMediaId": "star",
+      "colorKey": "purple",
+      "status": "needs_review",
+      "bookCode": 612,
+      "officialBookUrl": "https://chap.sch.ir/books/14191",
+      "sourceRef": "کتاب رسمی تفکر و پژوهش ششم، کد ۶۱۲، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
+      "units": [
+        {
+          "id": "thinking_g6_u1",
+          "unitNumber": 1,
+          "title": "پرسش، بررسی و نتیجه‌گیری",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "کتاب تفکر و پژوهش ششم",
+          "levels": [
+            {
+              "id": "thinking_g6_extra1",
+              "levelNumber": 1,
+              "title": "پرسش پژوهشی",
+              "learningGoal": "ساخت پرسش روشن",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق با کتاب رسمی ۱۴۰۵–۱۴۰۶",
+              "rewardCoins": 30,
+              "explanation": "پرسش روشن مسیر جست‌وجو و بررسی را مشخص می‌کند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "در این درس با «پرسش پژوهشی» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "پرسش روشن مسیر جست‌وجو و بررسی را مشخص می‌کند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "پرسش پژوهشی",
+                "subtitle": "ساخت پرسش روشن",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "پرسش پژوهشی",
+                    "subLabel": "ساخت پرسش روشن",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته",
+                    "subLabel": "پرسش روشن مسیر جست‌وجو و بررسی را مشخص می‌کند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "thinking_g6_extra1_practice",
+                  "type": "tap_correct",
+                  "instruction": "برای آغاز یک پژوهش چه کاری مفید است؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "a",
+                      "label": "طرح پرسش روشن",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "b",
+                      "label": "نوشتن نتیجه پیش از بررسی",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "c",
+                      "label": "کپی کردن پاسخ",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "thinking_g6_extra1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: برای آغاز یک پژوهش چه کاری مفید است؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "طرح پرسش روشن",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "b",
+                    "label": "نوشتن نتیجه پیش از بررسی",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "c",
+                    "label": "کپی کردن پاسخ",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "thinking_g6_extra2",
+              "levelNumber": 2,
+              "title": "منبع معتبر",
+              "learningGoal": "ارزیابی اطلاعات",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق با کتاب رسمی ۱۴۰۵–۱۴۰۶",
+              "rewardCoins": 30,
+              "explanation": "منبع معتبر نویسنده و شواهد قابل بررسی دارد.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "در این درس با «منبع معتبر» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "منبع معتبر نویسنده و شواهد قابل بررسی دارد.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "منبع معتبر",
+                "subtitle": "ارزیابی اطلاعات",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "منبع معتبر",
+                    "subLabel": "ارزیابی اطلاعات",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته",
+                    "subLabel": "منبع معتبر نویسنده و شواهد قابل بررسی دارد.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "thinking_g6_extra2_practice",
+                  "type": "tap_correct",
+                  "instruction": "کدام منبع برای پژوهش قابل اعتمادتر است؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "a",
+                      "label": "منبع مشخص و قابل بررسی",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "b",
+                      "label": "پیام ناشناس بی‌منبع",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "c",
+                      "label": "شایعه دوستان",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "thinking_g6_extra2_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام منبع برای پژوهش قابل اعتمادتر است؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "منبع مشخص و قابل بررسی",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "b",
+                    "label": "پیام ناشناس بی‌منبع",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "c",
+                    "label": "شایعه دوستان",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "thinking_g6_extra3",
+              "levelNumber": 3,
+              "title": "نتیجه‌گیری",
+              "learningGoal": "استنتاج از شواهد",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق با کتاب رسمی ۱۴۰۵–۱۴۰۶",
+              "rewardCoins": 30,
+              "explanation": "نتیجه باید با داده‌ها و شواهد هماهنگ باشد.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "در این درس با «نتیجه‌گیری» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "نتیجه باید با داده‌ها و شواهد هماهنگ باشد.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "نتیجه‌گیری",
+                "subtitle": "استنتاج از شواهد",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "نتیجه‌گیری",
+                    "subLabel": "استنتاج از شواهد",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته",
+                    "subLabel": "نتیجه باید با داده‌ها و شواهد هماهنگ باشد.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "thinking_g6_extra3_practice",
+                  "type": "tap_correct",
+                  "instruction": "نتیجه پژوهش باید بر چه چیزی تکیه کند؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "a",
+                      "label": "شواهد و مشاهده‌ها",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "b",
+                      "label": "حدس بدون بررسی",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "c",
+                      "label": "نظر نامرتبط",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "thinking_g6_extra3_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: نتیجه پژوهش باید بر چه چیزی تکیه کند؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "شواهد و مشاهده‌ها",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "b",
+                    "label": "حدس بدون بررسی",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "c",
+                    "label": "نظر نامرتبط",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "title": "کار و فناوری ششم",
+      "iconMediaId": "star",
+      "colorKey": "turquoise",
+      "status": "needs_review",
+      "bookCode": 617,
+      "officialBookUrl": "https://chap.sch.ir/books/14192",
+      "sourceRef": "کتاب رسمی کار و فناوری ششم، کد ۶۱۷، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
+      "units": [
+        {
+          "id": "technology_g6_u1",
+          "unitNumber": 1,
+          "title": "طراحی، ساخت و ایمنی",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "کتاب کار و فناوری ششم",
+          "levels": [
+            {
+              "id": "technology_g6_extra1",
+              "levelNumber": 1,
+              "title": "نیاز و مسئله",
+              "learningGoal": "شناخت مسئله پیش از ساخت",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق با کتاب رسمی ۱۴۰۵–۱۴۰۶",
+              "rewardCoins": 30,
+              "explanation": "شناخت مسئله به انتخاب راه‌حل مناسب کمک می‌کند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "در این درس با «نیاز و مسئله» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "شناخت مسئله به انتخاب راه‌حل مناسب کمک می‌کند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "نیاز و مسئله",
+                "subtitle": "شناخت مسئله پیش از ساخت",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "نیاز و مسئله",
+                    "subLabel": "شناخت مسئله پیش از ساخت",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته",
+                    "subLabel": "شناخت مسئله به انتخاب راه‌حل مناسب کمک می‌کند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "technology_g6_extra1_practice",
+                  "type": "tap_correct",
+                  "instruction": "پیش از ساخت یک وسیله چه کنیم؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "a",
+                      "label": "نیاز و مسئله را مشخص کنیم.",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "b",
+                      "label": "بدون هدف قطعه جمع کنیم.",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "c",
+                      "label": "ابزار را بی‌احتیاط روشن کنیم.",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "technology_g6_extra1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: پیش از ساخت یک وسیله چه کنیم؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "نیاز و مسئله را مشخص کنیم.",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "b",
+                    "label": "بدون هدف قطعه جمع کنیم.",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "c",
+                    "label": "ابزار را بی‌احتیاط روشن کنیم.",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "technology_g6_extra2",
+              "levelNumber": 2,
+              "title": "ایمنی ابزار",
+              "learningGoal": "کار ایمن با ابزار",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق با کتاب رسمی ۱۴۰۵–۱۴۰۶",
+              "rewardCoins": 30,
+              "explanation": "ایمنی از آسیب جلوگیری می‌کند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "در این درس با «ایمنی ابزار» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "ایمنی از آسیب جلوگیری می‌کند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "ایمنی ابزار",
+                "subtitle": "کار ایمن با ابزار",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "ایمنی ابزار",
+                    "subLabel": "کار ایمن با ابزار",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته",
+                    "subLabel": "ایمنی از آسیب جلوگیری می‌کند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "technology_g6_extra2_practice",
+                  "type": "tap_correct",
+                  "instruction": "هنگام استفاده از ابزار کارگاهی چه چیزی مهم است؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "a",
+                      "label": "رعایت دستور ایمنی و نظارت",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "b",
+                      "label": "شتاب‌زدگی",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "c",
+                      "label": "بازی با ابزار",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "technology_g6_extra2_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: هنگام استفاده از ابزار کارگاهی چه چیزی مهم است؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "رعایت دستور ایمنی و نظارت",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "b",
+                    "label": "شتاب‌زدگی",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "c",
+                    "label": "بازی با ابزار",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "technology_g6_extra3",
+              "levelNumber": 3,
+              "title": "طراحی و آزمون",
+              "learningGoal": "بهبود نمونه ساخته‌شده",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق با کتاب رسمی ۱۴۰۵–۱۴۰۶",
+              "rewardCoins": 30,
+              "explanation": "آزمون و اصلاح بخشی از فرایند طراحی است.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "در این درس با «طراحی و آزمون» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "آزمون و اصلاح بخشی از فرایند طراحی است.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "طراحی و آزمون",
+                "subtitle": "بهبود نمونه ساخته‌شده",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "طراحی و آزمون",
+                    "subLabel": "بهبود نمونه ساخته‌شده",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته",
+                    "subLabel": "آزمون و اصلاح بخشی از فرایند طراحی است.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "technology_g6_extra3_practice",
+                  "type": "tap_correct",
+                  "instruction": "اگر نمونه اولیه خوب کار نکرد چه کنیم؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "a",
+                      "label": "آن را بررسی و اصلاح کنیم.",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "b",
+                      "label": "همه مراحل را رها کنیم.",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "c",
+                      "label": "اشکال را پنهان کنیم.",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "technology_g6_extra3_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: اگر نمونه اولیه خوب کار نکرد چه کنیم؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "آن را بررسی و اصلاح کنیم.",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "b",
+                    "label": "همه مراحل را رها کنیم.",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "c",
+                    "label": "اشکال را پنهان کنیم.",
                     "mediaId": "tree",
                     "isCorrect": false
                   }
