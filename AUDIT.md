@@ -6,7 +6,7 @@
 
 ## Scope and limits
 
-Static review of the Android project, Gradle configuration, Room persistence, curriculum JSON assets, lesson/game flow, parent area, billing adapters, manifest, and the first GitHub Actions build. This is not a device QA pass. A successful CI build and tests are still required before calling the project build-verified.
+Static review of the Android project, Gradle configuration, Room persistence, curriculum JSON assets, lesson/game flow, parent area, billing adapters, manifest, and GitHub Actions build. This is not a device QA pass. A successful CI build and tests are still required before calling the project build-verified.
 
 ## Fixes applied on this branch
 
@@ -22,17 +22,17 @@ Static review of the Android project, Gradle configuration, Room persistence, cu
 10. **Letter tracing:** removed the self-declared completion button; the child must cover most of the displayed guide path before the activity can complete.
 11. **Unknown mini-game types:** unknown curriculum game types now fail closed as unsupported instead of silently falling back to the tap-picture game.
 12. **Regression tests:** added unit tests for streak continuity/reset and one-time lesson coin rewards. CI now runs unit tests before assembling the debug APK.
+13. **Android application identity:** set Gradle `applicationId` to `ir.hooshina.danook`, as confirmed by the owner before first publication. The internal Gradle `namespace` remains `com.example` for now because Kotlin source files currently use the `com.example` package; this does not change the installed package ID. A separate source-package migration can be done later if desired, with imports and generated `R`/BuildConfig references updated together.
 
 ## Findings still requiring product decisions or implementation
 
 ### Release blockers
 
-- **Application identity:** Gradle still uses namespace `com.example` and application ID `com.aistudio.danook.krvqzm`. Do not change the application ID blindly: if an APK has already been published, changing it creates a different app and prevents in-place updates. Confirm the final package ID before the first public release.
 - **Store billing is placeholder-only:** Cafe Bazaar and Myket classes currently return `GatewayNotActive` for purchases and restore operations. No purchase can unlock VIP yet. Implement and test each store SDK, product IDs, signature verification, purchase acknowledgement/consumption as appropriate, restore flow, and entitlement persistence before selling VIP.
 - **Curriculum coverage is not six-grade complete:** grade 1 has three playable Persian levels and three playable math levels; grade 1 science and Quran are marked `needs_review` and have no playable levels. Grades 2–6 contain scaffold entries only; all their subjects are `needs_review` and have zero playable levels. Do not market all six grades as available.
 - **Curriculum verification:** audit the lesson text, answer keys, media IDs, educational progression, and source references against the current official textbooks before changing any `needs_review` or `verified` status. A source URL/reference by itself is not proof that generated lesson content has been checked.
 - **AI capability mismatch:** `metadata.json` declares a server-side Gemini capability and `.env.example` mentions a Gemini key, but the Android manifest has no Internet permission and the app dependencies contain no network/Gemini client. The current Android app is offline-only; an operational AI feature is not present.
-- **Package and store readiness:** define the final app name, package ID, publisher identity, privacy policy, support contact, age rating, and store listing before release.
+- **Store readiness:** define the final app name, publisher identity, privacy policy, support contact, age rating, and store listing before release.
 
 ### Product and quality risks
 
@@ -60,5 +60,6 @@ Static review of the Android project, Gradle configuration, Room persistence, cu
 
 - Initial GitHub Actions run failed at `:app:validateSigningDebug` because `debug.keystore` was absent. The source compilation had not yet been proven by that run.
 - Remediation branch includes a CI workflow change to run `testDebugUnitTest` and `assembleDebug`.
-- Treat the fixes as **implemented but not yet CI-verified** until the new workflow run completes successfully.
+- Package ID `ir.hooshina.danook` has now been configured on the remediation branch; CI must verify the resulting build.
+- Treat the fixes as **implemented but not yet CI-verified** until the latest workflow run completes successfully.
 - No production APK, store submission, real payment, or device acceptance test is claimed by this report.
