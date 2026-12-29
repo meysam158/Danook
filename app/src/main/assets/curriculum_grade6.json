@@ -3,11 +3,2185 @@
   "title": "پایه ششم",
   "landTitle": "سرزمین ششم: قلعه قهرمانان",
   "status": "needs_review",
-  "sourceRef": "chap.sch.ir — کتب درسی پایه ششم دبستان (نیازمند بررسی نهایی)",
+  "sourceRef": "محتوای تألیفی دانوک برای پایه‌های ابتدایی؛ نیازمند بازبینی در برابر نسخه رسمی کتاب‌ها در chap.sch.ir",
   "subjects": [
-    { "id": "farsi", "title": "فارسی ششم", "iconMediaId": "book", "colorKey": "pink", "status": "needs_review", "units": [{ "id": "fa_g6_u1", "unitNumber": 1, "title": "شناخت (به‌زودی)", "isFree": true, "isPlayable": false, "status": "needs_review", "levels": [{ "id": "fa_g6_u1_l1", "levelNumber": 1, "title": "آزمون تعاملی فصل", "learningGoal": "به‌زودی", "isPlayable": false, "status": "needs_review" }] }] },
-    { "id": "math", "title": "ریاضی ششم", "iconMediaId": "number_3", "colorKey": "turquoise", "status": "needs_review", "units": [{ "id": "ma_g6_u1", "unitNumber": 1, "title": "عدد و الگوها (به‌زودی)", "isFree": true, "isPlayable": false, "status": "needs_review", "levels": [{ "id": "ma_g6_u1_l1", "levelNumber": 1, "title": "معمای بخش‌پذیری", "learningGoal": "به‌زودی", "isPlayable": false, "status": "needs_review" }] }] },
-    { "id": "science", "title": "علوم ششم", "iconMediaId": "tree", "colorKey": "green", "status": "needs_review", "units": [{ "id": "sc_g6_u1", "unitNumber": 1, "title": "پژوهش و آزمایشگاه (به‌زودی)", "isFree": true, "isPlayable": false, "status": "needs_review", "levels": [{ "id": "sc_g6_u1_l1", "levelNumber": 1, "title": "زنگ کاوش", "learningGoal": "به‌زودی", "isPlayable": false, "status": "needs_review" }] }] },
-    { "id": "quran", "title": "قرآن، هدیه‌ها و مطالعات", "iconMediaId": "star", "colorKey": "purple", "status": "needs_review", "units": [{ "id": "qr_g6_u1", "unitNumber": 1, "title": "نقشه جهان و تاریخ (به‌زودی)", "isFree": true, "isPlayable": false, "status": "needs_review", "levels": [{ "id": "qr_g6_u1_l1", "levelNumber": 1, "title": "آشنایی با قاره‌ها", "learningGoal": "به‌زودی", "isPlayable": false, "status": "needs_review" }] }] }
+    {
+      "id": "farsi",
+      "title": "فارسی ششم",
+      "iconMediaId": "book",
+      "colorKey": "pink",
+      "status": "needs_review",
+      "sourceRef": "محتوای تألیفی و تمرینی دانوک؛ نیازمند تطبیق با چاپ رسمی کتاب درسی ۱۴۰۵–۱۴۰۶",
+      "units": [
+        {
+          "id": "farsi_g6_u1",
+          "unitNumber": 1,
+          "title": "فارسی | آموزش و تمرین",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "تألیف اختصاصی دانوک",
+          "levels": [
+            {
+              "id": "farsi_g6_l1",
+              "levelNumber": 1,
+              "title": "واژه‌های هم‌معنی",
+              "learningGoal": "شناخت واژه‌های هم‌معنی",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "شاد و خوشحال معنای نزدیک دارند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «واژه‌های هم‌معنی» آشنا می‌شویم. با دقت نگاه کن و با دانوک تمرین کن!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "شاد و خوشحال معنای نزدیک دارند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "واژه‌های هم‌معنی",
+                "subtitle": "شناخت واژه‌های هم‌معنی",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "واژه‌های هم‌معنی",
+                    "subLabel": "شناخت واژه‌های هم‌معنی",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "شاد و خوشحال معنای نزدیک دارند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "farsi_g6_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "کدام واژه با «شاد» هم‌معنی است؟",
+                  "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "خوشحال",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "غمگین",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "خسته",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "farsi_g6_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام واژه با «شاد» هم‌معنی است؟",
+                "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "خوشحال",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "غمگین",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "خسته",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "farsi_g6_l2",
+              "levelNumber": 2,
+              "title": "درک پیام متن",
+              "learningGoal": "یافتن پیام اصلی متن",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 30,
+              "explanation": "پیام داستان را از رفتار شخصیت‌ها و نتیجه کارشان می‌فهمیم.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «درک پیام متن» آشنا می‌شویم. با دقت نگاه کن و با دانوک تمرین کن!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "پیام داستان را از رفتار شخصیت‌ها و نتیجه کارشان می‌فهمیم.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "درک پیام متن",
+                "subtitle": "یافتن پیام اصلی متن",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "درک پیام متن",
+                    "subLabel": "یافتن پیام اصلی متن",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "پیام داستان را از رفتار شخصیت‌ها و نتیجه کارشان می‌فهمیم.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "farsi_g6_l2_practice",
+                  "type": "tap_correct",
+                  "instruction": "اگر کسی به همسایه سالمند کمک کند، پیام رفتارش چیست؟",
+                  "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "مهربانی و همکاری",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "خودخواهی",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "بی‌نظمی",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "farsi_g6_l2_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: اگر کسی به همسایه سالمند کمک کند، پیام رفتارش چیست؟",
+                "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "مهربانی و همکاری",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "خودخواهی",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "بی‌نظمی",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "farsi_g6_l3",
+              "levelNumber": 3,
+              "title": "شناخت فعل",
+              "learningGoal": "تشخیص فعل در جمله",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 35,
+              "explanation": "فعل انجام کار یا رخداد را نشان می‌دهد.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «شناخت فعل» آشنا می‌شویم. با دقت نگاه کن و با دانوک تمرین کن!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "فعل انجام کار یا رخداد را نشان می‌دهد.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "شناخت فعل",
+                "subtitle": "تشخیص فعل در جمله",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "شناخت فعل",
+                    "subLabel": "تشخیص فعل در جمله",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "فعل انجام کار یا رخداد را نشان می‌دهد.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "farsi_g6_l3_practice",
+                  "type": "tap_correct",
+                  "instruction": "در جمله «پرنده پرواز می‌کند» فعل کدام است؟",
+                  "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "پرواز می‌کند",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "پرنده",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "آسمان",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "farsi_g6_l3_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: در جمله «پرنده پرواز می‌کند» فعل کدام است؟",
+                "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "پرواز می‌کند",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "پرنده",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "آسمان",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "title": "نگارش فارسی ششم",
+      "iconMediaId": "book",
+      "colorKey": "pink",
+      "status": "needs_review",
+      "sourceRef": "محتوای تألیفی و تمرینی دانوک؛ نیازمند تطبیق با چاپ رسمی کتاب درسی ۱۴۰۵–۱۴۰۶",
+      "units": [
+        {
+          "id": "writing_g6_u1",
+          "unitNumber": 1,
+          "title": "نگارش فارسی | آموزش و تمرین",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "تألیف اختصاصی دانوک",
+          "levels": [
+            {
+              "id": "writing_g6_l1",
+              "levelNumber": 1,
+              "title": "جمله کامل",
+              "learningGoal": "ساخت جمله دارای معنی کامل",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "جمله کامل پیام روشنی دارد.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «جمله کامل» آشنا می‌شویم. با دقت نگاه کن و با دانوک تمرین کن!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "جمله کامل پیام روشنی دارد.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "جمله کامل",
+                "subtitle": "ساخت جمله دارای معنی کامل",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "جمله کامل",
+                    "subLabel": "ساخت جمله دارای معنی کامل",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "جمله کامل پیام روشنی دارد.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "writing_g6_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "کدام گزینه جمله کامل است؟",
+                  "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "دانش‌آموز کتاب می‌خواند.",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "کتاب آبی",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "در کلاس",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "writing_g6_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام گزینه جمله کامل است؟",
+                "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "دانش‌آموز کتاب می‌خواند.",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "کتاب آبی",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "در کلاس",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "writing_g6_l2",
+              "levelNumber": 2,
+              "title": "بند نویسی",
+              "learningGoal": "ارتباط جمله‌های یک بند",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 30,
+              "explanation": "وحدت موضوع به انسجام بند کمک می‌کند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «بند نویسی» آشنا می‌شویم. با دقت نگاه کن و با دانوک تمرین کن!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "وحدت موضوع به انسجام بند کمک می‌کند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "بند نویسی",
+                "subtitle": "ارتباط جمله‌های یک بند",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "بند نویسی",
+                    "subLabel": "ارتباط جمله‌های یک بند",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "وحدت موضوع به انسجام بند کمک می‌کند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "writing_g6_l2_practice",
+                  "type": "tap_correct",
+                  "instruction": "جمله‌های یک بند باید درباره چه چیزی باشند؟",
+                  "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "یک موضوع مشترک",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "موضوع‌های بی‌ربط",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "فقط یک واژه",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "writing_g6_l2_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: جمله‌های یک بند باید درباره چه چیزی باشند؟",
+                "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "یک موضوع مشترک",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "موضوع‌های بی‌ربط",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "فقط یک واژه",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "writing_g6_l3",
+              "levelNumber": 3,
+              "title": "بازبینی نوشته",
+              "learningGoal": "اصلاح املا و نگارش",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 35,
+              "explanation": "بازخوانی به پیدا کردن اشتباه‌ها کمک می‌کند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «بازبینی نوشته» آشنا می‌شویم. با دقت نگاه کن و با دانوک تمرین کن!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "بازخوانی به پیدا کردن اشتباه‌ها کمک می‌کند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "بازبینی نوشته",
+                "subtitle": "اصلاح املا و نگارش",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "بازبینی نوشته",
+                    "subLabel": "اصلاح املا و نگارش",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "بازخوانی به پیدا کردن اشتباه‌ها کمک می‌کند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "writing_g6_l3_practice",
+                  "type": "tap_correct",
+                  "instruction": "پس از نوشتن متن چه کاری بهتر است؟",
+                  "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "متن را دوباره بخوانیم و اصلاح کنیم.",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "بدون خواندن تحویل دهیم.",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "همه جمله‌ها را حذف کنیم.",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "writing_g6_l3_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: پس از نوشتن متن چه کاری بهتر است؟",
+                "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "متن را دوباره بخوانیم و اصلاح کنیم.",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "بدون خواندن تحویل دهیم.",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "همه جمله‌ها را حذف کنیم.",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "title": "ریاضی ششم",
+      "iconMediaId": "number_3",
+      "colorKey": "turquoise",
+      "status": "needs_review",
+      "sourceRef": "محتوای تألیفی و تمرینی دانوک؛ نیازمند تطبیق با چاپ رسمی کتاب درسی ۱۴۰۵–۱۴۰۶",
+      "units": [
+        {
+          "id": "math_g6_u1",
+          "unitNumber": 1,
+          "title": "ریاضی | آموزش و تمرین",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "تألیف اختصاصی دانوک",
+          "levels": [
+            {
+              "id": "math_g6_l1",
+              "levelNumber": 1,
+              "title": "اعداد صحیح",
+              "learningGoal": "شناخت عددهای منفی",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "عددهای منفی روی محور اعداد در سمت چپ صفر قرار دارند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «اعداد صحیح» آشنا می‌شویم. با دقت نگاه کن و با دانوک تمرین کن!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "عددهای منفی روی محور اعداد در سمت چپ صفر قرار دارند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "اعداد صحیح",
+                "subtitle": "شناخت عددهای منفی",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "اعداد صحیح",
+                    "subLabel": "شناخت عددهای منفی",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "عددهای منفی روی محور اعداد در سمت چپ صفر قرار دارند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g6_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "کدام عدد از صفر کوچک‌تر است؟",
+                  "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "−۳",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "۲",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "۵",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g6_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام عدد از صفر کوچک‌تر است؟",
+                "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "−۳",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "۲",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "۵",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "math_g6_l2",
+              "levelNumber": 2,
+              "title": "بخش‌پذیری",
+              "learningGoal": "قاعده بخش‌پذیری بر ۳",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 30,
+              "explanation": "مجموع رقم‌های ۱۲۳ برابر ۶ است و ۶ بر ۳ بخش‌پذیر است.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «بخش‌پذیری» آشنا می‌شویم. با دقت نگاه کن و با دانوک تمرین کن!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "مجموع رقم‌های ۱۲۳ برابر ۶ است و ۶ بر ۳ بخش‌پذیر است.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "بخش‌پذیری",
+                "subtitle": "قاعده بخش‌پذیری بر ۳",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "بخش‌پذیری",
+                    "subLabel": "قاعده بخش‌پذیری بر ۳",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "مجموع رقم‌های ۱۲۳ برابر ۶ است و ۶ بر ۳ بخش‌پذیر است.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g6_l2_practice",
+                  "type": "tap_correct",
+                  "instruction": "کدام عدد بر ۳ بخش‌پذیر است؟",
+                  "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "۱۲۳",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "۱۲۴",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "۱۲۵",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g6_l2_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام عدد بر ۳ بخش‌پذیر است؟",
+                "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "۱۲۳",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "۱۲۴",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "۱۲۵",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "math_g6_l3",
+              "levelNumber": 3,
+              "title": "حجم",
+              "learningGoal": "محاسبه حجم",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 35,
+              "explanation": "حجم برابر حاصل‌ضرب طول، عرض و ارتفاع است.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «حجم» آشنا می‌شویم. با دقت نگاه کن و با دانوک تمرین کن!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "حجم برابر حاصل‌ضرب طول، عرض و ارتفاع است.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "حجم",
+                "subtitle": "محاسبه حجم",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "حجم",
+                    "subLabel": "محاسبه حجم",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "حجم برابر حاصل‌ضرب طول، عرض و ارتفاع است.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g6_l3_practice",
+                  "type": "tap_correct",
+                  "instruction": "حجم مکعب‌مستطیل با ابعاد ۲، ۳ و ۴ چند است؟",
+                  "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "۲۴",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "۱۸",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "۹",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g6_l3_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: حجم مکعب‌مستطیل با ابعاد ۲، ۳ و ۴ چند است؟",
+                "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "۲۴",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "۱۸",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "۹",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "title": "علوم تجربی ششم",
+      "iconMediaId": "tree",
+      "colorKey": "green",
+      "status": "needs_review",
+      "sourceRef": "محتوای تألیفی و تمرینی دانوک؛ نیازمند تطبیق با چاپ رسمی کتاب درسی ۱۴۰۵–۱۴۰۶",
+      "units": [
+        {
+          "id": "science_g6_u1",
+          "unitNumber": 1,
+          "title": "علوم تجربی | آموزش و تمرین",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "تألیف اختصاصی دانوک",
+          "levels": [
+            {
+              "id": "science_g6_l1",
+              "levelNumber": 1,
+              "title": "نیازهای گیاه",
+              "learningGoal": "شناخت نیازهای رشد گیاه",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "بیشتر گیاهان برای رشد به آب، نور و هوا نیاز دارند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «نیازهای گیاه» آشنا می‌شویم. با دقت نگاه کن و با دانوک تمرین کن!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "بیشتر گیاهان برای رشد به آب، نور و هوا نیاز دارند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "نیازهای گیاه",
+                "subtitle": "شناخت نیازهای رشد گیاه",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "نیازهای گیاه",
+                    "subLabel": "شناخت نیازهای رشد گیاه",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "بیشتر گیاهان برای رشد به آب، نور و هوا نیاز دارند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "science_g6_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "برای رشد بیشتر گیاه کدام مورد لازم است؟",
+                  "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "آب و نور کافی",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "فقط تاریکی",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "فقط سنگ",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "science_g6_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: برای رشد بیشتر گیاه کدام مورد لازم است؟",
+                "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "آب و نور کافی",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "فقط تاریکی",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "فقط سنگ",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "science_g6_l2",
+              "levelNumber": 2,
+              "title": "حالت‌های ماده",
+              "learningGoal": "شناخت حالت‌های ماده",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 30,
+              "explanation": "مایع شکل ظرف را می‌گیرد و جاری می‌شود.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «حالت‌های ماده» آشنا می‌شویم. با دقت نگاه کن و با دانوک تمرین کن!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "مایع شکل ظرف را می‌گیرد و جاری می‌شود.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "حالت‌های ماده",
+                "subtitle": "شناخت حالت‌های ماده",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "حالت‌های ماده",
+                    "subLabel": "شناخت حالت‌های ماده",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "مایع شکل ظرف را می‌گیرد و جاری می‌شود.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "science_g6_l2_practice",
+                  "type": "tap_correct",
+                  "instruction": "آب درون لیوان در کدام حالت است؟",
+                  "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "مایع",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "جامد",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "گاز",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "science_g6_l2_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: آب درون لیوان در کدام حالت است؟",
+                "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "مایع",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "جامد",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "گاز",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "science_g6_l3",
+              "levelNumber": 3,
+              "title": "محیط زیست",
+              "learningGoal": "رفتارهای مراقبت از طبیعت",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 35,
+              "explanation": "کاهش زباله و بازیافت به محیط زیست کمک می‌کند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «محیط زیست» آشنا می‌شویم. با دقت نگاه کن و با دانوک تمرین کن!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "کاهش زباله و بازیافت به محیط زیست کمک می‌کند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "محیط زیست",
+                "subtitle": "رفتارهای مراقبت از طبیعت",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "محیط زیست",
+                    "subLabel": "رفتارهای مراقبت از طبیعت",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "کاهش زباله و بازیافت به محیط زیست کمک می‌کند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "science_g6_l3_practice",
+                  "type": "tap_correct",
+                  "instruction": "کدام کار به پاکیزگی محیط کمک می‌کند؟",
+                  "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "تفکیک زباله و کاهش مصرف",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "ریختن زباله در رودخانه",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "شکستن شاخه درختان",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "science_g6_l3_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام کار به پاکیزگی محیط کمک می‌کند؟",
+                "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "تفکیک زباله و کاهش مصرف",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "ریختن زباله در رودخانه",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "شکستن شاخه درختان",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quran",
+      "title": "آموزش قرآن و هدیه‌های آسمان ششم",
+      "iconMediaId": "star",
+      "colorKey": "purple",
+      "status": "needs_review",
+      "sourceRef": "محتوای تألیفی و تمرینی دانوک؛ نیازمند تطبیق با چاپ رسمی کتاب درسی ۱۴۰۵–۱۴۰۶",
+      "units": [
+        {
+          "id": "quran_g6_u1",
+          "unitNumber": 1,
+          "title": "آموزش قرآن و هدیه‌های آسمان | آموزش و تمرین",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "تألیف اختصاصی دانوک",
+          "levels": [
+            {
+              "id": "quran_g6_l1",
+              "levelNumber": 1,
+              "title": "آداب قرآن",
+              "learningGoal": "احترام به قرآن",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "خواندن همراه با احترام و توجه، ادب مطالعه قرآن است.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «آداب قرآن» آشنا می‌شویم. با دقت نگاه کن و با دانوک تمرین کن!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "خواندن همراه با احترام و توجه، ادب مطالعه قرآن است.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "آداب قرآن",
+                "subtitle": "احترام به قرآن",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "آداب قرآن",
+                    "subLabel": "احترام به قرآن",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "خواندن همراه با احترام و توجه، ادب مطالعه قرآن است.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "quran_g6_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "هنگام خواندن قرآن کدام رفتار مناسب‌تر است؟",
+                  "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "با احترام و توجه بخوانیم.",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "با عجله و بی‌توجهی بخوانیم.",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "صفحه‌ها را تا کنیم.",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "quran_g6_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: هنگام خواندن قرآن کدام رفتار مناسب‌تر است؟",
+                "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "با احترام و توجه بخوانیم.",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "با عجله و بی‌توجهی بخوانیم.",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "صفحه‌ها را تا کنیم.",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "quran_g6_l2",
+              "levelNumber": 2,
+              "title": "سپاسگزاری",
+              "learningGoal": "شکر نعمت‌ها",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 30,
+              "explanation": "شکر نعمت در رفتار درست و مراقبت از آن هم دیده می‌شود.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «سپاسگزاری» آشنا می‌شویم. با دقت نگاه کن و با دانوک تمرین کن!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "شکر نعمت در رفتار درست و مراقبت از آن هم دیده می‌شود.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "سپاسگزاری",
+                "subtitle": "شکر نعمت‌ها",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "سپاسگزاری",
+                    "subLabel": "شکر نعمت‌ها",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "شکر نعمت در رفتار درست و مراقبت از آن هم دیده می‌شود.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "quran_g6_l2_practice",
+                  "type": "tap_correct",
+                  "instruction": "برای سپاس از نعمت آب چه کنیم؟",
+                  "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "در مصرف آب صرفه‌جویی کنیم.",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "آب را بیهوده باز بگذاریم.",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "آب را آلوده کنیم.",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "quran_g6_l2_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: برای سپاس از نعمت آب چه کنیم؟",
+                "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "در مصرف آب صرفه‌جویی کنیم.",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "آب را بیهوده باز بگذاریم.",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "آب را آلوده کنیم.",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "quran_g6_l3",
+              "levelNumber": 3,
+              "title": "راستگویی",
+              "learningGoal": "درستکاری در زندگی",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 35,
+              "explanation": "راستگویی اعتماد می‌سازد و راه جبران را باز می‌کند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «راستگویی» آشنا می‌شویم. با دقت نگاه کن و با دانوک تمرین کن!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "راستگویی اعتماد می‌سازد و راه جبران را باز می‌کند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "راستگویی",
+                "subtitle": "درستکاری در زندگی",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "راستگویی",
+                    "subLabel": "درستکاری در زندگی",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "راستگویی اعتماد می‌سازد و راه جبران را باز می‌کند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "quran_g6_l3_practice",
+                  "type": "tap_correct",
+                  "instruction": "اگر اشتباهی کردیم، کدام رفتار درست است؟",
+                  "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "راستش را بگوییم و جبران کنیم.",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "دروغ بگوییم.",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "دیگری را مقصر کنیم.",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "quran_g6_l3_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: اگر اشتباهی کردیم، کدام رفتار درست است؟",
+                "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "راستش را بگوییم و جبران کنیم.",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "دروغ بگوییم.",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "دیگری را مقصر کنیم.",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "social",
+      "title": "مطالعات اجتماعی ششم",
+      "iconMediaId": "globe",
+      "colorKey": "green",
+      "status": "needs_review",
+      "sourceRef": "محتوای تألیفی و تمرینی دانوک؛ نیازمند تطبیق با چاپ رسمی کتاب درسی ۱۴۰۵–۱۴۰۶",
+      "units": [
+        {
+          "id": "social_g6_u1",
+          "unitNumber": 1,
+          "title": "مطالعات اجتماعی | آموزش و تمرین",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "تألیف اختصاصی دانوک",
+          "levels": [
+            {
+              "id": "social_g6_l1",
+              "levelNumber": 1,
+              "title": "نقشه و نشانه‌ها",
+              "learningGoal": "خواندن نشانه‌های نقشه",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "در نقشه‌های معمول، رنگ آبی برای رودها و پهنه‌های آبی به‌کار می‌رود.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «نقشه و نشانه‌ها» آشنا می‌شویم. با دقت نگاه کن و با دانوک تمرین کن!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "در نقشه‌های معمول، رنگ آبی برای رودها و پهنه‌های آبی به‌کار می‌رود.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "نقشه و نشانه‌ها",
+                "subtitle": "خواندن نشانه‌های نقشه",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "نقشه و نشانه‌ها",
+                    "subLabel": "خواندن نشانه‌های نقشه",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "در نقشه‌های معمول، رنگ آبی برای رودها و پهنه‌های آبی به‌کار می‌رود.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "social_g6_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "علامت آبی روی بسیاری از نقشه‌ها معمولاً چه چیزی را نشان می‌دهد؟",
+                  "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "آب‌ها",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "کوه‌ها",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "جاده‌ها",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "social_g6_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: علامت آبی روی بسیاری از نقشه‌ها معمولاً چه چیزی را نشان می‌دهد؟",
+                "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "آب‌ها",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "کوه‌ها",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "جاده‌ها",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "social_g6_l2",
+              "levelNumber": 2,
+              "title": "قانون و زندگی جمعی",
+              "learningGoal": "درک فایده قانون",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 30,
+              "explanation": "قانون‌های مشترک از جان و حقوق مردم محافظت می‌کنند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «قانون و زندگی جمعی» آشنا می‌شویم. با دقت نگاه کن و با دانوک تمرین کن!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "قانون‌های مشترک از جان و حقوق مردم محافظت می‌کنند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "قانون و زندگی جمعی",
+                "subtitle": "درک فایده قانون",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "قانون و زندگی جمعی",
+                    "subLabel": "درک فایده قانون",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "قانون‌های مشترک از جان و حقوق مردم محافظت می‌کنند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "social_g6_l2_practice",
+                  "type": "tap_correct",
+                  "instruction": "قانون‌های راهنمایی و رانندگی چه کمکی می‌کنند؟",
+                  "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "رفت‌وآمد را ایمن‌تر می‌کنند.",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "باعث بی‌نظمی می‌شوند.",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "چراغ‌ها را خاموش می‌کنند.",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "social_g6_l2_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: قانون‌های راهنمایی و رانندگی چه کمکی می‌کنند؟",
+                "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "رفت‌وآمد را ایمن‌تر می‌کنند.",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "باعث بی‌نظمی می‌شوند.",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "چراغ‌ها را خاموش می‌کنند.",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "social_g6_l3",
+              "levelNumber": 3,
+              "title": "میراث فرهنگی",
+              "learningGoal": "حفاظت از آثار تاریخی",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 35,
+              "explanation": "آثار تاریخی بخشی از میراث مشترک جامعه‌اند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «میراث فرهنگی» آشنا می‌شویم. با دقت نگاه کن و با دانوک تمرین کن!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "آثار تاریخی بخشی از میراث مشترک جامعه‌اند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "میراث فرهنگی",
+                "subtitle": "حفاظت از آثار تاریخی",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "میراث فرهنگی",
+                    "subLabel": "حفاظت از آثار تاریخی",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "آثار تاریخی بخشی از میراث مشترک جامعه‌اند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "social_g6_l3_practice",
+                  "type": "tap_correct",
+                  "instruction": "برای نگهداری از یک بنای تاریخی چه کنیم؟",
+                  "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "روی آن یادگاری ننویسیم.",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "به آن آسیب بزنیم.",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "سنگ‌هایش را جدا کنیم.",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "social_g6_l3_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: برای نگهداری از یک بنای تاریخی چه کنیم؟",
+                "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "روی آن یادگاری ننویسیم.",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "به آن آسیب بزنیم.",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "سنگ‌هایش را جدا کنیم.",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
   ]
 }
