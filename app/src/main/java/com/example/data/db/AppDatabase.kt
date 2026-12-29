@@ -30,8 +30,7 @@ abstract class AppDatabase : RoomDatabase() {
                     context.applicationContext,
                     AppDatabase::class.java,
                     "danook_db"
-                ).fallbackToDestructiveMigration(true)
-                    .build()
+                ).build()
                     .also { INSTANCE = it }
             }
         }
