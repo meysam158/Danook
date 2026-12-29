@@ -19,7 +19,8 @@ Static review of the Android project, Gradle configuration, Room persistence, cu
 7. **Unfinished game placeholders:** the future lab/timeline game placeholders no longer report a successful game completion when the child taps a continue button. They now fail closed until implemented.
 8. **Database migration safety:** removed destructive fallback migration, which could silently erase local progress after a future schema change without a migration.
 9. **Signing-key hygiene:** added JKS/keystore patterns to `.gitignore` so local signing material is less likely to be committed accidentally.
-10. **Regression tests:** added unit tests for streak continuity/reset and one-time lesson coin rewards. CI now runs unit tests before assembling the debug APK.
+10. **Letter tracing:** removed the self-declared completion button; the child must cover most of the displayed guide path before the activity can complete.
+11. **Regression tests:** added unit tests for streak continuity/reset and one-time lesson coin rewards. CI now runs unit tests before assembling the debug APK.
 
 ## Findings still requiring product decisions or implementation
 
