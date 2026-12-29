@@ -741,27 +741,27 @@
       "iconMediaId": "number_3",
       "colorKey": "turquoise",
       "status": "needs_review",
-      "sourceRef": "کتاب رسمی ریاضی دوم، کد 205، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
+      "sourceRef": "کتاب رسمی ریاضی دوم، کد C205، سال ۱۴۰۵–۱۴۰۶، ۸ فصل؛ محتوای تمرینی دانوک تألیفی و نیازمند تطبیق دقیق",
       "units": [
         {
-          "id": "math_g2_u1",
+          "id": "math_g2_ch1",
           "unitNumber": 1,
-          "title": "ریاضی | آموزش و تمرین",
+          "title": "فصل 1: عددها و الگوها",
           "isFree": true,
           "isPlayable": true,
           "status": "needs_review",
-          "sourceRef": "تألیف اختصاصی دانوک",
+          "sourceRef": "کتاب رسمی ریاضی دوم، کد C205، سال ۱۴۰۵–۱۴۰۶؛ فصل‌بندی بر اساس ساختار کتاب و تمرین‌ها تألیفی",
           "levels": [
             {
-              "id": "math_g2_l1",
+              "id": "math_g2_c1_l1",
               "levelNumber": 1,
-              "title": "دهگان و یکان",
-              "learningGoal": "شناخت ارزش مکانی",
+              "title": "شمارش منظم",
+              "learningGoal": "شمارش دسته‌ای و کشف الگو",
               "isPlayable": true,
               "status": "needs_review",
-              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "sourceRef": "کتاب رسمی ریاضی دوم، کد C205، سال ۱۴۰۵–۱۴۰۶؛ تمرین‌های دانوک تألیفی و نیازمند تطبیق نهایی",
               "rewardCoins": 25,
-              "explanation": "۵۲ از پنج ده‌تایی و دو یکی ساخته شده است.",
+              "explanation": "۲ دسته ده‌تایی و ۴ یکی، عدد ۲۴ را می‌سازند.",
               "mediaIds": [
                 "book",
                 "star",
@@ -771,39 +771,39 @@
               "storySlides": [
                 {
                   "id": "story1",
-                  "text": "در این درس با «دهگان و یکان» آشنا می‌شویم. با دقت نگاه کن و با دانوک تمرین کن!",
+                  "text": "در این درس با «شمارش منظم» آشنا می‌شویم.",
                   "audioId": "",
                   "mediaId": "book",
                   "mood": "HAPPY"
                 },
                 {
                   "id": "story2",
-                  "text": "۵۲ از پنج ده‌تایی و دو یکی ساخته شده است.",
+                  "text": "۲ دسته ده‌تایی و ۴ یکی، عدد ۲۴ را می‌سازند.",
                   "audioId": "",
                   "mediaId": "star",
                   "mood": "THINKING"
                 }
               ],
               "teachingCard": {
-                "title": "دهگان و یکان",
-                "subtitle": "شناخت ارزش مکانی",
+                "title": "شمارش منظم",
+                "subtitle": "شمارش دسته‌ای و کشف الگو",
                 "audioId": "",
                 "items": [
                   {
-                    "label": "دهگان و یکان",
-                    "subLabel": "شناخت ارزش مکانی",
+                    "label": "شمارش منظم",
+                    "subLabel": "شمارش دسته‌ای و کشف الگو",
                     "mediaId": "book",
                     "audioId": ""
                   },
                   {
-                    "label": "نکته مهم",
-                    "subLabel": "۵۲ از پنج ده‌تایی و دو یکی ساخته شده است.",
+                    "label": "نکته آموزشی",
+                    "subLabel": "۲ دسته ده‌تایی و ۴ یکی، عدد ۲۴ را می‌سازند.",
                     "mediaId": "star",
                     "audioId": ""
                   },
                   {
                     "label": "تمرین",
-                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "subLabel": "پاسخ را انتخاب کن و دلیلش را بخوان.",
                     "mediaId": "number_3",
                     "audioId": ""
                   }
@@ -811,15 +811,15 @@
               },
               "miniGames": [
                 {
-                  "id": "math_g2_l1_practice",
+                  "id": "math_g2_c1_l1_practice",
                   "type": "tap_correct",
-                  "instruction": "در عدد ۵۲ چند ده‌تایی داریم؟",
-                  "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                  "instruction": "برای شمردن ۲۴ مهره، دسته‌های ده‌تایی می‌سازیم. چند مهره بیرون از دسته‌ها می‌ماند؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
                   "audioId": "",
                   "options": [
                     {
                       "id": "correct",
-                      "label": "۵",
+                      "label": "۴",
                       "mediaId": "star",
                       "isCorrect": true
                     },
@@ -831,7 +831,7 @@
                     },
                     {
                       "id": "wrong2",
-                      "label": "۵۲",
+                      "label": "۱۰",
                       "mediaId": "tree",
                       "isCorrect": false
                     }
@@ -839,15 +839,15 @@
                 }
               ],
               "finalChallenge": {
-                "id": "math_g2_l1_final",
+                "id": "math_g2_c1_l1_final",
                 "type": "tap_correct",
-                "instruction": "چالش پایانی: در عدد ۵۲ چند ده‌تایی داریم؟",
-                "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                "instruction": "چالش پایانی: برای شمردن ۲۴ مهره، دسته‌های ده‌تایی می‌سازیم. چند مهره بیرون از دسته‌ها می‌ماند؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
                 "audioId": "",
                 "options": [
                   {
                     "id": "correct",
-                    "label": "۵",
+                    "label": "۴",
                     "mediaId": "star",
                     "isCorrect": true
                   },
@@ -859,7 +859,7 @@
                   },
                   {
                     "id": "wrong2",
-                    "label": "۵۲",
+                    "label": "۱۰",
                     "mediaId": "tree",
                     "isCorrect": false
                   }
@@ -867,15 +867,15 @@
               }
             },
             {
-              "id": "math_g2_l2",
+              "id": "math_g2_c1_l2",
               "levelNumber": 2,
-              "title": "جمع و تفریق",
-              "learningGoal": "محاسبه جمع",
+              "title": "دهگان و یکان",
+              "learningGoal": "شناخت ارزش مکانی عددهای دورقمی",
               "isPlayable": true,
               "status": "needs_review",
-              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "sourceRef": "کتاب رسمی ریاضی دوم، کد C205، سال ۱۴۰۵–۱۴۰۶؛ تمرین‌های دانوک تألیفی و نیازمند تطبیق نهایی",
               "rewardCoins": 30,
-              "explanation": "جمع یکی‌ها ۱۳ می‌شود و یک ده‌تایی انتقال می‌دهیم.",
+              "explanation": "رقم سمت چپ در عدد دورقمی، تعداد دهگان را نشان می‌دهد.",
               "mediaIds": [
                 "book",
                 "star",
@@ -885,39 +885,39 @@
               "storySlides": [
                 {
                   "id": "story1",
-                  "text": "در این درس با «جمع و تفریق» آشنا می‌شویم. با دقت نگاه کن و با دانوک تمرین کن!",
+                  "text": "در این درس با «دهگان و یکان» آشنا می‌شویم.",
                   "audioId": "",
                   "mediaId": "book",
                   "mood": "HAPPY"
                 },
                 {
                   "id": "story2",
-                  "text": "جمع یکی‌ها ۱۳ می‌شود و یک ده‌تایی انتقال می‌دهیم.",
+                  "text": "رقم سمت چپ در عدد دورقمی، تعداد دهگان را نشان می‌دهد.",
                   "audioId": "",
                   "mediaId": "star",
                   "mood": "THINKING"
                 }
               ],
               "teachingCard": {
-                "title": "جمع و تفریق",
-                "subtitle": "محاسبه جمع",
+                "title": "دهگان و یکان",
+                "subtitle": "شناخت ارزش مکانی عددهای دورقمی",
                 "audioId": "",
                 "items": [
                   {
-                    "label": "جمع و تفریق",
-                    "subLabel": "محاسبه جمع",
+                    "label": "دهگان و یکان",
+                    "subLabel": "شناخت ارزش مکانی عددهای دورقمی",
                     "mediaId": "book",
                     "audioId": ""
                   },
                   {
-                    "label": "نکته مهم",
-                    "subLabel": "جمع یکی‌ها ۱۳ می‌شود و یک ده‌تایی انتقال می‌دهیم.",
+                    "label": "نکته آموزشی",
+                    "subLabel": "رقم سمت چپ در عدد دورقمی، تعداد دهگان را نشان می‌دهد.",
                     "mediaId": "star",
                     "audioId": ""
                   },
                   {
                     "label": "تمرین",
-                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "subLabel": "پاسخ را انتخاب کن و دلیلش را بخوان.",
                     "mediaId": "number_3",
                     "audioId": ""
                   }
@@ -925,10 +925,363 @@
               },
               "miniGames": [
                 {
-                  "id": "math_g2_l2_practice",
+                  "id": "math_g2_c1_l2_practice",
+                  "type": "tap_correct",
+                  "instruction": "در عدد ۳۶ چند ده‌تایی وجود دارد؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "۳",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "۶",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "۳۶",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g2_c1_l2_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: در عدد ۳۶ چند ده‌تایی وجود دارد؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "۳",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "۶",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "۳۶",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "math_g2_c1_l3",
+              "levelNumber": 3,
+              "title": "الگوی عددی",
+              "learningGoal": "ادامه دادن الگوهای عددی",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی ریاضی دوم، کد C205، سال ۱۴۰۵–۱۴۰۶؛ تمرین‌های دانوک تألیفی و نیازمند تطبیق نهایی",
+              "rewardCoins": 35,
+              "explanation": "در این الگو هر بار ۵ واحد اضافه می‌شود.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «الگوی عددی» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "در این الگو هر بار ۵ واحد اضافه می‌شود.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "الگوی عددی",
+                "subtitle": "ادامه دادن الگوهای عددی",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "الگوی عددی",
+                    "subLabel": "ادامه دادن الگوهای عددی",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته آموزشی",
+                    "subLabel": "در این الگو هر بار ۵ واحد اضافه می‌شود.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ را انتخاب کن و دلیلش را بخوان.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g2_c1_l3_practice",
+                  "type": "tap_correct",
+                  "instruction": "الگوی ۵، ۱۰، ۱۵، ... با کدام عدد ادامه می‌یابد؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "۲۰",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "۱۸",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "۲۵",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g2_c1_l3_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: الگوی ۵، ۱۰، ۱۵، ... با کدام عدد ادامه می‌یابد؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "۲۰",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "۱۸",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "۲۵",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "math_g2_ch2",
+          "unitNumber": 2,
+          "title": "فصل 2: جمع و تفریق عددها",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "کتاب رسمی ریاضی دوم، کد C205، سال ۱۴۰۵–۱۴۰۶؛ فصل‌بندی بر اساس ساختار کتاب و تمرین‌ها تألیفی",
+          "levels": [
+            {
+              "id": "math_g2_c2_l1",
+              "levelNumber": 1,
+              "title": "ساخت دسته‌های ده‌تایی",
+              "learningGoal": "گروه‌بندی برای محاسبه",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی ریاضی دوم، کد C205، سال ۱۴۰۵–۱۴۰۶؛ تمرین‌های دانوک تألیفی و نیازمند تطبیق نهایی",
+              "rewardCoins": 25,
+              "explanation": "۷ به‌علاوه ۵ برابر ۱۲ است.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «ساخت دسته‌های ده‌تایی» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "۷ به‌علاوه ۵ برابر ۱۲ است.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "ساخت دسته‌های ده‌تایی",
+                "subtitle": "گروه‌بندی برای محاسبه",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "ساخت دسته‌های ده‌تایی",
+                    "subLabel": "گروه‌بندی برای محاسبه",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته آموزشی",
+                    "subLabel": "۷ به‌علاوه ۵ برابر ۱۲ است.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ را انتخاب کن و دلیلش را بخوان.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g2_c2_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "اگر ۷ مهره داشته باشیم و ۵ مهره دیگر اضافه کنیم، چند مهره داریم؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "۱۲",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "۱۰",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "۱۳",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g2_c2_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: اگر ۷ مهره داشته باشیم و ۵ مهره دیگر اضافه کنیم، چند مهره داریم؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "۱۲",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "۱۰",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "۱۳",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "math_g2_c2_l2",
+              "levelNumber": 2,
+              "title": "جمع با انتقال",
+              "learningGoal": "جمع عددهای دورقمی",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی ریاضی دوم، کد C205، سال ۱۴۰۵–۱۴۰۶؛ تمرین‌های دانوک تألیفی و نیازمند تطبیق نهایی",
+              "rewardCoins": 30,
+              "explanation": "۸ و ۵ برابر ۱۳ است؛ یک ده‌تایی به دهگان منتقل می‌کنیم.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «جمع با انتقال» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "۸ و ۵ برابر ۱۳ است؛ یک ده‌تایی به دهگان منتقل می‌کنیم.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "جمع با انتقال",
+                "subtitle": "جمع عددهای دورقمی",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "جمع با انتقال",
+                    "subLabel": "جمع عددهای دورقمی",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته آموزشی",
+                    "subLabel": "۸ و ۵ برابر ۱۳ است؛ یک ده‌تایی به دهگان منتقل می‌کنیم.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ را انتخاب کن و دلیلش را بخوان.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g2_c2_l2_practice",
                   "type": "tap_correct",
                   "instruction": "۲۸ + ۱۵ چند می‌شود؟",
-                  "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
                   "audioId": "",
                   "options": [
                     {
@@ -953,10 +1306,10 @@
                 }
               ],
               "finalChallenge": {
-                "id": "math_g2_l2_final",
+                "id": "math_g2_c2_l2_final",
                 "type": "tap_correct",
                 "instruction": "چالش پایانی: ۲۸ + ۱۵ چند می‌شود؟",
-                "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
                 "audioId": "",
                 "options": [
                   {
@@ -981,15 +1334,15 @@
               }
             },
             {
-              "id": "math_g2_l3",
+              "id": "math_g2_c2_l3",
               "levelNumber": 3,
-              "title": "اندازه‌گیری",
-              "learningGoal": "انتخاب واحد مناسب",
+              "title": "تفریق و باقی‌مانده",
+              "learningGoal": "حل مسئله تفریق",
               "isPlayable": true,
               "status": "needs_review",
-              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "sourceRef": "کتاب رسمی ریاضی دوم، کد C205، سال ۱۴۰۵–۱۴۰۶؛ تمرین‌های دانوک تألیفی و نیازمند تطبیق نهایی",
               "rewardCoins": 35,
-              "explanation": "متر برای اندازه‌گیری طول وسایل بزرگ‌تر مناسب است.",
+              "explanation": "۳۲ منهای ۱۰ برابر ۲۲ است.",
               "mediaIds": [
                 "book",
                 "star",
@@ -999,39 +1352,39 @@
               "storySlides": [
                 {
                   "id": "story1",
-                  "text": "در این درس با «اندازه‌گیری» آشنا می‌شویم. با دقت نگاه کن و با دانوک تمرین کن!",
+                  "text": "در این درس با «تفریق و باقی‌مانده» آشنا می‌شویم.",
                   "audioId": "",
                   "mediaId": "book",
                   "mood": "HAPPY"
                 },
                 {
                   "id": "story2",
-                  "text": "متر برای اندازه‌گیری طول وسایل بزرگ‌تر مناسب است.",
+                  "text": "۳۲ منهای ۱۰ برابر ۲۲ است.",
                   "audioId": "",
                   "mediaId": "star",
                   "mood": "THINKING"
                 }
               ],
               "teachingCard": {
-                "title": "اندازه‌گیری",
-                "subtitle": "انتخاب واحد مناسب",
+                "title": "تفریق و باقی‌مانده",
+                "subtitle": "حل مسئله تفریق",
                 "audioId": "",
                 "items": [
                   {
-                    "label": "اندازه‌گیری",
-                    "subLabel": "انتخاب واحد مناسب",
+                    "label": "تفریق و باقی‌مانده",
+                    "subLabel": "حل مسئله تفریق",
                     "mediaId": "book",
                     "audioId": ""
                   },
                   {
-                    "label": "نکته مهم",
-                    "subLabel": "متر برای اندازه‌گیری طول وسایل بزرگ‌تر مناسب است.",
+                    "label": "نکته آموزشی",
+                    "subLabel": "۳۲ منهای ۱۰ برابر ۲۲ است.",
                     "mediaId": "star",
                     "audioId": ""
                   },
                   {
                     "label": "تمرین",
-                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "subLabel": "پاسخ را انتخاب کن و دلیلش را بخوان.",
                     "mediaId": "number_3",
                     "audioId": ""
                   }
@@ -1039,10 +1392,955 @@
               },
               "miniGames": [
                 {
-                  "id": "math_g2_l3_practice",
+                  "id": "math_g2_c2_l3_practice",
                   "type": "tap_correct",
-                  "instruction": "برای اندازه‌گیری طول میز از چه واحدی استفاده می‌کنیم؟",
-                  "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                  "instruction": "از ۳۲ برچسب، ۱۰ برچسب استفاده شد. چند برچسب باقی است؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "۲۲",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "۲۱",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "۴۲",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g2_c2_l3_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: از ۳۲ برچسب، ۱۰ برچسب استفاده شد. چند برچسب باقی است؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "۲۲",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "۲۱",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "۴۲",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "math_g2_ch3",
+          "unitNumber": 3,
+          "title": "فصل 3: شکل‌های هندسی",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "کتاب رسمی ریاضی دوم، کد C205، سال ۱۴۰۵–۱۴۰۶؛ فصل‌بندی بر اساس ساختار کتاب و تمرین‌ها تألیفی",
+          "levels": [
+            {
+              "id": "math_g2_c3_l1",
+              "levelNumber": 1,
+              "title": "شکل‌های چندضلعی",
+              "learningGoal": "تشخیص ضلع و گوشه",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی ریاضی دوم، کد C205، سال ۱۴۰۵–۱۴۰۶؛ تمرین‌های دانوک تألیفی و نیازمند تطبیق نهایی",
+              "rewardCoins": 25,
+              "explanation": "مثلث سه ضلع و سه گوشه دارد.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «شکل‌های چندضلعی» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "مثلث سه ضلع و سه گوشه دارد.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "شکل‌های چندضلعی",
+                "subtitle": "تشخیص ضلع و گوشه",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "شکل‌های چندضلعی",
+                    "subLabel": "تشخیص ضلع و گوشه",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته آموزشی",
+                    "subLabel": "مثلث سه ضلع و سه گوشه دارد.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ را انتخاب کن و دلیلش را بخوان.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g2_c3_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "کدام شکل سه ضلع دارد؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "مثلث",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "مربع",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "دایره",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g2_c3_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام شکل سه ضلع دارد؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "مثلث",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "مربع",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "دایره",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "math_g2_c3_l2",
+              "levelNumber": 2,
+              "title": "ساخت شکل با قطعه‌ها",
+              "learningGoal": "ترکیب شکل‌های ساده",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی ریاضی دوم، کد C205، سال ۱۴۰۵–۱۴۰۶؛ تمرین‌های دانوک تألیفی و نیازمند تطبیق نهایی",
+              "rewardCoins": 30,
+              "explanation": "ترکیب مربع‌ها می‌تواند شکل‌های تازه بسازد.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «ساخت شکل با قطعه‌ها» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "ترکیب مربع‌ها می‌تواند شکل‌های تازه بسازد.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "ساخت شکل با قطعه‌ها",
+                "subtitle": "ترکیب شکل‌های ساده",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "ساخت شکل با قطعه‌ها",
+                    "subLabel": "ترکیب شکل‌های ساده",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته آموزشی",
+                    "subLabel": "ترکیب مربع‌ها می‌تواند شکل‌های تازه بسازد.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ را انتخاب کن و دلیلش را بخوان.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g2_c3_l2_practice",
+                  "type": "tap_correct",
+                  "instruction": "با کنار هم گذاشتن چند مربع می‌توان چه چیزی ساخت؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "شکل‌های بزرگ‌تر",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "فقط دایره",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "فقط خط راست",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g2_c3_l2_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: با کنار هم گذاشتن چند مربع می‌توان چه چیزی ساخت؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "شکل‌های بزرگ‌تر",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "فقط دایره",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "فقط خط راست",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "math_g2_c3_l3",
+              "levelNumber": 3,
+              "title": "الگوی هندسی",
+              "learningGoal": "کشف تکرار در شکل‌ها",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی ریاضی دوم، کد C205، سال ۱۴۰۵–۱۴۰۶؛ تمرین‌های دانوک تألیفی و نیازمند تطبیق نهایی",
+              "rewardCoins": 35,
+              "explanation": "در الگوی تکراری، دو شکل یکی‌درمیان می‌آیند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «الگوی هندسی» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "در الگوی تکراری، دو شکل یکی‌درمیان می‌آیند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "الگوی هندسی",
+                "subtitle": "کشف تکرار در شکل‌ها",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "الگوی هندسی",
+                    "subLabel": "کشف تکرار در شکل‌ها",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته آموزشی",
+                    "subLabel": "در الگوی تکراری، دو شکل یکی‌درمیان می‌آیند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ را انتخاب کن و دلیلش را بخوان.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g2_c3_l3_practice",
+                  "type": "tap_correct",
+                  "instruction": "اگر الگو مربع، مثلث، مربع، مثلث باشد، شکل بعدی چیست؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "مربع",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "دایره",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "مثلث",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g2_c3_l3_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: اگر الگو مربع، مثلث، مربع، مثلث باشد، شکل بعدی چیست؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "مربع",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "دایره",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "مثلث",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "math_g2_ch4",
+          "unitNumber": 4,
+          "title": "فصل 4: عددهای سه‌رقمی و پول",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "کتاب رسمی ریاضی دوم، کد C205، سال ۱۴۰۵–۱۴۰۶؛ فصل‌بندی بر اساس ساختار کتاب و تمرین‌ها تألیفی",
+          "levels": [
+            {
+              "id": "math_g2_c4_l1",
+              "levelNumber": 1,
+              "title": "صدگان و دهگان",
+              "learningGoal": "شناخت عدد سه‌رقمی",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی ریاضی دوم، کد C205، سال ۱۴۰۵–۱۴۰۶؛ تمرین‌های دانوک تألیفی و نیازمند تطبیق نهایی",
+              "rewardCoins": 25,
+              "explanation": "رقم ۲ در مرتبه صدگان است و ارزش آن ۲۰۰ است.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «صدگان و دهگان» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "رقم ۲ در مرتبه صدگان است و ارزش آن ۲۰۰ است.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "صدگان و دهگان",
+                "subtitle": "شناخت عدد سه‌رقمی",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "صدگان و دهگان",
+                    "subLabel": "شناخت عدد سه‌رقمی",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته آموزشی",
+                    "subLabel": "رقم ۲ در مرتبه صدگان است و ارزش آن ۲۰۰ است.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ را انتخاب کن و دلیلش را بخوان.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g2_c4_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "در عدد ۲۴۵ رقم ۲ چه ارزشی دارد؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "۲۰۰",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "۲۰",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "۵",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g2_c4_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: در عدد ۲۴۵ رقم ۲ چه ارزشی دارد؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "۲۰۰",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "۲۰",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "۵",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "math_g2_c4_l2",
+              "levelNumber": 2,
+              "title": "ساخت عدد",
+              "learningGoal": "ترکیب صدگان و دهگان و یکان",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی ریاضی دوم، کد C205، سال ۱۴۰۵–۱۴۰۶؛ تمرین‌های دانوک تألیفی و نیازمند تطبیق نهایی",
+              "rewardCoins": 30,
+              "explanation": "۳۰۰ + ۴۰ + ۲ برابر ۳۴۲ است.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «ساخت عدد» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "۳۰۰ + ۴۰ + ۲ برابر ۳۴۲ است.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "ساخت عدد",
+                "subtitle": "ترکیب صدگان و دهگان و یکان",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "ساخت عدد",
+                    "subLabel": "ترکیب صدگان و دهگان و یکان",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته آموزشی",
+                    "subLabel": "۳۰۰ + ۴۰ + ۲ برابر ۳۴۲ است.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ را انتخاب کن و دلیلش را بخوان.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g2_c4_l2_practice",
+                  "type": "tap_correct",
+                  "instruction": "۳ صدتایی، ۴ ده‌تایی و ۲ یکی چه عددی می‌سازند؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "۳۴۲",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "۳۲۴",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "۴۳۲",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g2_c4_l2_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: ۳ صدتایی، ۴ ده‌تایی و ۲ یکی چه عددی می‌سازند؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "۳۴۲",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "۳۲۴",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "۴۳۲",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "math_g2_c4_l3",
+              "levelNumber": 3,
+              "title": "محاسبه با پول",
+              "learningGoal": "شناخت ارزش پول و جمع مبلغ",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی ریاضی دوم، کد C205، سال ۱۴۰۵–۱۴۰۶؛ تمرین‌های دانوک تألیفی و نیازمند تطبیق نهایی",
+              "rewardCoins": 35,
+              "explanation": "۱۰۰ + ۱۰۰ + ۵۰ برابر ۲۵۰ ریال است.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «محاسبه با پول» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "۱۰۰ + ۱۰۰ + ۵۰ برابر ۲۵۰ ریال است.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "محاسبه با پول",
+                "subtitle": "شناخت ارزش پول و جمع مبلغ",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "محاسبه با پول",
+                    "subLabel": "شناخت ارزش پول و جمع مبلغ",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته آموزشی",
+                    "subLabel": "۱۰۰ + ۱۰۰ + ۵۰ برابر ۲۵۰ ریال است.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ را انتخاب کن و دلیلش را بخوان.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g2_c4_l3_practice",
+                  "type": "tap_correct",
+                  "instruction": "دو اسکناس ۱۰۰ ریالی و یک سکه ۵۰ ریالی روی هم چند ریال‌اند؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "۲۵۰",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "۱۵۰",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "۲۰۰",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g2_c4_l3_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: دو اسکناس ۱۰۰ ریالی و یک سکه ۵۰ ریالی روی هم چند ریال‌اند؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "۲۵۰",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "۱۵۰",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "۲۰۰",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "math_g2_ch5",
+          "unitNumber": 5,
+          "title": "فصل 5: اندازه‌گیری طول",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "کتاب رسمی ریاضی دوم، کد C205، سال ۱۴۰۵–۱۴۰۶؛ فصل‌بندی بر اساس ساختار کتاب و تمرین‌ها تألیفی",
+          "levels": [
+            {
+              "id": "math_g2_c5_l1",
+              "levelNumber": 1,
+              "title": "اندازه‌گیری با خط‌کش",
+              "learningGoal": "اندازه‌گیری طول با سانتی‌متر",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی ریاضی دوم، کد C205، سال ۱۴۰۵–۱۴۰۶؛ تمرین‌های دانوک تألیفی و نیازمند تطبیق نهایی",
+              "rewardCoins": 25,
+              "explanation": "سانتی‌متر برای طول وسایل کوچک مناسب است.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «اندازه‌گیری با خط‌کش» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "سانتی‌متر برای طول وسایل کوچک مناسب است.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "اندازه‌گیری با خط‌کش",
+                "subtitle": "اندازه‌گیری طول با سانتی‌متر",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "اندازه‌گیری با خط‌کش",
+                    "subLabel": "اندازه‌گیری طول با سانتی‌متر",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته آموزشی",
+                    "subLabel": "سانتی‌متر برای طول وسایل کوچک مناسب است.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ را انتخاب کن و دلیلش را بخوان.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g2_c5_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "برای اندازه‌گیری طول مداد از چه واحدی استفاده می‌کنیم؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "سانتی‌متر",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "لیتر",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "کیلوگرم",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g2_c5_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: برای اندازه‌گیری طول مداد از چه واحدی استفاده می‌کنیم؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "سانتی‌متر",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "لیتر",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "کیلوگرم",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "math_g2_c5_l2",
+              "levelNumber": 2,
+              "title": "متر و سانتی‌متر",
+              "learningGoal": "انتخاب واحد مناسب اندازه‌گیری",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی ریاضی دوم، کد C205، سال ۱۴۰۵–۱۴۰۶؛ تمرین‌های دانوک تألیفی و نیازمند تطبیق نهایی",
+              "rewardCoins": 30,
+              "explanation": "متر برای طول‌های بزرگ‌تر کاربرد دارد.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «متر و سانتی‌متر» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "متر برای طول‌های بزرگ‌تر کاربرد دارد.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "متر و سانتی‌متر",
+                "subtitle": "انتخاب واحد مناسب اندازه‌گیری",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "متر و سانتی‌متر",
+                    "subLabel": "انتخاب واحد مناسب اندازه‌گیری",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته آموزشی",
+                    "subLabel": "متر برای طول‌های بزرگ‌تر کاربرد دارد.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ را انتخاب کن و دلیلش را بخوان.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g2_c5_l2_practice",
+                  "type": "tap_correct",
+                  "instruction": "برای اندازه‌گیری طول کلاس کدام واحد مناسب‌تر است؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
                   "audioId": "",
                   "options": [
                     {
@@ -1053,7 +2351,7 @@
                     },
                     {
                       "id": "wrong1",
-                      "label": "لیتر",
+                      "label": "میلی‌متر",
                       "mediaId": "book",
                       "isCorrect": false
                     },
@@ -1067,10 +2365,10 @@
                 }
               ],
               "finalChallenge": {
-                "id": "math_g2_l3_final",
+                "id": "math_g2_c5_l2_final",
                 "type": "tap_correct",
-                "instruction": "چالش پایانی: برای اندازه‌گیری طول میز از چه واحدی استفاده می‌کنیم؟",
-                "hint": "به نکته‌های آموزش توجه کن و دوباره انتخاب کن.",
+                "instruction": "چالش پایانی: برای اندازه‌گیری طول کلاس کدام واحد مناسب‌تر است؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
                 "audioId": "",
                 "options": [
                   {
@@ -1081,13 +2379,1186 @@
                   },
                   {
                     "id": "wrong1",
-                    "label": "لیتر",
+                    "label": "میلی‌متر",
                     "mediaId": "book",
                     "isCorrect": false
                   },
                   {
                     "id": "wrong2",
                     "label": "گرم",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "math_g2_c5_l3",
+              "levelNumber": 3,
+              "title": "میلی‌متر",
+              "learningGoal": "شناخت واحد کوچک طول",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی ریاضی دوم، کد C205، سال ۱۴۰۵–۱۴۰۶؛ تمرین‌های دانوک تألیفی و نیازمند تطبیق نهایی",
+              "rewardCoins": 35,
+              "explanation": "هر سانتی‌متر برابر ۱۰ میلی‌متر است.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «میلی‌متر» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "هر سانتی‌متر برابر ۱۰ میلی‌متر است.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "میلی‌متر",
+                "subtitle": "شناخت واحد کوچک طول",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "میلی‌متر",
+                    "subLabel": "شناخت واحد کوچک طول",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته آموزشی",
+                    "subLabel": "هر سانتی‌متر برابر ۱۰ میلی‌متر است.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ را انتخاب کن و دلیلش را بخوان.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g2_c5_l3_practice",
+                  "type": "tap_correct",
+                  "instruction": "کدام واحد از سانتی‌متر کوچک‌تر است؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "میلی‌متر",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "متر",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "کیلومتر",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g2_c5_l3_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام واحد از سانتی‌متر کوچک‌تر است؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "میلی‌متر",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "متر",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "کیلومتر",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "math_g2_ch6",
+          "unitNumber": 6,
+          "title": "فصل 6: حل مسئله و راهبردها",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "کتاب رسمی ریاضی دوم، کد C205، سال ۱۴۰۵–۱۴۰۶؛ فصل‌بندی بر اساس ساختار کتاب و تمرین‌ها تألیفی",
+          "levels": [
+            {
+              "id": "math_g2_c6_l1",
+              "levelNumber": 1,
+              "title": "رسم شکل برای حل مسئله",
+              "learningGoal": "نمایش تصویری مسئله",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی ریاضی دوم، کد C205، سال ۱۴۰۵–۱۴۰۶؛ تمرین‌های دانوک تألیفی و نیازمند تطبیق نهایی",
+              "rewardCoins": 25,
+              "explanation": "رسم شکل کمک می‌کند داده‌ها را بهتر ببینیم.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «رسم شکل برای حل مسئله» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "رسم شکل کمک می‌کند داده‌ها را بهتر ببینیم.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "رسم شکل برای حل مسئله",
+                "subtitle": "نمایش تصویری مسئله",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "رسم شکل برای حل مسئله",
+                    "subLabel": "نمایش تصویری مسئله",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته آموزشی",
+                    "subLabel": "رسم شکل کمک می‌کند داده‌ها را بهتر ببینیم.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ را انتخاب کن و دلیلش را بخوان.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g2_c6_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "برای فهم بهتر یک مسئله شمارشی، کدام کار می‌تواند کمک کند؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "رسم شکل",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "حدس بدون بررسی",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "نادیده گرفتن داده‌ها",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g2_c6_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: برای فهم بهتر یک مسئله شمارشی، کدام کار می‌تواند کمک کند؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "رسم شکل",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "حدس بدون بررسی",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "نادیده گرفتن داده‌ها",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "math_g2_c6_l2",
+              "levelNumber": 2,
+              "title": "حدس و آزمایش",
+              "learningGoal": "بررسی پاسخ با آزمایش",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی ریاضی دوم، کد C205، سال ۱۴۰۵–۱۴۰۶؛ تمرین‌های دانوک تألیفی و نیازمند تطبیق نهایی",
+              "rewardCoins": 30,
+              "explanation": "آزمایش کردن نشان می‌دهد حدس ما درست است یا نه.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «حدس و آزمایش» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "آزمایش کردن نشان می‌دهد حدس ما درست است یا نه.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "حدس و آزمایش",
+                "subtitle": "بررسی پاسخ با آزمایش",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "حدس و آزمایش",
+                    "subLabel": "بررسی پاسخ با آزمایش",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته آموزشی",
+                    "subLabel": "آزمایش کردن نشان می‌دهد حدس ما درست است یا نه.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ را انتخاب کن و دلیلش را بخوان.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g2_c6_l2_practice",
+                  "type": "tap_correct",
+                  "instruction": "وقتی پاسخ یک مسئله را حدس می‌زنیم، چه کار کنیم؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "حدس را آزمایش کنیم.",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "بدون بررسی بپذیریم.",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "اطلاعات را پاک کنیم.",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g2_c6_l2_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: وقتی پاسخ یک مسئله را حدس می‌زنیم، چه کار کنیم؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "حدس را آزمایش کنیم.",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "بدون بررسی بپذیریم.",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "اطلاعات را پاک کنیم.",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "math_g2_c6_l3",
+              "levelNumber": 3,
+              "title": "انتخاب راهبرد",
+              "learningGoal": "یافتن روش مناسب حل مسئله",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی ریاضی دوم، کد C205، سال ۱۴۰۵–۱۴۰۶؛ تمرین‌های دانوک تألیفی و نیازمند تطبیق نهایی",
+              "rewardCoins": 35,
+              "explanation": "تقسیم صندلی‌ها به ردیف‌ها شمارش را ساده‌تر می‌کند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «انتخاب راهبرد» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "تقسیم صندلی‌ها به ردیف‌ها شمارش را ساده‌تر می‌کند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "انتخاب راهبرد",
+                "subtitle": "یافتن روش مناسب حل مسئله",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "انتخاب راهبرد",
+                    "subLabel": "یافتن روش مناسب حل مسئله",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته آموزشی",
+                    "subLabel": "تقسیم صندلی‌ها به ردیف‌ها شمارش را ساده‌تر می‌کند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ را انتخاب کن و دلیلش را بخوان.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g2_c6_l3_practice",
+                  "type": "tap_correct",
+                  "instruction": "برای شمردن تعداد صندلی‌های چند ردیف، کدام روش مناسب است؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "شمارش منظم ردیف‌ها",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "شمردن تصادفی",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "نادیده گرفتن ردیف‌ها",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g2_c6_l3_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: برای شمردن تعداد صندلی‌های چند ردیف، کدام روش مناسب است؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "شمارش منظم ردیف‌ها",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "شمردن تصادفی",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "نادیده گرفتن ردیف‌ها",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "math_g2_ch7",
+          "unitNumber": 7,
+          "title": "فصل 7: کسرها و قسمت‌های مساوی",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "کتاب رسمی ریاضی دوم، کد C205، سال ۱۴۰۵–۱۴۰۶؛ فصل‌بندی بر اساس ساختار کتاب و تمرین‌ها تألیفی",
+          "levels": [
+            {
+              "id": "math_g2_c7_l1",
+              "levelNumber": 1,
+              "title": "قسمت‌های مساوی",
+              "learningGoal": "درک مفهوم تقسیم برابر",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی ریاضی دوم، کد C205، سال ۱۴۰۵–۱۴۰۶؛ تمرین‌های دانوک تألیفی و نیازمند تطبیق نهایی",
+              "rewardCoins": 25,
+              "explanation": "هر یک از دو قسمت مساوی، نصف کل است.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «قسمت‌های مساوی» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "هر یک از دو قسمت مساوی، نصف کل است.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "قسمت‌های مساوی",
+                "subtitle": "درک مفهوم تقسیم برابر",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "قسمت‌های مساوی",
+                    "subLabel": "درک مفهوم تقسیم برابر",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته آموزشی",
+                    "subLabel": "هر یک از دو قسمت مساوی، نصف کل است.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ را انتخاب کن و دلیلش را بخوان.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g2_c7_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "اگر یک نان به ۲ قسمت مساوی تقسیم شود، هر قسمت چه نام دارد؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "نصف",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "یک‌سوم",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "یک‌چهارم",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g2_c7_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: اگر یک نان به ۲ قسمت مساوی تقسیم شود، هر قسمت چه نام دارد؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "نصف",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "یک‌سوم",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "یک‌چهارم",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "math_g2_c7_l2",
+              "levelNumber": 2,
+              "title": "نمایش کسر",
+              "learningGoal": "شناخت صورت و مخرج",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی ریاضی دوم، کد C205، سال ۱۴۰۵–۱۴۰۶؛ تمرین‌های دانوک تألیفی و نیازمند تطبیق نهایی",
+              "rewardCoins": 30,
+              "explanation": "مخرج نشان می‌دهد کل به چند قسمت مساوی تقسیم شده است.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «نمایش کسر» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "مخرج نشان می‌دهد کل به چند قسمت مساوی تقسیم شده است.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "نمایش کسر",
+                "subtitle": "شناخت صورت و مخرج",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "نمایش کسر",
+                    "subLabel": "شناخت صورت و مخرج",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته آموزشی",
+                    "subLabel": "مخرج نشان می‌دهد کل به چند قسمت مساوی تقسیم شده است.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ را انتخاب کن و دلیلش را بخوان.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g2_c7_l2_practice",
+                  "type": "tap_correct",
+                  "instruction": "در کسر ۱/۴، مخرج چه چیزی را نشان می‌دهد؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "تعداد قسمت‌های مساوی کل",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "تعداد قسمت‌های رنگ‌شده",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "اندازه شکل",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g2_c7_l2_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: در کسر ۱/۴، مخرج چه چیزی را نشان می‌دهد؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "تعداد قسمت‌های مساوی کل",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "تعداد قسمت‌های رنگ‌شده",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "اندازه شکل",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "math_g2_c7_l3",
+              "levelNumber": 3,
+              "title": "کسر روی محور",
+              "learningGoal": "نمایش بخش‌های واحد",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی ریاضی دوم، کد C205، سال ۱۴۰۵–۱۴۰۶؛ تمرین‌های دانوک تألیفی و نیازمند تطبیق نهایی",
+              "rewardCoins": 35,
+              "explanation": "نقطه میانی واحد، یک‌دوم را نشان می‌دهد.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «کسر روی محور» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "نقطه میانی واحد، یک‌دوم را نشان می‌دهد.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "کسر روی محور",
+                "subtitle": "نمایش بخش‌های واحد",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "کسر روی محور",
+                    "subLabel": "نمایش بخش‌های واحد",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته آموزشی",
+                    "subLabel": "نقطه میانی واحد، یک‌دوم را نشان می‌دهد.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ را انتخاب کن و دلیلش را بخوان.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g2_c7_l3_practice",
+                  "type": "tap_correct",
+                  "instruction": "اگر فاصله صفر تا یک به ۲ قسمت مساوی تقسیم شود، نقطه میانی چه کسری است؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "۱/۲",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "۱/۳",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "۲/۲",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g2_c7_l3_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: اگر فاصله صفر تا یک به ۲ قسمت مساوی تقسیم شود، نقطه میانی چه کسری است؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "۱/۲",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "۱/۳",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "۲/۲",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "math_g2_ch8",
+          "unitNumber": 8,
+          "title": "فصل 8: آمار، نمودار و داده‌ها",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "کتاب رسمی ریاضی دوم، کد C205، سال ۱۴۰۵–۱۴۰۶؛ فصل‌بندی بر اساس ساختار کتاب و تمرین‌ها تألیفی",
+          "levels": [
+            {
+              "id": "math_g2_c8_l1",
+              "levelNumber": 1,
+              "title": "جدول شمارش",
+              "learningGoal": "ثبت و دسته‌بندی داده‌ها",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی ریاضی دوم، کد C205، سال ۱۴۰۵–۱۴۰۶؛ تمرین‌های دانوک تألیفی و نیازمند تطبیق نهایی",
+              "rewardCoins": 25,
+              "explanation": "جدول داده‌ها را منظم و قابل مقایسه می‌کند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «جدول شمارش» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "جدول داده‌ها را منظم و قابل مقایسه می‌کند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "جدول شمارش",
+                "subtitle": "ثبت و دسته‌بندی داده‌ها",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "جدول شمارش",
+                    "subLabel": "ثبت و دسته‌بندی داده‌ها",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته آموزشی",
+                    "subLabel": "جدول داده‌ها را منظم و قابل مقایسه می‌کند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ را انتخاب کن و دلیلش را بخوان.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g2_c8_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "برای ثبت تعداد کتاب‌های هر موضوع چه چیزی مناسب است؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "جدول",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "داستان خیالی",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "نقاشی بدون شمارش",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g2_c8_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: برای ثبت تعداد کتاب‌های هر موضوع چه چیزی مناسب است؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "جدول",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "داستان خیالی",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "نقاشی بدون شمارش",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "math_g2_c8_l2",
+              "levelNumber": 2,
+              "title": "مقایسه داده‌ها",
+              "learningGoal": "خواندن بیشترین و کمترین",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی ریاضی دوم، کد C205، سال ۱۴۰۵–۱۴۰۶؛ تمرین‌های دانوک تألیفی و نیازمند تطبیق نهایی",
+              "rewardCoins": 30,
+              "explanation": "با مقایسه عددهای جدول بیشترین مقدار پیدا می‌شود.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «مقایسه داده‌ها» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "با مقایسه عددهای جدول بیشترین مقدار پیدا می‌شود.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "مقایسه داده‌ها",
+                "subtitle": "خواندن بیشترین و کمترین",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "مقایسه داده‌ها",
+                    "subLabel": "خواندن بیشترین و کمترین",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته آموزشی",
+                    "subLabel": "با مقایسه عددهای جدول بیشترین مقدار پیدا می‌شود.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ را انتخاب کن و دلیلش را بخوان.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g2_c8_l2_practice",
+                  "type": "tap_correct",
+                  "instruction": "در یک جدول، موضوعی که تعداد بیشتری دارد چگونه پیدا می‌شود؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "مقایسه تعدادها",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "انتخاب تصادفی",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "نادیده گرفتن عددها",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g2_c8_l2_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: در یک جدول، موضوعی که تعداد بیشتری دارد چگونه پیدا می‌شود؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "مقایسه تعدادها",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "انتخاب تصادفی",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "نادیده گرفتن عددها",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "math_g2_c8_l3",
+              "levelNumber": 3,
+              "title": "نمودار تصویری",
+              "learningGoal": "نمایش داده‌ها با تصویر",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "کتاب رسمی ریاضی دوم، کد C205، سال ۱۴۰۵–۱۴۰۶؛ تمرین‌های دانوک تألیفی و نیازمند تطبیق نهایی",
+              "rewardCoins": 35,
+              "explanation": "راهنمای نمودار مشخص می‌کند هر تصویر معادل چه تعدادی است.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "در این درس با «نمودار تصویری» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "راهنمای نمودار مشخص می‌کند هر تصویر معادل چه تعدادی است.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "نمودار تصویری",
+                "subtitle": "نمایش داده‌ها با تصویر",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "نمودار تصویری",
+                    "subLabel": "نمایش داده‌ها با تصویر",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته آموزشی",
+                    "subLabel": "راهنمای نمودار مشخص می‌کند هر تصویر معادل چه تعدادی است.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ را انتخاب کن و دلیلش را بخوان.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g2_c8_l3_practice",
+                  "type": "tap_correct",
+                  "instruction": "در نمودار تصویری، هر شکل معمولاً چه چیزی را نشان می‌دهد؟",
+                  "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "یک مقدار مشخص از داده",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "یک داستان",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "یک حرف الفبا",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g2_c8_l3_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: در نمودار تصویری، هر شکل معمولاً چه چیزی را نشان می‌دهد؟",
+                "hint": "به نکته آموزشی توجه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "یک مقدار مشخص از داده",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "یک داستان",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "یک حرف الفبا",
                     "mediaId": "tree",
                     "isCorrect": false
                   }
