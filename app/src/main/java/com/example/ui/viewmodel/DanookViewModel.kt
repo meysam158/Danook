@@ -51,6 +51,11 @@ class DanookViewModel(application: Application) : AndroidViewModel(application) 
     private val db = AppDatabase.getInstance(application)
     val repository = DanookRepository(application, db.danookDao())
     val audioManager = AudioManager(application)
+
+    init {
+        // Spoken greeting: also confirms that this build has the bundled voice
+        audioManager.speak("سلام! من دانوک هستم. بیا بازی کنیم!")
+    }
     val hapticHelper = HapticHelper(application)
     private val aiTutorService = AiTutorService()
 
@@ -154,6 +159,9 @@ class DanookViewModel(application: Application) : AndroidViewModel(application) 
             hapticHelper.hapticsEnabled = s.hapticsEnabled
             if (s.activeProfileId > 0L) {
                 repository.ensureDailyMissions(s.activeProfileId)
+                repository.getProfileOnce(s.activeProfileId)?.let { profile ->
+                    _selectedGrade.value = profile.grade
+                }
             }
         }
         viewModelScope.launch {
@@ -212,6 +220,9 @@ class DanookViewModel(application: Application) : AndroidViewModel(application) 
     fun switchProfile(profileId: Long) {
         viewModelScope.launch {
             repository.switchActiveProfile(profileId)
+            repository.getProfileOnce(profileId)?.let { profile ->
+                _selectedGrade.value = profile.grade
+            }
             hapticHelper.lightTap()
         }
     }

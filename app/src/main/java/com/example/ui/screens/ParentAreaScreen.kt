@@ -331,9 +331,9 @@ fun ParentAreaScreen(
                 border = BorderStroke(2.dp, SoftBorder)
             ) {
                 Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                    Text("یادآور زمان بازی روزانه", style = MaterialTheme.typography.titleMedium, color = InkDark)
+                    Text("یادآور استراحت در هر نوبت", style = MaterialTheme.typography.titleMedium, color = InkDark)
                     Text(
-                        "وقتی زمان تمام شود، دانوک به خواب می‌رود و به کودک یادآوری می‌کند استراحت کند.",
+                        "پس از این مدت در هر نوبت، دانوک به خواب می‌رود و به کودک یادآوری می‌کند کمی استراحت کند.",
                         style = MaterialTheme.typography.bodySmall,
                         color = InkMuted
                     )

@@ -90,6 +90,8 @@ fun LetterTracingGame(
     val targetLetter = config.targetValue.ifBlank { "آ" }
     val drawnPoints = remember(config.id) { mutableStateListOf<Offset>() }
     var pathLengthAccum by remember(config.id) { mutableFloatStateOf(0f) }
+    var traceCoverage by remember(config.id) { mutableFloatStateOf(0f) }
+    val coveredGuideIndices = remember(config.id) { mutableStateListOf<Int>() }
     var completed by remember(config.id) { mutableStateOf(false) }
 
     LaunchedEffect(completed) {
@@ -142,7 +144,27 @@ fun LetterTracingGame(
                                         pathLengthAccum += kotlin.math.sqrt(dx * dx + dy * dy)
                                     }
                                     drawnPoints.add(cur)
-                                    if (pathLengthAccum > 380f && !completed) {
+
+                                    // Require the child's stroke to follow most of the visible guide,
+                                    // rather than accepting an arbitrary long scribble.
+                                    val guidePoints = guidePointsForLetter(
+                                        targetLetter,
+                                        size.width.toFloat(),
+                                        size.height.toFloat()
+                                    )
+                                    guidePoints.forEachIndexed { index, guide ->
+                                        if (index !in coveredGuideIndices) {
+                                            val gx = cur.x - guide.x
+                                            val gy = cur.y - guide.y
+                                            if (gx * gx + gy * gy <= 38f * 38f) {
+                                                coveredGuideIndices.add(index)
+                                            }
+                                        }
+                                    }
+                                    traceCoverage = coveredGuideIndices.size.toFloat() /
+                                        guidePoints.size.coerceAtLeast(1)
+
+                                    if (pathLengthAccum > 240f && traceCoverage >= 0.68f && !completed) {
                                         completed = true
                                     }
                                 }
@@ -203,7 +225,7 @@ fun LetterTracingGame(
         }
 
         // Progress bar toward completing stroke
-        val progressFraction = (pathLengthAccum / 380f).coerceIn(0f, 1f)
+        val progressFraction = traceCoverage.coerceIn(0f, 1f)
         Box(
             modifier = Modifier
                 .fillMaxWidth()
@@ -225,6 +247,8 @@ fun LetterTracingGame(
                 onClick = {
                     drawnPoints.clear()
                     pathLengthAccum = 0f
+                    traceCoverage = 0f
+                    coveredGuideIndices.clear()
                 },
                 backgroundColor = Color.White,
                 borderColor = SoftBorder,
@@ -235,17 +259,6 @@ fun LetterTracingGame(
                 Icon(Icons.Rounded.Refresh, contentDescription = null, modifier = Modifier.size(20.dp))
                 Spacer(Modifier.width(6.dp))
                 Text("پاک کردن", style = MaterialTheme.typography.labelLarge)
-            }
-            if (progressFraction >= 0.65f && !completed) {
-                TactileButton(
-                    onClick = { completed = true },
-                    backgroundColor = DanookGreen,
-                    borderColor = DanookGreenDark,
-                    minHeight = 52.dp,
-                    modifier = Modifier.weight(1f)
-                ) {
-                    Text("تمام شد!", style = MaterialTheme.typography.labelLarge)
-                }
             }
         }
 
@@ -554,3 +567,46 @@ fun BalloonPopGame(
         GentleFeedbackBanner(hintMessage = hint, successMessage = if (isWon) "هورا! عالی ترکوندی!" else null)
     }
 }
+
+private fun guidePointsForLetter(letter: String, width: Float, height: Float): List<Offset> {
+    val points = mutableListOf<Offset>()
+
+    fun line(x1: Float, y1: Float, x2: Float, y2: Float, steps: Int = 12) {
+        for (i in 0..steps) {
+            val t = i.toFloat() / steps
+            points += Offset(
+                x = (x1 + (x2 - x1) * t) * width,
+                y = (y1 + (y2 - y1) * t) * height
+            )
+        }
+    }
+
+    fun quadratic(
+        x1: Float, y1: Float,
+        cx: Float, cy: Float,
+        x2: Float, y2: Float,
+        steps: Int = 12
+    ) {
+        for (i in 0..steps) {
+            val t = i.toFloat() / steps
+            val oneMinusT = 1f - t
+            val x = oneMinusT * oneMinusT * x1 + 2f * oneMinusT * t * cx + t * t * x2
+            val y = oneMinusT * oneMinusT * y1 + 2f * oneMinusT * t * cy + t * t * y2
+            points += Offset(x * width, y * height)
+        }
+    }
+
+    if (letter == "ب") {
+        line(0.72f, 0.48f, 0.72f, 0.62f)
+        quadratic(0.72f, 0.62f, 0.50f, 0.72f, 0.28f, 0.62f)
+        line(0.28f, 0.62f, 0.28f, 0.48f)
+        points += Offset(0.50f * width, 0.80f * height)
+    } else {
+        line(0.50f, 0.30f, 0.50f, 0.78f)
+        quadratic(0.34f, 0.22f, 0.43f, 0.12f, 0.50f, 0.20f)
+        quadratic(0.50f, 0.20f, 0.57f, 0.28f, 0.66f, 0.16f)
+    }
+
+    return points
+}
+
