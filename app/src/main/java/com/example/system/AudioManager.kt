@@ -48,6 +48,54 @@ class AudioManager(private val context: Context) {
     init {
         initToneGenerator()
         initTts()
+        extractVoice()
+    }
+
+    private val voiceDir = java.io.File(context.cacheDir, "voice_v1")
+
+    /** Unpacks the bundled female Persian voice clips (Mana voice) once. */
+    private fun extractVoice() {
+        Thread {
+            try {
+                voiceDir.mkdirs()
+                java.util.zip.ZipInputStream(context.assets.open("voice_fa.zip")).use { zip ->
+                    while (true) {
+                        val entry = zip.nextEntry ?: break
+                        val name = java.io.File(entry.name).name
+                        val target = java.io.File(voiceDir, name)
+                        if (target.exists()) continue
+                        val part = java.io.File(voiceDir, "$name.part")
+                        part.outputStream().use { zip.copyTo(it) }
+                        part.renameTo(target)
+                    }
+                }
+            } catch (_: Exception) {
+                // Device TTS stays as fallback
+            }
+        }.start()
+    }
+
+    private fun tryPlayVoice(text: String): Boolean {
+        return try {
+            val key = java.security.MessageDigest.getInstance("SHA-1")
+                .digest(text.trim().toByteArray(Charsets.UTF_8))
+                .joinToString("") { "%02x".format(Locale.US, it) }
+                .take(16)
+            val file = java.io.File(voiceDir, "$key.ogg")
+            if (!file.exists()) return false
+            val player = MediaPlayer()
+            player.setDataSource(file.path)
+            player.prepare()
+            mediaPlayer = player
+            player.setOnCompletionListener {
+                it.release()
+                if (mediaPlayer === it) mediaPlayer = null
+            }
+            player.start()
+            true
+        } catch (_: Exception) {
+            false
+        }
     }
 
     private fun initToneGenerator() {
@@ -87,6 +135,10 @@ class AudioManager(private val context: Context) {
 
         // First try matching raw audio file if audioId is provided
         if (audioId.isNotBlank() && tryPlayRawAudio(audioId)) {
+            return
+        }
+
+        if (tryPlayVoice(text)) {
             return
         }
 

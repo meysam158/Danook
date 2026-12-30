@@ -19,6 +19,8 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import kotlinx.coroutines.delay
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
@@ -47,6 +49,12 @@ fun GameInstructionHeader(
     callbacks: MiniGameCallbacks,
     modifier: Modifier = Modifier
 ) {
+    // Read the instruction aloud so children who cannot read yet can play
+    LaunchedEffect(config.id) {
+        delay(400)
+        callbacks.onSpeak(config.instruction, config.audioId)
+    }
+
     Surface(
         modifier = modifier.fillMaxWidth(),
         shape = RoundedCornerShape(22.dp),
