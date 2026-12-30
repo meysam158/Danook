@@ -63,7 +63,7 @@ fun MiniGameHost(
 ) {
     when (MiniGameType.fromConfigType(config.type)) {
         MiniGameType.DRAG_DROP -> DragAndDropGame(config, callbacks)
-        MiniGameType.TAP_PICTURE -> TapCorrectPictureGame(config, callbacks)
+        MiniGameType.TAP_PICTURE -> VariedChoiceGame(config, callbacks)
         MiniGameType.MATCHING -> MatchingPairsGame(config, callbacks)
         MiniGameType.MEMORY_CARDS -> MemoryCardsGame(config, callbacks)
         MiniGameType.LETTER_TRACING -> LetterTracingGame(config, callbacks)
