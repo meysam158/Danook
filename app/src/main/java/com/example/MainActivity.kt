@@ -36,7 +36,9 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
+import com.example.system.configureAppCheck
 import com.example.ui.screens.AdventureMapScreen
+import com.example.ui.screens.AiTutorScreen
 import com.example.ui.screens.BadgesScreen
 import com.example.ui.screens.DanookRoomScreen
 import com.example.ui.screens.LevelFlowScreen
@@ -57,14 +59,18 @@ private enum class MainTab(
     val icon: ImageVector
 ) {
     MAP("map", "نقشه", Icons.Rounded.Map),
-    ROOM("room", "اتاق دانوک", Icons.Rounded.Home),
-    BADGES("badges", "افتخارات", Icons.Rounded.EmojiEvents),
+    TUTOR("tutor", "معلم", Icons.Rounded.AutoAwesome),
+    ROOM("room", "اتاق", Icons.Rounded.Home),
+    BADGES("badges", "افتخار", Icons.Rounded.EmojiEvents),
     PARENTS("parents", "والدین", Icons.Rounded.Shield)
 }
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        // STEP 1: Configure Firebase App Check with launch intent before Compose UI or ViewModels.
+        configureAppCheck(this, intent)
+
         enableEdgeToEdge()
         setContent {
             DanookTheme {
@@ -84,12 +90,19 @@ private fun DanookApp(vm: DanookViewModel = viewModel()) {
     val earnedBadges by vm.earnedBadges.collectAsStateWithLifecycle()
     val dailyMissions by vm.dailyMissions.collectAsStateWithLifecycle()
     val ttsStatus by vm.ttsStatus.collectAsStateWithLifecycle()
+    val playbackState by vm.playbackState.collectAsStateWithLifecycle()
+    val activeVoiceSource by vm.activeVoiceSource.collectAsStateWithLifecycle()
+    val speechRate by vm.speechRate.collectAsStateWithLifecycle()
     val selectedGrade by vm.selectedGrade.collectAsStateWithLifecycle()
     val selectedSubjectId by vm.selectedSubjectId.collectAsStateWithLifecycle()
     val billingNotice by vm.billingNotice.collectAsStateWithLifecycle()
     val elapsedSeconds by vm.elapsedSeconds.collectAsStateWithLifecycle()
     val sleepDismissed by vm.sleepScreenDismissed.collectAsStateWithLifecycle()
     val activeLevel by vm.activeLevel.collectAsStateWithLifecycle()
+    val tutorMessages by vm.tutorMessages.collectAsStateWithLifecycle()
+    val tutorState by vm.tutorState.collectAsStateWithLifecycle()
+    val practiceQuestion by vm.practiceQuestion.collectAsStateWithLifecycle()
+    val practiceLoading by vm.practiceLoading.collectAsStateWithLifecycle()
 
     var showSplash by remember { mutableStateOf(true) }
     var showCreateProfile by remember { mutableStateOf(false) }
@@ -103,9 +116,7 @@ private fun DanookApp(vm: DanookViewModel = viewModel()) {
 
     when {
         showSplash -> {
-            SplashScreen(
-                onFinished = { showSplash = false }
-            )
+            SplashScreen(onFinished = { showSplash = false })
         }
 
         profiles.isEmpty() || showCreateProfile -> {
@@ -163,7 +174,7 @@ private fun DanookApp(vm: DanookViewModel = viewModel()) {
                                     Icon(
                                         imageVector = tab.icon,
                                         contentDescription = tab.label,
-                                        modifier = Modifier.size(26.dp)
+                                        modifier = Modifier.size(25.dp)
                                     )
                                 },
                                 label = {
@@ -202,6 +213,22 @@ private fun DanookApp(vm: DanookViewModel = viewModel()) {
                             onStartLevel = vm::openLevel
                         )
 
+                        MainTab.TUTOR -> AiTutorScreen(
+                            profile = activeProfile,
+                            messages = tutorMessages,
+                            tutorState = tutorState,
+                            practiceQuestion = practiceQuestion,
+                            practiceLoading = practiceLoading,
+                            audioManager = vm.audioManager,
+                            playbackState = playbackState,
+                            voiceSource = activeVoiceSource,
+                            speechRate = speechRate,
+                            onSendMessage = vm::sendTutorQuestion,
+                            onGeneratePractice = vm::generatePracticeQuestion,
+                            onPracticeAnsweredCorrect = vm::onPracticeAnsweredCorrect,
+                            onDismissPractice = vm::dismissPractice
+                        )
+
                         MainTab.ROOM -> DanookRoomScreen(
                             profile = activeProfile,
                             purchasedItems = purchasedItems,
@@ -211,9 +238,11 @@ private fun DanookApp(vm: DanookViewModel = viewModel()) {
 
                         MainTab.BADGES -> BadgesScreen(
                             profile = activeProfile,
+                            levelProgress = levelProgress,
                             earnedBadges = earnedBadges,
                             dailyMissions = dailyMissions,
-                            onClaimMission = vm::claimMission
+                            onClaimMission = vm::claimMission,
+                            onClaimDailyReward = vm::claimDailyReward
                         )
 
                         MainTab.PARENTS -> ParentAreaScreen(
@@ -222,8 +251,10 @@ private fun DanookApp(vm: DanookViewModel = viewModel()) {
                             activeProfile = activeProfile,
                             levelProgress = levelProgress,
                             ttsStatus = ttsStatus,
+                            cachedVoiceCount = vm.audioManager.getCachedAudioCount(),
                             billingNotice = billingNotice,
                             onToggleSound = vm::toggleSound,
+                            onToggleNeuralVoice = vm::toggleNeuralVoice,
                             onToggleHaptics = vm::toggleHaptics,
                             onToggleEffects = vm::toggleEffects,
                             onSetDailyLimit = vm::setDailyLimitMinutes,

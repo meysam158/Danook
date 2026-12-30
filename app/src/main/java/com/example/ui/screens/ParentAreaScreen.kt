@@ -74,8 +74,10 @@ fun ParentAreaScreen(
     activeProfile: ChildProfileEntity?,
     levelProgress: List<LevelProgressEntity>,
     ttsStatus: TtsStatus,
+    cachedVoiceCount: Int,
     billingNotice: String?,
     onToggleSound: (Boolean) -> Unit,
+    onToggleNeuralVoice: (Boolean) -> Unit,
     onToggleHaptics: (Boolean) -> Unit,
     onToggleEffects: (Boolean) -> Unit,
     onSetDailyLimit: (Int) -> Unit,
@@ -194,24 +196,37 @@ fun ParentAreaScreen(
             }
         }
 
-        // Persian TTS availability status banner (non-intrusive!)
-        if (ttsStatus != TtsStatus.PERSIAN_READY) {
-            item {
-                Surface(
-                    modifier = Modifier.fillMaxWidth(),
-                    shape = RoundedCornerShape(20.dp),
-                    color = DanookYellowSoft,
-                    border = BorderStroke(2.dp, DanookOrange)
-                ) {
-                    Row(modifier = Modifier.padding(14.dp), verticalAlignment = Alignment.CenterVertically) {
-                        Icon(Icons.Rounded.RecordVoiceOver, contentDescription = null, tint = DanookOrange)
-                        Spacer(Modifier.width(10.dp))
-                        Text(
-                            "موتور گوینده فارسی (TTS) روی این گوشی نصب نیست. اپلیکیشن در صورت وجود فایل صوتی محلی در res/raw آن را پخش می‌کند و بدون خطا کار می‌کند.",
-                            style = MaterialTheme.typography.bodySmall,
-                            color = InkDark
-                        )
-                    }
+        // Voice engine & local neural cache status banner
+        item {
+            val isHealthy = ttsStatus == TtsStatus.PERSIAN_READY || ttsStatus == TtsStatus.NEURAL_AND_DEVICE_READY
+            Surface(
+                modifier = Modifier.fillMaxWidth(),
+                shape = RoundedCornerShape(20.dp),
+                color = if (isHealthy) Color(0xFFE3FCEF) else DanookYellowSoft,
+                border = BorderStroke(2.dp, if (isHealthy) DanookGreen else DanookOrange)
+            ) {
+                Row(modifier = Modifier.padding(14.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Icon(
+                        Icons.Rounded.RecordVoiceOver,
+                        contentDescription = null,
+                        tint = if (isHealthy) DanookGreen else DanookOrange
+                    )
+                    Spacer(Modifier.width(10.dp))
+                    Text(
+                        text = buildString {
+                            if (settings.neuralVoiceEnabled) {
+                                append("صدای طبیعی خانم معلم دانا فعال است. ")
+                            } else {
+                                append("صدای هوشمند خاموش است؛ از گوینده فارسی گوشی استفاده می‌شود. ")
+                            }
+                            if (!isHealthy) {
+                                append("موتور گوینده فارسی آفلاین (TTS) روی دستگاه آماده نیست. ")
+                            }
+                            append("فایل‌های صوتی ذخیره‌شده در حافظه: ${cachedVoiceCount.toPersianDigits()} مورد.")
+                        },
+                        style = MaterialTheme.typography.bodySmall,
+                        color = InkDark
+                    )
                 }
             }
         }
@@ -230,8 +245,8 @@ fun ParentAreaScreen(
                         style = MaterialTheme.typography.titleMedium,
                         color = InkDark
                     )
-                    ProgressLine("فارسی اول (نگاره‌ها)", farsiDone, 3, DanookPink)
-                    ProgressLine("ریاضی اول (عدد ۱ تا ۵)", mathDone, 3, DanookTurquoise)
+                    ProgressLine("فارسی اول (نگاره‌ها)", farsiDone, 4, DanookPink)
+                    ProgressLine("ریاضی اول (عدد ۱ تا ۵)", mathDone, 4, DanookTurquoise)
                     Text(
                         "مجموع ستاره‌ها: ${(activeProfile?.totalStars ?: 0).toPersianDigits()} • سکه‌ها: ${(activeProfile?.coins ?: 0).toPersianDigits()}",
                         style = MaterialTheme.typography.bodySmall,
@@ -299,6 +314,7 @@ fun ParentAreaScreen(
             ) {
                 Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     Text("تنظیمات صدا و جلوه‌ها", style = MaterialTheme.typography.titleMedium, color = InkDark)
+                    SettingToggleRow("صدای طبیعی خانم معلم (هوشمند)", settings.neuralVoiceEnabled, onToggleNeuralVoice)
                     SettingToggleRow("موسیقی و افکت‌های صوتی", settings.soundEnabled, onToggleSound)
                     SettingToggleRow("لرزش ملایم (هپتیک)", settings.hapticsEnabled, onToggleHaptics)
                     SettingToggleRow("جلوه‌های تصویری و ستاره‌ها", settings.effectsEnabled, onToggleEffects)
@@ -432,7 +448,7 @@ fun ParentAreaScreen(
                     Icon(Icons.Rounded.Info, contentDescription = null, tint = DanookGreen)
                     Spacer(Modifier.width(10.dp))
                     Text(
-                        "دانوک کاملاً آفلاین است: بدون تبلیغات، بدون چت، بدون لینک خارجی و بدون جمع‌آوری اطلاعات کودک.",
+                        "اطلاعات پروفایل و پیشرفت کودک روی گوشی ذخیره می‌شود (بدون تبلیغات و بدون ردیابی). بخش «خانم معلم هوشمند» و «صدای طبیعی» برای پاسخ‌گویی به اینترنت و سرویس ابری Firebase AI نیاز دارند.",
                         style = MaterialTheme.typography.bodySmall,
                         color = InkDark
                     )

@@ -16,9 +16,13 @@ data class ChildProfileEntity(
     val equippedToyId: String = "none",
     val coins: Int = 40,
     val totalStars: Int = 0,
+    val xp: Int = 0,
+    val studentLevel: Int = 1,
     val currentStreak: Int = 1,
     val lastActiveDay: String = "",
+    val lastDailyRewardDay: String = "",
     val lessonsCompletedToday: Int = 0,
+    val weeklyLessonsCount: Int = 0,
     val createdAt: Long = System.currentTimeMillis()
 )
 
@@ -76,6 +80,7 @@ data class AppSettingsEntity(
     @PrimaryKey val id: Int = 1,
     val activeProfileId: Long = 0L,
     val soundEnabled: Boolean = true,
+    val neuralVoiceEnabled: Boolean = true,
     val hapticsEnabled: Boolean = true,
     val effectsEnabled: Boolean = true,
     val dailyLimitMinutes: Int = 20, // 0 = no limit

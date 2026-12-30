@@ -285,6 +285,95 @@
                 "letters": ["ب", "ا", "ب", "ا", "د"],
                 "mediaId": "smile"
               }
+            },
+            {
+              "id": "fa_g1_u1_l4",
+              "levelNumber": 4,
+              "title": "جمله‌سازی و کشف گنج واژه‌ها",
+              "learningGoal": "ساخت جمله ساده فارسی، تشخیص مورد ناهماهنگ، شکار گنج واژه‌ها و بازی نجات دانوک",
+              "isPlayable": true,
+              "status": "verified",
+              "sourceRef": "محتوای تمرینی اصلی دانوک هم‌راستا با اهداف یادگیری فارسی اول (chap.sch.ir)",
+              "rewardCoins": 40,
+              "explanation": "با ترکیب واژه‌های آشنا در یک جمله کوتاه و تشخیص صداهای اول، مهارت درک مطلب کودک تقویت می‌شود.",
+              "mediaIds": ["water", "bird", "book", "pencil", "apple", "sun"],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "امروز یک ماجرای هیجان‌انگیز توی باغ دانه‌ها داریم! می‌خوایم جمله بسازیم و گنج واژه‌ها را پیدا کنیم.",
+                  "audioId": "vo_fa_l4_s1",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "اگر سه قفل واژه‌ها را باز کنی، دانوک با خوشحالی از پشت ابرها می‌پرد بیرون!",
+                  "audioId": "vo_fa_l4_s2",
+                  "mediaId": "star",
+                  "mood": "VICTORY_DANCE"
+                }
+              ],
+              "teachingCard": {
+                "title": "مرور شاد نشانه‌های آغازین",
+                "subtitle": "کلمه‌ها را کنار هم می‌گذاریم تا جمله ساخته شود",
+                "audioId": "vo_fa_l4_teach",
+                "items": [
+                  { "label": "جمله کوتاه", "subLabel": "دانوک آب می‌نوشد", "mediaId": "water", "audioId": "vo_word_ab" },
+                  { "label": "شروع با «آ»", "subLabel": "آب، آفتاب، آسمان", "mediaId": "sun", "audioId": "vo_word_aftab" },
+                  { "label": "شروع با «ب»", "subLabel": "بابا، کتاب، بادکنک", "mediaId": "book", "audioId": "vo_word_ketab" }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "fa_l4_g1",
+                  "type": "sentence_builder",
+                  "instruction": "کلمه‌ها را به ترتیب بچین تا جمله ساخته شود!",
+                  "hint": "اول نام «دانوک»، بعد «آب» و آخر «می‌نوشد»!",
+                  "audioId": "vo_fa_l4_g1",
+                  "letters": ["دانوک", "آب", "می‌نوشد"]
+                },
+                {
+                  "id": "fa_l4_g2",
+                  "type": "mistake_detection",
+                  "instruction": "کدام تصویر با وسایل مدرسه فرق دارد؟",
+                  "hint": "کتاب، مداد و کیف برای مدرسه‌اند؛ کدام یکی نیست؟",
+                  "audioId": "vo_fa_l4_g2",
+                  "options": [
+                    { "id": "m1", "label": "کتاب", "mediaId": "book", "isCorrect": false },
+                    { "id": "m2", "label": "مداد", "mediaId": "pencil", "isCorrect": false },
+                    { "id": "m3", "label": "ماهی", "mediaId": "fish", "isCorrect": true },
+                    { "id": "m4", "label": "کیف", "mediaId": "bag", "isCorrect": false }
+                  ]
+                },
+                {
+                  "id": "fa_l4_g3",
+                  "type": "treasure_hunt",
+                  "instruction": "در باغچه گنج‌های «آ» را پیدا کن!",
+                  "hint": "دنبال تصویرهایی بگرد که با صدای «آ» شروع می‌شوند: آب و آفتاب!",
+                  "audioId": "vo_fa_l4_g3",
+                  "options": [
+                    { "id": "t1", "label": "آب", "mediaId": "water", "isCorrect": true },
+                    { "id": "t2", "label": "توپ", "mediaId": "ball", "isCorrect": false },
+                    { "id": "t3", "label": "آفتاب", "mediaId": "sun", "isCorrect": true },
+                    { "id": "t4", "label": "پرنده", "mediaId": "bird", "isCorrect": false },
+                    { "id": "t5", "label": "آسمان", "mediaId": "cloud", "isCorrect": true },
+                    { "id": "t6", "label": "گل", "mediaId": "flower", "isCorrect": false }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "fa_l4_final",
+                "type": "character_rescue",
+                "instruction": "دانوک را نجات بده! کلمه‌هایی که «ب» دارند را بزن!",
+                "hint": "روی آب، کتاب و بابا بزن تا قفل‌ها باز شوند.",
+                "audioId": "vo_fa_l4_final",
+                "options": [
+                  { "id": "r1", "label": "آب", "isCorrect": true },
+                  { "id": "r2", "label": "نان", "isCorrect": false },
+                  { "id": "r3", "label": "کتاب", "isCorrect": true },
+                  { "id": "r4", "label": "بابا", "isCorrect": true }
+                ]
+              }
             }
           ]
         },
@@ -580,6 +669,101 @@
                 "targetNumber": 5,
                 "mediaId": "teddy",
                 "shopCoins": [1, 2, 2, 3, 1]
+              }
+            },
+            {
+              "id": "ma_g1_u1_l4",
+              "levelNumber": 4,
+              "title": "معماهای منطقی و دنیای زنده",
+              "learningGoal": "کشف الگوهای منطقی، طبقه‌بندی موجودات زنده و غیرزنده، جمع سریع و نجات دانوک",
+              "isPlayable": true,
+              "status": "verified",
+              "sourceRef": "محتوای تمرینی اصلی دانوک هم‌راستا با اهداف یادگیری ریاضی و علوم اول (chap.sch.ir)",
+              "rewardCoins": 40,
+              "explanation": "ترکیب الگوها، کشف علمی و چالش عددی مهربانانه باعث تقویت تفکر منطقی و اعتمادبه‌نفس کودک می‌شود.",
+              "mediaIds": ["apple", "star", "bird", "tree", "ball", "book"],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "اینجا آزمایشگاه بازی دانوکه! بیایید معمای الگو را حل کنیم و موجودات زنده را بشناسیم.",
+                  "audioId": "vo_ma_l4_s1",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                },
+                {
+                  "id": "s2",
+                  "text": "هیچ نگرانی درباره زمان نیست؛ فقط برای گرفتن ستاره ویژه کمی تیزهوشی به خرج می‌دیم!",
+                  "audioId": "vo_ma_l4_s2",
+                  "mediaId": "bird",
+                  "mood": "HAPPY"
+                }
+              ],
+              "teachingCard": {
+                "title": "الگو و دسته‌بندی",
+                "subtitle": "نگاه دقیق به ما کمک می‌کند قانون الگو را کشف کنیم",
+                "audioId": "vo_ma_l4_teach",
+                "items": [
+                  { "label": "الگو", "subLabel": "سیب، ستاره، سیب، ستاره", "mediaId": "star", "audioId": "vo_num_2" },
+                  { "label": "زنده", "subLabel": "رشد می‌کند مثل درخت و پرنده", "mediaId": "tree", "audioId": "vo_num_3" },
+                  { "label": "غیرزنده", "subLabel": "مثل توپ و کتاب", "mediaId": "ball", "audioId": "vo_num_4" }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "ma_l4_g1",
+                  "type": "logic_puzzle",
+                  "instruction": "جای خالی الگو چه شکلی می‌آید؟",
+                  "hint": "الگو یکی در میان است: سیب، ستاره، سیب، ...!",
+                  "audioId": "vo_ma_l4_g1",
+                  "letters": ["apple", "star", "apple", "?"],
+                  "options": [
+                    { "id": "lp1", "label": "ستاره", "mediaId": "star", "isCorrect": true },
+                    { "id": "lp2", "label": "سیب", "mediaId": "apple", "isCorrect": false },
+                    { "id": "lp3", "label": "توپ", "mediaId": "ball", "isCorrect": false }
+                  ]
+                },
+                {
+                  "id": "ma_l4_g2",
+                  "type": "science_discovery",
+                  "instruction": "موجودات زنده و غیرزنده را در سبد خودشان بگذار!",
+                  "hint": "درخت و پرنده رشد می‌کنند پس زنده‌اند!",
+                  "audioId": "vo_ma_l4_g2",
+                  "baskets": [
+                    { "id": "b_alive", "label": "موجود زنده", "mediaId": "tree" },
+                    { "id": "b_non", "label": "غیرزنده", "mediaId": "ball" }
+                  ],
+                  "options": [
+                    { "id": "s1", "label": "درخت", "mediaId": "tree", "basketId": "b_alive" },
+                    { "id": "s2", "label": "توپ", "mediaId": "ball", "basketId": "b_non" },
+                    { "id": "s3", "label": "پرنده", "mediaId": "bird", "basketId": "b_alive" },
+                    { "id": "s4", "label": "کتاب", "mediaId": "book", "basketId": "b_non" }
+                  ]
+                },
+                {
+                  "id": "ma_l4_g3",
+                  "type": "timed_challenge",
+                  "instruction": "۲ سیب و ۳ سیب روی هم چند تا می‌شوند؟",
+                  "hint": "با انگشت‌های دستت بشمار: ۲ تا و ۳ تا!",
+                  "audioId": "vo_ma_l4_g3",
+                  "options": [
+                    { "id": "tc1", "label": "۴", "isCorrect": false },
+                    { "id": "tc2", "label": "۵", "isCorrect": true },
+                    { "id": "tc3", "label": "۳", "isCorrect": false }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "ma_l4_final",
+                "type": "character_rescue",
+                "instruction": "قفل‌های عددهای بزرگ‌تر از ۲ را باز کن تا دانوک نجات پیدا کند!",
+                "hint": "عددهای ۳، ۴ و ۵ بزرگ‌تر از ۲ هستند!",
+                "audioId": "vo_ma_l4_final",
+                "options": [
+                  { "id": "mr1", "label": "۳", "isCorrect": true },
+                  { "id": "mr2", "label": "۱", "isCorrect": false },
+                  { "id": "mr3", "label": "۴", "isCorrect": true },
+                  { "id": "mr4", "label": "۵", "isCorrect": true }
+                ]
               }
             }
           ]

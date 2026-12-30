@@ -34,6 +34,13 @@ enum class MiniGameType(val wireName: String) {
     NUMBER_TRAIN("number_train"),
     BALLOON_POP("balloon_pop"),
     SHOP_ADDITION("danook_shop"),
+    SENTENCE_BUILDER("sentence_builder"),
+    LOGIC_PUZZLE("logic_puzzle"),
+    MISTAKE_DETECTION("mistake_detection"),
+    SCIENCE_DISCOVERY("science_discovery"),
+    TREASURE_HUNT("treasure_hunt"),
+    TIMED_CHALLENGE("timed_challenge"),
+    CHARACTER_RESCUE("character_rescue"),
     LAB_SIM("lab_sim"),
     TIMELINE_MAP("timeline_map");
 
@@ -50,6 +57,13 @@ enum class MiniGameType(val wireName: String) {
             "number_train" -> NUMBER_TRAIN
             "balloon_pop" -> BALLOON_POP
             "danook_shop", "shop_addition" -> SHOP_ADDITION
+            "sentence_builder" -> SENTENCE_BUILDER
+            "logic_puzzle" -> LOGIC_PUZZLE
+            "mistake_detection" -> MISTAKE_DETECTION
+            "science_discovery" -> SCIENCE_DISCOVERY
+            "treasure_hunt" -> TREASURE_HUNT
+            "timed_challenge" -> TIMED_CHALLENGE
+            "character_rescue" -> CHARACTER_RESCUE
             "lab_sim" -> LAB_SIM
             "timeline_map" -> TIMELINE_MAP
             else -> TAP_PICTURE
@@ -74,6 +88,13 @@ fun MiniGameHost(
         MiniGameType.NUMBER_TRAIN -> NumberTrainGame(config, callbacks)
         MiniGameType.BALLOON_POP -> BalloonPopGame(config, callbacks)
         MiniGameType.SHOP_ADDITION -> DanookShopGame(config, callbacks)
+        MiniGameType.SENTENCE_BUILDER -> SentenceBuilderGame(config, callbacks)
+        MiniGameType.LOGIC_PUZZLE -> LogicPuzzleGame(config, callbacks)
+        MiniGameType.MISTAKE_DETECTION -> MistakeDetectionGame(config, callbacks)
+        MiniGameType.SCIENCE_DISCOVERY -> ScienceDiscoveryGame(config, callbacks)
+        MiniGameType.TREASURE_HUNT -> TreasureHuntGame(config, callbacks)
+        MiniGameType.TIMED_CHALLENGE -> TimedChallengeGame(config, callbacks)
+        MiniGameType.CHARACTER_RESCUE -> CharacterRescueGame(config, callbacks)
         MiniGameType.LAB_SIM -> ComingSoonAdvancedModule(
             title = "آزمایشگاه و شبیه‌سازی علوم (به‌زودی)",
             description = config.instruction.ifBlank { "این ماژول تعاملی برای پایه‌های چهارم تا ششم در نسخه بعدی فعال می‌شود." },

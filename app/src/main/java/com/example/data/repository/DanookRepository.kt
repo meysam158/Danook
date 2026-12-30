@@ -152,6 +152,9 @@ class DanookRepository(
         val profile = dao.getProfileOnce(profileId) ?: return
         val today = currentDayKey()
         val newStreak = if (profile.lastActiveDay == today) profile.currentStreak else profile.currentStreak + 1
+        val earnedXp = 25 + starsEarned * 15
+        val newXp = profile.xp + earnedXp
+        val newLevel = 1 + (newXp / 100)
         val newCoins = profile.coins + rewardCoins
         val newTotalStars = profile.totalStars + starDiff
 
@@ -159,9 +162,12 @@ class DanookRepository(
             profile.copy(
                 coins = newCoins,
                 totalStars = newTotalStars,
+                xp = newXp,
+                studentLevel = newLevel,
                 currentStreak = newStreak,
                 lastActiveDay = today,
-                lessonsCompletedToday = if (profile.lastActiveDay == today) profile.lessonsCompletedToday + 1 else 1
+                lessonsCompletedToday = if (profile.lastActiveDay == today) profile.lessonsCompletedToday + 1 else 1,
+                weeklyLessonsCount = profile.weeklyLessonsCount + 1
             )
         )
 
@@ -214,6 +220,34 @@ class DanookRepository(
         if (m.progress < m.target) {
             dao.upsertDailyMission(m.copy(progress = m.target))
         }
+    }
+
+    suspend fun awardPracticeBonus(profileId: Long, coinsBonus: Int = 10, xpBonus: Int = 20) {
+        val profile = dao.getProfileOnce(profileId) ?: return
+        val newXp = profile.xp + xpBonus
+        dao.updateProfile(
+            profile.copy(
+                coins = profile.coins + coinsBonus,
+                xp = newXp,
+                studentLevel = 1 + (newXp / 100)
+            )
+        )
+    }
+
+    suspend fun claimDailyReward(profileId: Long): Boolean {
+        val today = currentDayKey()
+        val profile = dao.getProfileOnce(profileId) ?: return false
+        if (profile.lastDailyRewardDay == today) return false
+        val newXp = profile.xp + 15
+        dao.updateProfile(
+            profile.copy(
+                coins = profile.coins + 15,
+                xp = newXp,
+                studentLevel = 1 + (newXp / 100),
+                lastDailyRewardDay = today
+            )
+        )
+        return true
     }
 
     suspend fun purchaseAndEquipRoomItem(profileId: Long, itemId: String): Boolean {

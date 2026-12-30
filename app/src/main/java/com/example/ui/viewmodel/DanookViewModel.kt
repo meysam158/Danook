@@ -1,6 +1,7 @@
 package com.example.ui.viewmodel
 
 import android.app.Application
+import android.util.Log
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import com.example.data.billing.BillingRepository
@@ -18,10 +19,20 @@ import com.example.data.db.RoomItemPurchaseEntity
 import com.example.data.model.GradeCurriculum
 import com.example.data.model.LevelCurriculum
 import com.example.data.repository.DanookRepository
+import com.example.system.AiTutorService
 import com.example.system.AudioManager
+import com.example.system.GeneratedPracticeQuestion
 import com.example.system.HapticHelper
 import com.example.system.SoundEffect
 import com.example.system.TtsStatus
+import com.example.system.VoicePlaybackState
+import com.example.system.VoiceSource
+import com.example.ui.screens.TutorChatMessage
+import com.example.ui.screens.TutorUiState
+import com.google.firebase.ai.type.Content
+import com.google.firebase.ai.type.content
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.TimeoutCancellationException
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
@@ -31,6 +42,9 @@ import kotlinx.coroutines.flow.flatMapLatest
 import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
+import java.util.UUID
+
+private const val VM_TAG = "DanookViewModel"
 
 @OptIn(kotlinx.coroutines.ExperimentalCoroutinesApi::class)
 class DanookViewModel(application: Application) : AndroidViewModel(application) {
@@ -38,6 +52,7 @@ class DanookViewModel(application: Application) : AndroidViewModel(application) 
     val repository = DanookRepository(application, db.danookDao())
     val audioManager = AudioManager(application)
     val hapticHelper = HapticHelper(application)
+    private val aiTutorService = AiTutorService()
 
     private val bazaarBilling: BillingRepository = CafeBazaarBillingImpl()
     private val myketBilling: BillingRepository = MyketBillingImpl()
@@ -85,6 +100,9 @@ class DanookViewModel(application: Application) : AndroidViewModel(application) 
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
 
     val ttsStatus: StateFlow<TtsStatus> = audioManager.ttsStatus
+    val playbackState: StateFlow<VoicePlaybackState> = audioManager.playbackState
+    val activeVoiceSource: StateFlow<VoiceSource> = audioManager.activeVoiceSource
+    val speechRate: StateFlow<Float> = audioManager.speechRate
 
     val allCurriculums: List<GradeCurriculum> = repository.loadAllCurriculums()
 
@@ -106,23 +124,45 @@ class DanookViewModel(application: Application) : AndroidViewModel(application) 
     private val _activeLevel = MutableStateFlow<Pair<String, LevelCurriculum>?>(null)
     val activeLevel: StateFlow<Pair<String, LevelCurriculum>?> = _activeLevel.asStateFlow()
 
+    // AI Tutor state
+    private val aiHistory = mutableListOf<Content>()
+    private val _tutorMessages = MutableStateFlow(
+        listOf(
+            TutorChatMessage(
+                id = "welcome",
+                isUser = false,
+                text = "سلام دوست عزیز من! من خانم معلم دانا هستم. هر سوالی از کتاب‌های درسی‌ت داری ازم بپرس یا دکمه «تمرین جدید» رو بزن تا با هم بازی و تمرین کنیم!"
+            )
+        )
+    )
+    val tutorMessages: StateFlow<List<TutorChatMessage>> = _tutorMessages.asStateFlow()
+
+    private val _tutorState = MutableStateFlow<TutorUiState>(TutorUiState.Idle)
+    val tutorState: StateFlow<TutorUiState> = _tutorState.asStateFlow()
+
+    private val _practiceQuestion = MutableStateFlow<GeneratedPracticeQuestion?>(null)
+    val practiceQuestion: StateFlow<GeneratedPracticeQuestion?> = _practiceQuestion.asStateFlow()
+
+    private val _practiceLoading = MutableStateFlow(false)
+    val practiceLoading: StateFlow<Boolean> = _practiceLoading.asStateFlow()
+
     init {
         viewModelScope.launch {
             val s = repository.getOrCreateSettings()
             audioManager.soundEnabled = s.soundEnabled
+            audioManager.neuralVoiceEnabled = s.neuralVoiceEnabled
             hapticHelper.hapticsEnabled = s.hapticsEnabled
             if (s.activeProfileId > 0L) {
                 repository.ensureDailyMissions(s.activeProfileId)
             }
         }
-        // Sync toggles to audio/haptic controllers
         viewModelScope.launch {
             settings.collect { s ->
                 audioManager.soundEnabled = s.soundEnabled
+                audioManager.neuralVoiceEnabled = s.neuralVoiceEnabled
                 hapticHelper.hapticsEnabled = s.hapticsEnabled
             }
         }
-        // Gentle play-time session counter (ticks every second)
         viewModelScope.launch {
             while (true) {
                 delay(1000L)
@@ -202,9 +242,7 @@ class DanookViewModel(application: Application) : AndroidViewModel(application) 
     fun onRoomOpened() {
         val profileId = settings.value.activeProfileId
         if (profileId <= 0L) return
-        viewModelScope.launch {
-            repository.markRoomVisited(profileId)
-        }
+        viewModelScope.launch { repository.markRoomVisited(profileId) }
     }
 
     fun buyOrEquipItem(itemId: String, onResult: (Boolean) -> Unit) {
@@ -233,7 +271,103 @@ class DanookViewModel(application: Application) : AndroidViewModel(application) 
         }
     }
 
+    fun claimDailyReward() {
+        val profileId = settings.value.activeProfileId
+        if (profileId <= 0L) return
+        viewModelScope.launch {
+            val granted = repository.claimDailyReward(profileId)
+            if (granted) {
+                audioManager.playSfx(SoundEffect.CELEBRATION)
+                hapticHelper.success()
+            }
+        }
+    }
+
+    // AI Tutor methods
+    fun sendTutorQuestion(question: String) {
+        val clean = question.trim()
+        if (clean.isEmpty()) return
+        _tutorMessages.value = _tutorMessages.value + TutorChatMessage(UUID.randomUUID().toString(), true, clean)
+        _tutorState.value = TutorUiState.Loading
+
+        val grade = activeProfile.value?.grade ?: 1
+        val weakLessons = levelProgress.value.filter { it.stars in 1..2 }.joinToString("، ") { it.levelId }
+
+        viewModelScope.launch {
+            try {
+                val reply = aiTutorService.sendTutorMessageStreaming(
+                    history = aiHistory.toList(),
+                    userQuestion = clean,
+                    studentGrade = grade,
+                    weakAreasHint = weakLessons,
+                    onPartialText = { partial ->
+                        _tutorState.value = TutorUiState.Streaming(partial)
+                    }
+                )
+                if (reply.isNotBlank()) {
+                    aiHistory.add(content("user") { text(clean) })
+                    aiHistory.add(content("model") { text(reply) })
+                    _tutorMessages.value = _tutorMessages.value + TutorChatMessage(UUID.randomUUID().toString(), false, reply)
+                    _tutorState.value = TutorUiState.Idle
+                    // Speak warm reply aloud using natural female Persian voice!
+                    audioManager.speak(reply)
+                } else {
+                    _tutorState.value = TutorUiState.Error("پاسخی دریافت نشد. لطفاً دوباره تلاش کنید.")
+                }
+            } catch (e: TimeoutCancellationException) {
+                Log.e(VM_TAG, "AI tutor timed out", e)
+                _tutorState.value = TutorUiState.Error("پاسخ‌دهی طولانی شد. لطفاً اتصال اینترنت را بررسی کرده و دوباره بپرسید.")
+            } catch (e: CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                Log.e(VM_TAG, "AI tutor error", e)
+                _tutorState.value = TutorUiState.Error(
+                    e.localizedMessage ?: "ارتباط با خانم معلم هوشمند برقرار نشد."
+                )
+            }
+        }
+    }
+
+    fun generatePracticeQuestion(subjectTitle: String, topic: String) {
+        val grade = activeProfile.value?.grade ?: 1
+        _practiceLoading.value = true
+        _practiceQuestion.value = null
+        viewModelScope.launch {
+            try {
+                val q = aiTutorService.generatePracticeQuestion(grade, subjectTitle, topic)
+                _practiceQuestion.value = q
+                _practiceLoading.value = false
+                audioManager.speak(q.question)
+            } catch (e: TimeoutCancellationException) {
+                Log.e(VM_TAG, "Practice generation timed out", e)
+                _practiceLoading.value = false
+                _tutorState.value = TutorUiState.Error("ساخت تمرین طولانی شد. لطفاً دوباره امتحان کنید.")
+            } catch (e: CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                Log.e(VM_TAG, "Practice generation failed", e)
+                _practiceLoading.value = false
+                _tutorState.value = TutorUiState.Error(e.localizedMessage ?: "خطا در ساخت تمرین جدید.")
+            }
+        }
+    }
+
+    fun onPracticeAnsweredCorrect() {
+        val profileId = settings.value.activeProfileId
+        if (profileId <= 0L) return
+        viewModelScope.launch {
+            repository.awardPracticeBonus(profileId, coinsBonus = 10, xpBonus = 20)
+            audioManager.playSfx(SoundEffect.COIN)
+            hapticHelper.success()
+        }
+    }
+
+    fun dismissPractice() {
+        _practiceQuestion.value = null
+    }
+
     fun toggleSound(enabled: Boolean) = updateSettings { it.copy(soundEnabled = enabled) }
+    fun toggleNeuralVoice(enabled: Boolean) = updateSettings { it.copy(neuralVoiceEnabled = enabled) }
     fun toggleHaptics(enabled: Boolean) = updateSettings { it.copy(hapticsEnabled = enabled) }
     fun toggleEffects(enabled: Boolean) = updateSettings { it.copy(effectsEnabled = enabled) }
     fun setDailyLimitMinutes(minutes: Int) {
