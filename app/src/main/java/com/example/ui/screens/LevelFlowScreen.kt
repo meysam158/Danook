@@ -180,7 +180,16 @@ fun LevelFlowScreen(
             if (slide != null) {
                 danookMsg = slide.text
                 danookMood = runCatching { DanookMood.valueOf(slide.mood) }.getOrDefault(DanookMood.HAPPY)
+                kotlinx.coroutines.delay(300)
+                audioManager.speak(slide.text, slide.audioId)
             }
+        }
+    }
+
+    LaunchedEffect(stage) {
+        if (stage == LevelStage.TEACHING) {
+            kotlinx.coroutines.delay(300)
+            audioManager.speak(level.teachingCard?.title.orEmpty(), level.teachingCard?.audioId.orEmpty())
         }
     }
 

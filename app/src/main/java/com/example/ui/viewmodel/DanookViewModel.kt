@@ -37,6 +37,11 @@ class DanookViewModel(application: Application) : AndroidViewModel(application) 
     private val db = AppDatabase.getInstance(application)
     val repository = DanookRepository(application, db.danookDao())
     val audioManager = AudioManager(application)
+
+    init {
+        // Spoken greeting: also confirms that this build has the bundled voice
+        audioManager.speak("سلام! من دانوک هستم. بیا بازی کنیم!")
+    }
     val hapticHelper = HapticHelper(application)
 
     private val bazaarBilling: BillingRepository = CafeBazaarBillingImpl()
