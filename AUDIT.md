@@ -1,20 +1,27 @@
 # Danook Technical Audit and Curriculum Status
 
-**Updated:** 2026-12-29  
-**Remediation branch:** `fix/audit-hardening`
+**Updated:** 2026-12-31
 
-## Curriculum expansion and official source mapping
+## Curriculum status
 
-- Expanded playable original supplementary lessons across grades 1–6.
-- Current total: **295 playable lessons**.
-  - Grade 1: 23
+- Current total: **381 playable lessons** across six grade files.
+  - Grade 1: 25
   - Grade 2: 106
-  - Grade 3: 97
-  - Grade 4: 21
-  - Grade 5: 21
-  - Grade 6: 27
+  - Grade 3: 115
+  - Grade 4: 51
+  - Grade 5: 39
+  - Grade 6: 45
+- Lessons per subject (all grades): mathematics 114, Persian 53, science 52, Hediyeh 49, writing 46, social studies 32, Quran 29, thinking 3, technology 3.
+- Per-grade subject breakdown:
+  - Grade 1: Persian 10, math 6, science 3, Quran 3, writing 3.
+  - Grade 2: Persian 17, writing 17, math 24, science 14, Hediyeh 20, Quran 14.
+  - Grade 3: Persian 17, writing 17, math 21, science 14, Hediyeh 20, social studies 23, Quran 3.
+  - Grade 4: Persian 3, writing 3, math 21, science 15, Hediyeh 3, social studies 3, Quran 3.
+  - Grade 5: Persian 3, writing 3, math 21, science 3, Hediyeh 3, social studies 3, Quran 3.
+  - Grade 6: Persian 3, writing 3, math 21, science 3, Hediyeh 3, social studies 3, Quran 3, thinking 3, technology 3.
+- Review status: **8 verified** lessons (`fa_g1_u1_l1`–`l4`, `ma_g1_u1_l1`–`l4`) and **373 `needs_review`** lessons.
 - Grade 2 has 106 lessons across six subjects: Persian (17), writing (17), mathematics (24), science (14), Hediyeh (20), and Quran (14). Its Persian/writing units follow the seven textbook chapter themes; mathematics is structured across the eight chapters; science, Hediyeh and Quran lessons use official lesson titles.
-- Grade 3 has 97 lessons: Persian (17), writing (17), mathematics (3), science (14), Hediyeh (20), social studies (23), and Quran (3). Persian/writing follow the seven chapter themes; science and social studies use official lesson titles and chapter groupings.
+- Grade 3 has 115 lessons: Persian (17), writing (17), mathematics (21), science (14), Hediyeh (20), social studies (23), and Quran (3). Persian/writing follow the seven chapter themes; science and social studies use official lesson titles and chapter groupings.
 - Official grade-two PDFs consulted: C201 (Quran), C202 (Hediyeh), C203 (Persian), C204 (writing), C205 (mathematics), and C206 (science).
 - Official grade-three PDFs consulted: C302 (Hediyeh), C303 (Persian), C304 (writing), C306 (science), and C307 (social studies). Grade-three math and Quran are not yet mapped to their official lesson sequence.
 - Grades 1, 4, 5 and 6 have playable supplementary lessons but are not yet fully mapped lesson-by-lesson to every official textbook chapter.
@@ -26,36 +33,35 @@ Official Ministry textbook portal: https://chap.sch.ir/school-books
 
 ## Verification
 
-- Programmatic integrity check: 295 playable lessons across six grade files, 295 unique lesson IDs, supported `tap_correct` games with exactly one correct answer.
-- Added an Android/Robolectric test to decode all six curriculum assets and verify lesson IDs and answer structure.
-- The previous CI run passed Kotlin compilation, unit tests and debug APK assembly after changing the template Robolectric test to SDK 35. A fresh run including the latest curriculum-integrity test is pending.
+- Programmatic integrity check: 381 playable lessons across six grade files, 381 unique lesson IDs, every playable lesson has miniGames, and every `tap_correct` game has exactly one correct answer.
+- `CurriculumAssetsTest` decodes all six curriculum assets and asserts the counts, unique IDs and answer structure.
+- Fresh local run on 2026-12-31: `./gradlew testDebugUnitTest assembleDebug` passed — **25 unit tests in 10 test classes, 0 failures**, debug APK assembled, and the Room schema JSON generated.
+- GitHub Actions workflow `.github/workflows/build-apk.yml` runs `testDebugUnitTest assembleDebug`, re-runs `VoiceAssetsTest`, and uploads the debug APK.
 - No production release or device QA is claimed.
 
-## Other known release blockers
+## Voice coverage
 
-- Bazaar/Myket billing adapters remain placeholders (fail-safe; see docs/BILLING.md).
-- AI/Gemini tutor needs internet/Firebase; the rest of the app is offline.
-- Device QA (RTL, accessibility, font scaling, offline cold start, and process-death restoration) remains outstanding.
+- `app/src/main/assets/voice_fa.zip` contains 448 hash-named `.ogg` clips.
+- Distinct spoken texts across the curriculum: **1,609**. Covered: 120 (7.5%). Missing: 1,489.
+- Missing per grade: Grade 1: 14 of 134; Grade 2: 530 of 530; Grade 3: 548 of 548; Grade 4: 226 of 229; Grade 5: 165 of 168; Grade 6: 198 of 201.
+- `VoiceAssetsTest` currently allows up to 14 missing clips in grade 1 (TODO in the test); full offline voice coverage is not complete. The app falls back to cached neural TTS (needs internet/Firebase AI) or device TTS.
 
-## Release-readiness work (branch feature/release-readiness)
+## Room schemas and migrations
 
-- Parent-gated child profile/data deletion implemented: Parent Area (behind the
-  math gate) now has per-profile delete with an explicit irreversible-confirmation
-  dialog. Repository deletes progress, room items, badges and daily missions,
-  then the profile; the oldest remaining profile becomes active (or onboarding
-  when none remain). Covered by ProfileDeletionTest (Robolectric, in-memory Room).
-- Room schema export enabled (`exportSchema = true`, KSP `room.schemaLocation`
-  -> `app/schemas/`). The generated `2.json` must be committed from the first
-  local/CI build that produces it (no JDK was available where this branch was
-  prepared, so it is not hand-written). Migrations are registered in
-  `AppDatabase.ALL_MIGRATIONS`; destructive fallback is forbidden and
-  MigrationCoverageTest guards a contiguous 1..current chain.
-- Billing placeholders hardened fail-safe: `isConfigured` is always false until
-  the real SDKs are integrated, unknown SKUs return an error, purchases never
-  fake success, and VIP unlocks only on verified Success/AlreadyOwned.
-  Exact owner steps (store accounts, SKUs, RSA keys) are in docs/BILLING.md.
-  Covered by BillingFailSafeTest.
-- Persian README.md added (features, build, curriculum status, release notes).
-- Still needs the owner: Bazaar/Myket developer accounts + products + RSA keys,
-  physical-device QA, curriculum content review (`needs_review` -> verified),
-  and committing the generated Room schema JSON after the first build.
+- Room schema export is enabled (`exportSchema = true`, KSP `room.schemaLocation` -> `app/schemas/`).
+- `app/schemas/com.example.data.db.AppDatabase/2.json` is committed for database version 2.
+- `AppDatabase.ALL_MIGRATIONS` contains `MIGRATION_1_2`; destructive fallback is forbidden and `MigrationCoverageTest` guards a contiguous 1..current chain. Updates never erase child progress.
+
+## Release-readiness work (merged in PR #6, feature/release-readiness)
+
+- Parent-gated child profile/data deletion implemented: Parent Area (behind the math gate) has per-profile delete with an explicit irreversible-confirmation dialog. The repository deletes progress, room items, badges and daily missions, then the profile; the oldest remaining profile becomes active (or onboarding when none remain). Covered by `ProfileDeletionTest` (Robolectric, in-memory Room).
+- Billing placeholders hardened fail-safe: `isConfigured` is always false until the real SDKs are integrated, unknown SKUs return an error, purchases never fake success, and VIP unlocks only on verified Success/AlreadyOwned. Owner steps (store accounts, SKUs, RSA keys) are in `docs/BILLING.md`. Covered by `BillingFailSafeTest`.
+- Persian `README.md` added (features, build, curriculum status, release notes).
+
+## Remaining release blockers
+
+- **Content review:** 373 of 381 lessons are still `needs_review` and must be checked against official textbooks.
+- **Offline voice:** only 120 of 1,609 spoken texts have bundled clips (grade 1 has 14 missing; grades 2–6 have no bundled clips).
+- **Billing:** Bazaar/Myket adapters remain placeholders. The owner must create developer accounts, products and RSA keys, then integrate the real SDKs (see `docs/BILLING.md`).
+- **AI tutor:** needs internet, Firebase AI and a real `google-services.json` (the build currently uses `MissingGoogleServicesStrategy.WARN`; without config the AI tutor is unavailable, while the rest of the app stays offline).
+- **Device QA:** RTL, accessibility, font scaling, offline cold start, and process-death restoration remain outstanding.
