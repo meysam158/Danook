@@ -27,7 +27,9 @@ jobs:
           curl -fsSL -o model/fa_IR-mana-medium.onnx.json https://huggingface.co/MahtaFetrat/Mana-Persian-Piper/resolve/main/fa_IR-mana-medium.onnx.json
           ls -la model
       - name: Generate missing voice clips
-        run: python tools/voice/build_voice_pack.py --model model/fa_IR-mana-medium.onnx 2>&1 | tee /tmp/voice.log
+        run: |
+          set -o pipefail
+          python tools/voice/build_voice_pack.py --model model/fa_IR-mana-medium.onnx 2>&1 | tee /tmp/voice.log
       - name: Commit updated voice pack
         run: |
           if git diff --quiet -- app/src/main/assets/voice_fa.zip; then
