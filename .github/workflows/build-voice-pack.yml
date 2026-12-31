@@ -1,0 +1,40 @@
+name: Build voice pack
+
+on:
+  push:
+    paths:
+      - tools/voice/TRIGGER
+
+permissions:
+  contents: write
+
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install piper-tts
+        run: pip install piper-tts==1.9.3
+      - name: Download Mana Persian model
+        run: |
+          mkdir -p model
+          curl -fsSL -o model/fa_IR-mana-medium.onnx https://huggingface.co/MahtaFetrat/Mana-Persian-Piper/resolve/main/fa_IR-mana-medium.onnx
+          curl -fsSL -o model/fa_IR-mana-medium.onnx.json https://huggingface.co/MahtaFetrat/Mana-Persian-Piper/resolve/main/fa_IR-mana-medium.onnx.json
+      - name: Generate missing voice clips
+        run: python tools/voice/build_voice_pack.py --model model/fa_IR-mana-medium.onnx
+      - name: Commit updated voice pack
+        run: |
+          if git diff --quiet -- app/src/main/assets/voice_fa.zip; then
+            echo "voice_fa.zip is already up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add app/src/main/assets/voice_fa.zip
+          git commit -m "Add offline voice clips for all lesson texts"
+          git push
