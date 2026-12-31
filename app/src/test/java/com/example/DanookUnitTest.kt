@@ -77,6 +77,6 @@ class DanookUnitTest {
         assertEquals(MiniGameType.COUNTING, MiniGameType.fromConfigType("counting"))
         assertEquals(MiniGameType.SHOP_ADDITION, MiniGameType.fromConfigType("shop_addition"))
         // Safe fallback for unknown type
-        assertEquals(MiniGameType.TAP_PICTURE, MiniGameType.fromConfigType("unknown_future_type"))
+        assertEquals(MiniGameType.UNSUPPORTED, MiniGameType.fromConfigType("unknown_future_type"))
     }
 }
