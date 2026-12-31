@@ -3578,6 +3578,1506 @@
               }
             }
           ]
+        },
+        {
+          "id": "science_g4_u2",
+          "unitNumber": 2,
+          "title": "مخلوط‌ها در زندگی",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "تألیف اختصاصی دانوک",
+          "levels": [
+            {
+              "id": "science_g4_u2_l1",
+              "levelNumber": 1,
+              "title": "مخلوط‌ها در زندگی",
+              "learningGoal": "مخلوط‌ها در زندگی",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "مخلوط از دو یا چند ماده درست می‌شود.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "بیا با دانوک درس «مخلوط‌ها در زندگی» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "مخلوط از دو یا چند ماده درست می‌شود.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "مخلوط‌ها در زندگی",
+                "subtitle": "علوم چهارم",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "مخلوط‌ها در زندگی",
+                    "subLabel": "مخلوط‌ها در زندگی",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "مخلوط از دو یا چند ماده درست می‌شود.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "science_g4_u2_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "کدام یک مخلوط است؟",
+                  "hint": "دوباره فکر کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "wrong2",
+                      "label": "نمک خالص",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "آب خالص",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "correct",
+                      "label": "آجیل",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "science_g4_u2_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: شن و آب را چگونه جدا می‌کنیم؟",
+                "hint": "دوباره فکر کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "با صافی",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "با آهن‌ربا",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "با فوت کردن",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "science_g4_u3",
+          "unitNumber": 3,
+          "title": "انرژی، نیاز هر روز ما",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "تألیف اختصاصی دانوک",
+          "levels": [
+            {
+              "id": "science_g4_u3_l1",
+              "levelNumber": 1,
+              "title": "انرژی، نیاز هر روز ما",
+              "learningGoal": "انرژی، نیاز هر روز ما",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "برای انجام کارها به انرژی نیاز داریم.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "بیا با دانوک درس «انرژی، نیاز هر روز ما» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "برای انجام کارها به انرژی نیاز داریم.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "انرژی، نیاز هر روز ما",
+                "subtitle": "علوم چهارم",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "انرژی، نیاز هر روز ما",
+                    "subLabel": "انرژی، نیاز هر روز ما",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "برای انجام کارها به انرژی نیاز داریم.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "science_g4_u3_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "بزرگ‌ترین منبع انرژی زمین چیست؟",
+                  "hint": "دوباره فکر کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "wrong1",
+                      "label": "ماه",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "سنگ",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "correct",
+                      "label": "خورشید",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "science_g4_u3_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: انرژی بدن ما از کجا می‌آید؟",
+                "hint": "دوباره فکر کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "wrong1",
+                    "label": "لباس",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "کفش",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "correct",
+                    "label": "غذا",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "science_g4_u4",
+          "unitNumber": 4,
+          "title": "انرژی الکتریکی",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "تألیف اختصاصی دانوک",
+          "levels": [
+            {
+              "id": "science_g4_u4_l1",
+              "levelNumber": 1,
+              "title": "انرژی الکتریکی",
+              "learningGoal": "انرژی الکتریکی",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "برق در مدار بسته جریان پیدا می‌کند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "بیا با دانوک درس «انرژی الکتریکی» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "برق در مدار بسته جریان پیدا می‌کند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "انرژی الکتریکی",
+                "subtitle": "علوم چهارم",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "انرژی الکتریکی",
+                    "subLabel": "انرژی الکتریکی",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "برق در مدار بسته جریان پیدا می‌کند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "science_g4_u4_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "لامپ چه وقت روشن می‌شود؟",
+                  "hint": "دوباره فکر کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "wrong1",
+                      "label": "وقتی سیم قطع باشد",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "وقتی باتری نباشد",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "correct",
+                      "label": "وقتی مدار بسته باشد",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "science_g4_u4_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام رسانای برق است؟",
+                "hint": "دوباره فکر کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "سیم مسی",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "چوب خشک",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "پلاستیک",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "science_g4_u5",
+          "unitNumber": 5,
+          "title": "گرما و مادّه",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "تألیف اختصاصی دانوک",
+          "levels": [
+            {
+              "id": "science_g4_u5_l1",
+              "levelNumber": 1,
+              "title": "گرما و مادّه",
+              "learningGoal": "گرما و مادّه",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "گرما می‌تواند حالت ماده را تغییر دهد.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "بیا با دانوک درس «گرما و مادّه» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "گرما می‌تواند حالت ماده را تغییر دهد.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "گرما و مادّه",
+                "subtitle": "علوم چهارم",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "گرما و مادّه",
+                    "subLabel": "گرما و مادّه",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "گرما می‌تواند حالت ماده را تغییر دهد.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "science_g4_u5_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "یخ با گرفتن گرما چه می‌شود؟",
+                  "hint": "دوباره فکر کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "wrong2",
+                      "label": "خاک",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "سنگ",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "correct",
+                      "label": "آب",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "science_g4_u5_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: گرما از کجا به کجا می‌رود؟",
+                "hint": "دوباره فکر کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "wrong1",
+                    "label": "از جسم سرد به گرم",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "correct",
+                    "label": "از جسم گرم به سرد",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "هیچ‌جا نمی‌رود",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "science_g4_u6",
+          "unitNumber": 6,
+          "title": "سنگ‌ها",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "تألیف اختصاصی دانوک",
+          "levels": [
+            {
+              "id": "science_g4_u6_l1",
+              "levelNumber": 1,
+              "title": "سنگ‌ها",
+              "learningGoal": "سنگ‌ها",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "سنگ‌ها رنگ و سختی متفاوتی دارند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "بیا با دانوک درس «سنگ‌ها» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "سنگ‌ها رنگ و سختی متفاوتی دارند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "سنگ‌ها",
+                "subtitle": "علوم چهارم",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "سنگ‌ها",
+                    "subLabel": "سنگ‌ها",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "سنگ‌ها رنگ و سختی متفاوتی دارند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "science_g4_u6_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "خاک بیشتر از خرد شدن چه چیزی درست می‌شود؟",
+                  "hint": "دوباره فکر کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "سنگ",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "شیشه",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "پلاستیک",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "science_g4_u6_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام از سنگ ساخته می‌شود؟",
+                "hint": "دوباره فکر کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "wrong2",
+                    "label": "پیراهن",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "کتاب",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "correct",
+                    "label": "مجسمه سنگی",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "science_g4_u7",
+          "unitNumber": 7,
+          "title": "آهن‌ربا در زندگی",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "تألیف اختصاصی دانوک",
+          "levels": [
+            {
+              "id": "science_g4_u7_l1",
+              "levelNumber": 1,
+              "title": "آهن‌ربا در زندگی",
+              "learningGoal": "آهن‌ربا در زندگی",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "آهن‌ربا دو قطب دارد.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "بیا با دانوک درس «آهن‌ربا در زندگی» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "آهن‌ربا دو قطب دارد.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "آهن‌ربا در زندگی",
+                "subtitle": "علوم چهارم",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "آهن‌ربا در زندگی",
+                    "subLabel": "آهن‌ربا در زندگی",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "آهن‌ربا دو قطب دارد.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "science_g4_u7_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "آهن‌ربا کدام را جذب می‌کند؟",
+                  "hint": "دوباره فکر کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "wrong2",
+                      "label": "مداد چوبی",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "خط‌کش پلاستیکی",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "correct",
+                      "label": "میخ آهنی",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "science_g4_u7_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: دو قطب همنام با هم چه می‌کنند؟",
+                "hint": "دوباره فکر کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "wrong2",
+                    "label": "ناپدید می‌شوند",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "هم را جذب می‌کنند",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "correct",
+                    "label": "هم را دور می‌کنند",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "science_g4_u8",
+          "unitNumber": 8,
+          "title": "آسمان در شب",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "تألیف اختصاصی دانوک",
+          "levels": [
+            {
+              "id": "science_g4_u8_l1",
+              "levelNumber": 1,
+              "title": "آسمان در شب",
+              "learningGoal": "آسمان در شب",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "ماه از خودش نور ندارد.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "بیا با دانوک درس «آسمان در شب» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "ماه از خودش نور ندارد.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "آسمان در شب",
+                "subtitle": "علوم چهارم",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "آسمان در شب",
+                    "subLabel": "آسمان در شب",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "ماه از خودش نور ندارد.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "science_g4_u8_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "کدام از خودش نور دارد؟",
+                  "hint": "دوباره فکر کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "wrong2",
+                      "label": "زمین",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "ماه",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "correct",
+                      "label": "ستاره",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "science_g4_u8_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: نور ماه از کجاست؟",
+                "hint": "دوباره فکر کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "از خورشید",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "از خود ماه",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "از چراغ‌ها",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "science_g4_u9",
+          "unitNumber": 9,
+          "title": "بدن ما (۱): گوارش",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "تألیف اختصاصی دانوک",
+          "levels": [
+            {
+              "id": "science_g4_u9_l1",
+              "levelNumber": 1,
+              "title": "بدن ما (۱): گوارش",
+              "learningGoal": "بدن ما (۱): گوارش",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "گوارش غذا از دهان آغاز می‌شود.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "بیا با دانوک درس «بدن ما (۱): گوارش» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "گوارش غذا از دهان آغاز می‌شود.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "بدن ما (۱): گوارش",
+                "subtitle": "علوم چهارم",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "بدن ما (۱): گوارش",
+                    "subLabel": "بدن ما (۱): گوارش",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "گوارش غذا از دهان آغاز می‌شود.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "science_g4_u9_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "گوارش از کجا آغاز می‌شود؟",
+                  "hint": "دوباره فکر کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "wrong2",
+                      "label": "روده",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "correct",
+                      "label": "دهان",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "معده",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "science_g4_u9_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: دندان‌ها چه می‌کنند؟",
+                "hint": "دوباره فکر کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "wrong2",
+                    "label": "صدا را می‌شنوند",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "correct",
+                    "label": "غذا را خرد می‌کنند",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "خون را می‌چرخانند",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "science_g4_u10",
+          "unitNumber": 10,
+          "title": "بدن ما (۲): تنفس",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "تألیف اختصاصی دانوک",
+          "levels": [
+            {
+              "id": "science_g4_u10_l1",
+              "levelNumber": 1,
+              "title": "بدن ما (۲): تنفس",
+              "learningGoal": "بدن ما (۲): تنفس",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "برای زنده ماندن نفس می‌کشیم.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "بیا با دانوک درس «بدن ما (۲): تنفس» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "برای زنده ماندن نفس می‌کشیم.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "بدن ما (۲): تنفس",
+                "subtitle": "علوم چهارم",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "بدن ما (۲): تنفس",
+                    "subLabel": "بدن ما (۲): تنفس",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "برای زنده ماندن نفس می‌کشیم.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "science_g4_u10_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "کدام اندام برای تنفس است؟",
+                  "hint": "دوباره فکر کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "شش",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "استخوان",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "معده",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "science_g4_u10_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: بدن از هوا چه گازی می‌گیرد؟",
+                "hint": "دوباره فکر کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "wrong2",
+                    "label": "بخار روغن",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "correct",
+                    "label": "اکسیژن",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "دود",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "science_g4_u11",
+          "unitNumber": 11,
+          "title": "بی‌مهره‌ها",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "تألیف اختصاصی دانوک",
+          "levels": [
+            {
+              "id": "science_g4_u11_l1",
+              "levelNumber": 1,
+              "title": "بی‌مهره‌ها",
+              "learningGoal": "بی‌مهره‌ها",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "بی‌مهره‌ها ستون مهره ندارند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "بیا با دانوک درس «بی‌مهره‌ها» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "بی‌مهره‌ها ستون مهره ندارند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "بی‌مهره‌ها",
+                "subtitle": "علوم چهارم",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "بی‌مهره‌ها",
+                    "subLabel": "بی‌مهره‌ها",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "بی‌مهره‌ها ستون مهره ندارند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "science_g4_u11_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "کدام بی‌مهره است؟",
+                  "hint": "دوباره فکر کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "wrong1",
+                      "label": "گربه",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "correct",
+                      "label": "کرم خاکی",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "کبوتر",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "science_g4_u11_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: حشرات چند پا دارند؟",
+                "hint": "دوباره فکر کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "wrong2",
+                    "label": "هشت",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "correct",
+                    "label": "شش",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "چهار",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "science_g4_u12",
+          "unitNumber": 12,
+          "title": "گوناگونی گیاهان",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "تألیف اختصاصی دانوک",
+          "levels": [
+            {
+              "id": "science_g4_u12_l1",
+              "levelNumber": 1,
+              "title": "گوناگونی گیاهان",
+              "learningGoal": "گوناگونی گیاهان",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "بعضی گیاهان گل و دانه دارند و بعضی ندارند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "بیا با دانوک درس «گوناگونی گیاهان» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "بعضی گیاهان گل و دانه دارند و بعضی ندارند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "گوناگونی گیاهان",
+                "subtitle": "علوم چهارم",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "گوناگونی گیاهان",
+                    "subLabel": "گوناگونی گیاهان",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "بعضی گیاهان گل و دانه دارند و بعضی ندارند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "science_g4_u12_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "کدام گیاه گل ندارد؟",
+                  "hint": "دوباره فکر کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "سرخس",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "گل سرخ",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "سیب",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "science_g4_u12_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: دانه در گیاهان گل‌دار کجا ساخته می‌شود؟",
+                "hint": "دوباره فکر کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "در گل",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "در ساقه",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "در ریشه",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "science_g4_u13",
+          "unitNumber": 13,
+          "title": "زیستگاه",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "تألیف اختصاصی دانوک",
+          "levels": [
+            {
+              "id": "science_g4_u13_l1",
+              "levelNumber": 1,
+              "title": "زیستگاه",
+              "learningGoal": "زیستگاه",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "زیستگاه جایی است که جاندار نیازهایش را از آن می‌گیرد.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "بیا با دانوک درس «زیستگاه» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "زیستگاه جایی است که جاندار نیازهایش را از آن می‌گیرد.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "زیستگاه",
+                "subtitle": "علوم چهارم",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "زیستگاه",
+                    "subLabel": "زیستگاه",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "زیستگاه جایی است که جاندار نیازهایش را از آن می‌گیرد.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "science_g4_u13_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "زیستگاه ماهی کجاست؟",
+                  "hint": "دوباره فکر کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "wrong2",
+                      "label": "لانه پرنده",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "correct",
+                      "label": "آب",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "بیابان خشک",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "science_g4_u13_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: اگر زیستگاه از بین برود چه می‌شود؟",
+                "hint": "دوباره فکر کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "جانداران در خطر می‌افتند",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "فرقی نمی‌کند",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "جانداران بیشتر می‌شوند",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
         }
       ],
       "bookCode": 406,
