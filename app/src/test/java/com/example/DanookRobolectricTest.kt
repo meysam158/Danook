@@ -66,7 +66,7 @@ class DanookRobolectricTest {
             gameTypes + finalType
         }.toSet()
 
-        val expectedPlayable = MiniGameType.entries.toSet() - setOf(MiniGameType.LAB_SIM, MiniGameType.TIMELINE_MAP)
+        val expectedPlayable = MiniGameType.entries.toSet() - setOf(MiniGameType.LAB_SIM, MiniGameType.TIMELINE_MAP, MiniGameType.UNSUPPORTED)
         assertEquals(
             "All 18 playable mini-game engines should appear in Grade 1",
             expectedPlayable,
