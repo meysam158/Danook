@@ -19,13 +19,16 @@
   - Grade 4: Persian 3, writing 3, math 21, science 15, Hediyeh 3, social studies 3, Quran 3.
   - Grade 5: Persian 3, writing 3, math 21, science 3, Hediyeh 3, social studies 3, Quran 3.
   - Grade 6: Persian 3, writing 3, math 21, science 3, Hediyeh 3, social studies 3, Quran 3, thinking 3, technology 3.
-- Review status: **8 verified** lessons (`fa_g1_u1_l1`–`l4`, `ma_g1_u1_l1`–`l4`) and **373 `needs_review`** lessons.
+- Review status: **141 verified** lessons (grade 1: 8; grade 2: 61; grade 3: 72) and **240 `needs_review`** lessons.
 - Grade 2 has 106 lessons across six subjects: Persian (17), writing (17), mathematics (24), science (14), Hediyeh (20), and Quran (14). Its Persian/writing units follow the seven textbook chapter themes; mathematics is structured across the eight chapters; science, Hediyeh and Quran lessons use official lesson titles.
 - Grade 3 has 115 lessons: Persian (17), writing (17), mathematics (21), science (14), Hediyeh (20), social studies (23), and Quran (3). Persian/writing follow the seven chapter themes; science and social studies use official lesson titles and chapter groupings.
 - Official grade-two PDFs consulted: C201 (Quran), C202 (Hediyeh), C203 (Persian), C204 (writing), C205 (mathematics), and C206 (science).
 - Official grade-three PDFs consulted: C302 (Hediyeh), C303 (Persian), C304 (writing), C306 (science), and C307 (social studies). Grade-three math and Quran are not yet mapped to their official lesson sequence.
 - Grades 1, 4, 5 and 6 have playable supplementary lessons but are not yet fully mapped lesson-by-lesson to every official textbook chapter.
-- All newly authored content remains marked `needs_review`. It is original supplementary content, not copied textbook passages, and is not certified as complete or officially endorsed. Review lesson sequence, terminology, educational progression and answer keys against the official PDFs before changing any status to `verified`.
+- All content is original supplementary material, not copied textbook passages, and is not certified as complete or officially endorsed.
+- Textbook alignment review (2026-12-31): official 1405–1406 PDFs for all grades were downloaded from chap.sch.ir (including C101–C106, C201–C206, C301–C307, C401–C407, C501–C507, C601–C617) and compared with the curriculum. Grades 2–3 lessons whose title matches the official lesson in the book's table of contents and whose note and answers do not conflict with the lesson text were changed to `verified` (grade 2: Persian 16 of 17, science 14 of 14, Hediyeh 19 of 20, Quran 12 of 14; grade 3: Persian 16 of 17, science 13 of 14, Hediyeh 20 of 20, social studies 23 of 23). `sourceRef` on each verified lesson records the book code and review date.
+- Held back from `verified` in grades 2–3 because the title/content does not match the official lesson: `farsi_g2_l1` (app: «خانه کتاب کلاس ما», official: «کتابخانه‌ی کلاس ما»), `farsi_g3_l1` (app: «خانه محله ما», official: «محله ما»), `hediye_g2_l6` (app: «پیامبران خدای مهربان», official: «پیامبران خدا»), `science_g3_l11` (app: «کار و انرژی», official lesson 11: «بکارید و ببینید»), and `quran_g2_l1`/`l2` (generic reading drills, not official lesson titles). Grade 2–3 writing tasks, math drill units and the three generic Quran drills have no official lesson counterpart with the same title.
+- Still `needs_review`: all grade 1, 4, 5 and 6 supplementary lessons (most are short generic topic drills or single-unit subjects not mapped to a specific official lesson title), plus the held-back lessons above. The review so far checks lesson-title alignment, stated learning goals, notes and answer keys against the official textbook lesson; it is not a full pedagogical or native-speaker editorial review.
 - Grade selector availability derives from actual playable curriculum data.
 - Added units are free while Bazaar/Myket billing remains inactive.
 
@@ -61,7 +64,7 @@ Official Ministry textbook portal: https://chap.sch.ir/school-books
 
 ## Remaining release blockers
 
-- **Content review:** 373 of 381 lessons are still `needs_review` and must be checked against official textbooks.
+- **Content review:** 240 of 381 lessons are still `needs_review` (17 in grade 1, 45 in grade 2, 43 in grade 3, 51 in grade 4, 39 in grade 5, 45 in grade 6). Grades 2–3 mapped lessons were reviewed on 2026-12-31; the rest still need review against official textbooks.
 - **Billing:** Bazaar/Myket adapters remain placeholders. The owner must create developer accounts, products and RSA keys, then integrate the real SDKs (see `docs/BILLING.md`).
 - **AI tutor:** needs internet, Firebase AI and a real `google-services.json` (the build currently uses `MissingGoogleServicesStrategy.WARN`; without config the AI tutor is unavailable, while the rest of the app stays offline).
 - **Device QA:** RTL, accessibility, font scaling, offline cold start, and process-death restoration remain outstanding.
