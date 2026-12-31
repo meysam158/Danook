@@ -41,10 +41,11 @@ Official Ministry textbook portal: https://chap.sch.ir/school-books
 
 ## Voice coverage
 
-- `app/src/main/assets/voice_fa.zip` contains 448 hash-named `.ogg` clips.
-- Distinct spoken texts across the curriculum: **1,609**. Covered: 120 (7.5%). Missing: 1,489.
-- Missing per grade: Grade 1: 14 of 134; Grade 2: 530 of 530; Grade 3: 548 of 548; Grade 4: 226 of 229; Grade 5: 165 of 168; Grade 6: 198 of 201.
-- `VoiceAssetsTest` currently allows up to 14 missing clips in grade 1 (TODO in the test); full offline voice coverage is not complete. The app falls back to cached neural TTS (needs internet/Firebase AI) or device TTS.
+- `app/src/main/assets/voice_fa.zip` contains 1,937 hash-named `.ogg` (Opus, 48 kHz mono, 24 kbps) clips.
+- Distinct spoken texts across the curriculum: **1,609**. Covered: **1,609 (100%)**. Missing: 0.
+- The 1,489 clips that were missing (Grade 1: 14, Grade 2: 530, Grade 3: 548, Grade 4: 226, Grade 5: 165, Grade 6: 198) were generated from the lesson texts with Mana-Persian-Piper (`fa_IR-mana-medium`, model license MIT, trained on ManaTTS CC0-1.0) via piper-tts, keyed by `SHA-1(text.trim())[:16]` (see `VOICE_CREDITS.md` and `tools/voice/build_voice_pack.py`).
+- `VoiceAssetsTest` now asserts that every grade 1–6 spoken text has a bundled clip and that all sound effects load.
+- Clips are synthetic neural speech, not human recordings; a native-speaker spot check of pronunciation before release is still recommended. The app keeps its fallback to cached neural TTS (needs internet/Firebase AI) or device TTS for dynamic texts.
 
 ## Room schemas and migrations
 
@@ -61,7 +62,6 @@ Official Ministry textbook portal: https://chap.sch.ir/school-books
 ## Remaining release blockers
 
 - **Content review:** 373 of 381 lessons are still `needs_review` and must be checked against official textbooks.
-- **Offline voice:** only 120 of 1,609 spoken texts have bundled clips (grade 1 has 14 missing; grades 2–6 have no bundled clips).
 - **Billing:** Bazaar/Myket adapters remain placeholders. The owner must create developer accounts, products and RSA keys, then integrate the real SDKs (see `docs/BILLING.md`).
 - **AI tutor:** needs internet, Firebase AI and a real `google-services.json` (the build currently uses `MissingGoogleServicesStrategy.WARN`; without config the AI tutor is unavailable, while the rest of the app stays offline).
 - **Device QA:** RTL, accessibility, font scaling, offline cold start, and process-death restoration remain outstanding.

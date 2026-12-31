@@ -16,19 +16,21 @@ import org.robolectric.annotation.Config
 class VoiceAssetsTest {
 
   @Test
-  fun gradeOneHasBundledVoiceAndSoundEffects() {
+  fun allGradesHaveBundledVoiceAndSoundEffects() {
     val context = ApplicationProvider.getApplicationContext<Context>()
     val audio = AudioManager(context)
-    val source = context.assets.open("curriculum_grade1.json").bufferedReader().use { it.readText() }
-    val grade = Json { ignoreUnknownKeys = true }.decodeFromString<GradeCurriculum>(source)
-    val levels = grade.subjects.flatMap { s -> s.units.flatMap { it.levels } }
-    val spoken = levels.flatMap { level ->
-      level.storySlides.map { it.text } +
-        level.miniGames.map { it.instruction } +
-        listOfNotNull(level.finalChallenge?.instruction, level.teachingCard?.title)
+    for (gradeNumber in 1..6) {
+      val source = context.assets.open("curriculum_grade$gradeNumber.json").bufferedReader().use { it.readText() }
+      val grade = Json { ignoreUnknownKeys = true }.decodeFromString<GradeCurriculum>(source)
+      val levels = grade.subjects.flatMap { s -> s.units.flatMap { it.levels } }
+      val spoken = levels.flatMap { level ->
+        level.storySlides.map { it.text } +
+          level.miniGames.map { it.instruction } +
+          listOfNotNull(level.finalChallenge?.instruction, level.teachingCard?.title)
+      }
+      val missing = spoken.filterNot { audio.hasVoice(it) }
+      assertTrue("Grade $gradeNumber texts without a voice clip: $missing", spoken.isNotEmpty() && missing.isEmpty())
     }
-    val missing = spoken.filterNot { audio.hasVoice(it) }
-    assertTrue("Texts without a voice clip: $missing", spoken.isNotEmpty() && missing.size <= 14) // TODO: record the 14 missing clips
     listOf("tap", "correct", "wrong_gentle", "pop", "coin", "celebration").forEach {
       context.assets.openFd("sfx/$it.ogg").close()
     }
