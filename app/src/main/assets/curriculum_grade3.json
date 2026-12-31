@@ -4419,6 +4419,2124 @@
               }
             }
           ]
+        },
+        {
+          "id": "math_g3_u2",
+          "unitNumber": 2,
+          "title": "تمرین جمع",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "تألیف اختصاصی دانوک",
+          "levels": [
+            {
+              "id": "math_g3_u2_l1",
+              "levelNumber": 1,
+              "title": "جمع، مرحله ۱",
+              "learningGoal": "تمرین جمع",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "نمونه: ۸۶۰ + ۱۹۰ چند می‌شود؟ پاسخ: ۱۰۵۰",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "بیا با دانوک جمع تمرین کنیم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "نمونه: ۸۶۰ + ۱۹۰ چند می‌شود؟ پاسخ: ۱۰۵۰",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "جمع",
+                "subtitle": "مرحله ۱",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "جمع",
+                    "subLabel": "تمرین جمع",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "نمونه: ۸۶۰ + ۱۹۰ چند می‌شود؟ پاسخ: ۱۰۵۰",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g3_u2_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "۵۳۰ + ۳۱۰ چند می‌شود؟",
+                  "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "wrong2",
+                      "label": "۸۳۰",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "correct",
+                      "label": "۸۴۰",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "۸۵۰",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g3_u2_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: ۲۱۰ + ۸۰۰ چند می‌شود؟",
+                "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "wrong2",
+                    "label": "۱۰۰۰",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "۱۰۲۰",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "correct",
+                    "label": "۱۰۱۰",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  }
+                ]
+              }
+            },
+            {
+              "id": "math_g3_u2_l2",
+              "levelNumber": 2,
+              "title": "جمع، مرحله ۲",
+              "learningGoal": "تمرین جمع",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "نمونه: ۱۹۰ + ۸۴۰ چند می‌شود؟ پاسخ: ۱۰۳۰",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "بیا با دانوک جمع تمرین کنیم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "نمونه: ۱۹۰ + ۸۴۰ چند می‌شود؟ پاسخ: ۱۰۳۰",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "جمع",
+                "subtitle": "مرحله ۲",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "جمع",
+                    "subLabel": "تمرین جمع",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "نمونه: ۱۹۰ + ۸۴۰ چند می‌شود؟ پاسخ: ۱۰۳۰",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g3_u2_l2_practice",
+                  "type": "tap_correct",
+                  "instruction": "۱۶۰ + ۲۳۰ چند می‌شود؟",
+                  "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "۳۹۰",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "۳۸۰",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "۴۰۰",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g3_u2_l2_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: ۲۰۰ + ۴۲۰ چند می‌شود؟",
+                "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "wrong2",
+                    "label": "۶۱۰",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "۶۳۰",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "correct",
+                    "label": "۶۲۰",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  }
+                ]
+              }
+            },
+            {
+              "id": "math_g3_u2_l3",
+              "levelNumber": 3,
+              "title": "جمع، مرحله ۳",
+              "learningGoal": "تمرین جمع",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "نمونه: ۴۹۰ + ۶۵۰ چند می‌شود؟ پاسخ: ۱۱۴۰",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "بیا با دانوک جمع تمرین کنیم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "نمونه: ۴۹۰ + ۶۵۰ چند می‌شود؟ پاسخ: ۱۱۴۰",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "جمع",
+                "subtitle": "مرحله ۳",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "جمع",
+                    "subLabel": "تمرین جمع",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "نمونه: ۴۹۰ + ۶۵۰ چند می‌شود؟ پاسخ: ۱۱۴۰",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g3_u2_l3_practice",
+                  "type": "tap_correct",
+                  "instruction": "۸۶۰ + ۱۹۰ چند می‌شود؟",
+                  "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "۱۰۵۰",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "۱۰۶۰",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "۱۰۴۰",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g3_u2_l3_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: ۱۸۰ + ۴۰۰ چند می‌شود؟",
+                "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "wrong1",
+                    "label": "۵۹۰",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "۵۷۰",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "correct",
+                    "label": "۵۸۰",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "math_g3_u3",
+          "unitNumber": 3,
+          "title": "تمرین تفریق",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "تألیف اختصاصی دانوک",
+          "levels": [
+            {
+              "id": "math_g3_u3_l1",
+              "levelNumber": 1,
+              "title": "تفریق، مرحله ۱",
+              "learningGoal": "تمرین تفریق",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "نمونه: ۷۳۰ − ۱۷۰ چند می‌شود؟ پاسخ: ۵۶۰",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "بیا با دانوک تفریق تمرین کنیم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "نمونه: ۷۳۰ − ۱۷۰ چند می‌شود؟ پاسخ: ۵۶۰",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "تفریق",
+                "subtitle": "مرحله ۱",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "تفریق",
+                    "subLabel": "تمرین تفریق",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "نمونه: ۷۳۰ − ۱۷۰ چند می‌شود؟ پاسخ: ۵۶۰",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g3_u3_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "۸۶۰ − ۳۰۰ چند می‌شود؟",
+                  "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "wrong1",
+                      "label": "۵۷۰",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "correct",
+                      "label": "۵۶۰",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "۵۸۰",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g3_u3_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: ۵۶۰ − ۴۸۰ چند می‌شود؟",
+                "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "wrong1",
+                    "label": "۹۰",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "correct",
+                    "label": "۸۰",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "۱۰۰",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "math_g3_u3_l2",
+              "levelNumber": 2,
+              "title": "تفریق، مرحله ۲",
+              "learningGoal": "تمرین تفریق",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "نمونه: ۷۹۰ − ۴۸۰ چند می‌شود؟ پاسخ: ۳۱۰",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "بیا با دانوک تفریق تمرین کنیم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "نمونه: ۷۹۰ − ۴۸۰ چند می‌شود؟ پاسخ: ۳۱۰",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "تفریق",
+                "subtitle": "مرحله ۲",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "تفریق",
+                    "subLabel": "تمرین تفریق",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "نمونه: ۷۹۰ − ۴۸۰ چند می‌شود؟ پاسخ: ۳۱۰",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g3_u3_l2_practice",
+                  "type": "tap_correct",
+                  "instruction": "۸۶۰ − ۱۴۰ چند می‌شود؟",
+                  "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "wrong1",
+                      "label": "۷۳۰",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "correct",
+                      "label": "۷۲۰",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "۷۴۰",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g3_u3_l2_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: ۸۱۰ − ۴۵۰ چند می‌شود؟",
+                "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "۳۶۰",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "۳۸۰",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "۳۷۰",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "math_g3_u3_l3",
+              "levelNumber": 3,
+              "title": "تفریق، مرحله ۳",
+              "learningGoal": "تمرین تفریق",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "نمونه: ۷۱۰ − ۳۹۰ چند می‌شود؟ پاسخ: ۳۲۰",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "بیا با دانوک تفریق تمرین کنیم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "نمونه: ۷۱۰ − ۳۹۰ چند می‌شود؟ پاسخ: ۳۲۰",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "تفریق",
+                "subtitle": "مرحله ۳",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "تفریق",
+                    "subLabel": "تمرین تفریق",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "نمونه: ۷۱۰ − ۳۹۰ چند می‌شود؟ پاسخ: ۳۲۰",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g3_u3_l3_practice",
+                  "type": "tap_correct",
+                  "instruction": "۶۹۰ − ۲۶۰ چند می‌شود؟",
+                  "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "wrong1",
+                      "label": "۴۴۰",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "۴۵۰",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "correct",
+                      "label": "۴۳۰",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g3_u3_l3_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: ۵۵۰ − ۴۷۰ چند می‌شود؟",
+                "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "۸۰",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "۱۰۰",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "۹۰",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "math_g3_u4",
+          "unitNumber": 4,
+          "title": "تمرین ضرب",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "تألیف اختصاصی دانوک",
+          "levels": [
+            {
+              "id": "math_g3_u4_l1",
+              "levelNumber": 1,
+              "title": "ضرب، مرحله ۱",
+              "learningGoal": "تمرین ضرب",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "نمونه: ۶ × ۳ چند می‌شود؟ پاسخ: ۱۸",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "بیا با دانوک ضرب تمرین کنیم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "نمونه: ۶ × ۳ چند می‌شود؟ پاسخ: ۱۸",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "ضرب",
+                "subtitle": "مرحله ۱",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "ضرب",
+                    "subLabel": "تمرین ضرب",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "نمونه: ۶ × ۳ چند می‌شود؟ پاسخ: ۱۸",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g3_u4_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "۳ × ۷ چند می‌شود؟",
+                  "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "wrong2",
+                      "label": "۱۴",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "correct",
+                      "label": "۲۱",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "۲۴",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g3_u4_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: ۹ × ۵ چند می‌شود؟",
+                "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "wrong2",
+                    "label": "۴۰",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "۵۴",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "correct",
+                    "label": "۴۵",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  }
+                ]
+              }
+            },
+            {
+              "id": "math_g3_u4_l2",
+              "levelNumber": 2,
+              "title": "ضرب، مرحله ۲",
+              "learningGoal": "تمرین ضرب",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "نمونه: ۷ × ۹ چند می‌شود؟ پاسخ: ۶۳",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "بیا با دانوک ضرب تمرین کنیم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "نمونه: ۷ × ۹ چند می‌شود؟ پاسخ: ۶۳",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "ضرب",
+                "subtitle": "مرحله ۲",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "ضرب",
+                    "subLabel": "تمرین ضرب",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "نمونه: ۷ × ۹ چند می‌شود؟ پاسخ: ۶۳",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g3_u4_l2_practice",
+                  "type": "tap_correct",
+                  "instruction": "۹ × ۷ چند می‌شود؟",
+                  "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "۶۳",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "۷۲",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "۵۶",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g3_u4_l2_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: ۵ × ۸ چند می‌شود؟",
+                "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "۴۰",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "۳۲",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "۴۵",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "math_g3_u4_l3",
+              "levelNumber": 3,
+              "title": "ضرب، مرحله ۳",
+              "learningGoal": "تمرین ضرب",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "نمونه: ۸ × ۸ چند می‌شود؟ پاسخ: ۶۴",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "بیا با دانوک ضرب تمرین کنیم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "نمونه: ۸ × ۸ چند می‌شود؟ پاسخ: ۶۴",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "ضرب",
+                "subtitle": "مرحله ۳",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "ضرب",
+                    "subLabel": "تمرین ضرب",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "نمونه: ۸ × ۸ چند می‌شود؟ پاسخ: ۶۴",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g3_u4_l3_practice",
+                  "type": "tap_correct",
+                  "instruction": "۹ × ۳ چند می‌شود؟",
+                  "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "۲۷",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "۲۴",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "۳۶",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g3_u4_l3_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: ۸ × ۸ چند می‌شود؟",
+                "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "wrong1",
+                    "label": "۷۲",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "۶۳",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "correct",
+                    "label": "۶۴",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "math_g3_u5",
+          "unitNumber": 5,
+          "title": "تمرین تقسیم",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "تألیف اختصاصی دانوک",
+          "levels": [
+            {
+              "id": "math_g3_u5_l1",
+              "levelNumber": 1,
+              "title": "تقسیم، مرحله ۱",
+              "learningGoal": "تمرین تقسیم",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "نمونه: ۲۸ تقسیم بر ۷ چند می‌شود؟ پاسخ: ۴",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "بیا با دانوک تقسیم تمرین کنیم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "نمونه: ۲۸ تقسیم بر ۷ چند می‌شود؟ پاسخ: ۴",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "تقسیم",
+                "subtitle": "مرحله ۱",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "تقسیم",
+                    "subLabel": "تمرین تقسیم",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "نمونه: ۲۸ تقسیم بر ۷ چند می‌شود؟ پاسخ: ۴",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g3_u5_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "۴۵ تقسیم بر ۵ چند می‌شود؟",
+                  "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "۹",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "۸",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "۱۰",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g3_u5_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: ۲۱ تقسیم بر ۳ چند می‌شود؟",
+                "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "wrong2",
+                    "label": "۶",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "correct",
+                    "label": "۷",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "۸",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "math_g3_u5_l2",
+              "levelNumber": 2,
+              "title": "تقسیم، مرحله ۲",
+              "learningGoal": "تمرین تقسیم",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "نمونه: ۲۸ تقسیم بر ۴ چند می‌شود؟ پاسخ: ۷",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "بیا با دانوک تقسیم تمرین کنیم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "نمونه: ۲۸ تقسیم بر ۴ چند می‌شود؟ پاسخ: ۷",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "تقسیم",
+                "subtitle": "مرحله ۲",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "تقسیم",
+                    "subLabel": "تمرین تقسیم",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "نمونه: ۲۸ تقسیم بر ۴ چند می‌شود؟ پاسخ: ۷",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g3_u5_l2_practice",
+                  "type": "tap_correct",
+                  "instruction": "۲۴ تقسیم بر ۴ چند می‌شود؟",
+                  "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "wrong1",
+                      "label": "۷",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "۵",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "correct",
+                      "label": "۶",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g3_u5_l2_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: ۴۲ تقسیم بر ۶ چند می‌شود؟",
+                "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "wrong2",
+                    "label": "۶",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "correct",
+                    "label": "۷",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "۸",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "math_g3_u5_l3",
+              "levelNumber": 3,
+              "title": "تقسیم، مرحله ۳",
+              "learningGoal": "تمرین تقسیم",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "نمونه: ۲۰ تقسیم بر ۴ چند می‌شود؟ پاسخ: ۵",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "بیا با دانوک تقسیم تمرین کنیم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "نمونه: ۲۰ تقسیم بر ۴ چند می‌شود؟ پاسخ: ۵",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "تقسیم",
+                "subtitle": "مرحله ۳",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "تقسیم",
+                    "subLabel": "تمرین تقسیم",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "نمونه: ۲۰ تقسیم بر ۴ چند می‌شود؟ پاسخ: ۵",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g3_u5_l3_practice",
+                  "type": "tap_correct",
+                  "instruction": "۲۸ تقسیم بر ۴ چند می‌شود؟",
+                  "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "۷",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "۸",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "۶",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g3_u5_l3_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: ۵۶ تقسیم بر ۸ چند می‌شود؟",
+                "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "۷",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "۶",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "۸",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "math_g3_u6",
+          "unitNumber": 6,
+          "title": "تمرین محیط",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "تألیف اختصاصی دانوک",
+          "levels": [
+            {
+              "id": "math_g3_u6_l1",
+              "levelNumber": 1,
+              "title": "محیط، مرحله ۱",
+              "learningGoal": "تمرین محیط",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "نمونه: محیط مستطیلی به طول ۱۰ و عرض ۴ سانتی‌متر چند سانتی‌متر است؟ پاسخ: ۲۸",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "بیا با دانوک محیط تمرین کنیم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "نمونه: محیط مستطیلی به طول ۱۰ و عرض ۴ سانتی‌متر چند سانتی‌متر است؟ پاسخ: ۲۸",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "محیط",
+                "subtitle": "مرحله ۱",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "محیط",
+                    "subLabel": "تمرین محیط",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "نمونه: محیط مستطیلی به طول ۱۰ و عرض ۴ سانتی‌متر چند سانتی‌متر است؟ پاسخ: ۲۸",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g3_u6_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "محیط مستطیلی به طول ۸ و عرض ۳ سانتی‌متر چند سانتی‌متر است؟",
+                  "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "wrong1",
+                      "label": "۱۱",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "correct",
+                      "label": "۲۲",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "۲۴",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g3_u6_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: محیط مستطیلی به طول ۶ و عرض ۵ سانتی‌متر چند سانتی‌متر است؟",
+                "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "wrong1",
+                    "label": "۱۱",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "correct",
+                    "label": "۲۲",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "۲۴",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "math_g3_u6_l2",
+              "levelNumber": 2,
+              "title": "محیط، مرحله ۲",
+              "learningGoal": "تمرین محیط",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "نمونه: محیط مستطیلی به طول ۱۲ و عرض ۵ سانتی‌متر چند سانتی‌متر است؟ پاسخ: ۳۴",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "بیا با دانوک محیط تمرین کنیم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "نمونه: محیط مستطیلی به طول ۱۲ و عرض ۵ سانتی‌متر چند سانتی‌متر است؟ پاسخ: ۳۴",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "محیط",
+                "subtitle": "مرحله ۲",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "محیط",
+                    "subLabel": "تمرین محیط",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "نمونه: محیط مستطیلی به طول ۱۲ و عرض ۵ سانتی‌متر چند سانتی‌متر است؟ پاسخ: ۳۴",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g3_u6_l2_practice",
+                  "type": "tap_correct",
+                  "instruction": "محیط مستطیلی به طول ۱۲ و عرض ۴ سانتی‌متر چند سانتی‌متر است؟",
+                  "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "۳۲",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "۱۶",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "۳۴",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g3_u6_l2_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: محیط مستطیلی به طول ۸ و عرض ۲ سانتی‌متر چند سانتی‌متر است؟",
+                "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "۲۰",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "۲۲",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "۱۰",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "math_g3_u6_l3",
+              "levelNumber": 3,
+              "title": "محیط، مرحله ۳",
+              "learningGoal": "تمرین محیط",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "نمونه: محیط مستطیلی به طول ۷ و عرض ۴ سانتی‌متر چند سانتی‌متر است؟ پاسخ: ۲۲",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "بیا با دانوک محیط تمرین کنیم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "نمونه: محیط مستطیلی به طول ۷ و عرض ۴ سانتی‌متر چند سانتی‌متر است؟ پاسخ: ۲۲",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "محیط",
+                "subtitle": "مرحله ۳",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "محیط",
+                    "subLabel": "تمرین محیط",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "نمونه: محیط مستطیلی به طول ۷ و عرض ۴ سانتی‌متر چند سانتی‌متر است؟ پاسخ: ۲۲",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g3_u6_l3_practice",
+                  "type": "tap_correct",
+                  "instruction": "محیط مستطیلی به طول ۱۳ و عرض ۵ سانتی‌متر چند سانتی‌متر است؟",
+                  "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "wrong1",
+                      "label": "۱۸",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "۳۸",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "correct",
+                      "label": "۳۶",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g3_u6_l3_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: محیط مستطیلی به طول ۷ و عرض ۳ سانتی‌متر چند سانتی‌متر است؟",
+                "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "wrong2",
+                    "label": "۲۲",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "correct",
+                    "label": "۲۰",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "۱۰",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "math_g3_u7",
+          "unitNumber": 7,
+          "title": "تمرین مساحت",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "تألیف اختصاصی دانوک",
+          "levels": [
+            {
+              "id": "math_g3_u7_l1",
+              "levelNumber": 1,
+              "title": "مساحت، مرحله ۱",
+              "learningGoal": "تمرین مساحت",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "نمونه: مساحت مستطیلی به طول ۷ و عرض ۳ سانتی‌متر چند سانتی‌متر مربع است؟ پاسخ: ۲۱",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "بیا با دانوک مساحت تمرین کنیم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "نمونه: مساحت مستطیلی به طول ۷ و عرض ۳ سانتی‌متر چند سانتی‌متر مربع است؟ پاسخ: ۲۱",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "مساحت",
+                "subtitle": "مرحله ۱",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "مساحت",
+                    "subLabel": "تمرین مساحت",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "نمونه: مساحت مستطیلی به طول ۷ و عرض ۳ سانتی‌متر چند سانتی‌متر مربع است؟ پاسخ: ۲۱",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g3_u7_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "مساحت مستطیلی به طول ۷ و عرض ۳ سانتی‌متر چند سانتی‌متر مربع است؟",
+                  "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "wrong1",
+                      "label": "۱۸",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "correct",
+                      "label": "۲۱",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "۲۸",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g3_u7_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: مساحت مستطیلی به طول ۱۴ و عرض ۳ سانتی‌متر چند سانتی‌متر مربع است؟",
+                "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "wrong2",
+                    "label": "۵۶",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "correct",
+                    "label": "۴۲",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "۳۹",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "math_g3_u7_l2",
+              "levelNumber": 2,
+              "title": "مساحت، مرحله ۲",
+              "learningGoal": "تمرین مساحت",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "نمونه: مساحت مستطیلی به طول ۷ و عرض ۴ سانتی‌متر چند سانتی‌متر مربع است؟ پاسخ: ۲۸",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "بیا با دانوک مساحت تمرین کنیم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "نمونه: مساحت مستطیلی به طول ۷ و عرض ۴ سانتی‌متر چند سانتی‌متر مربع است؟ پاسخ: ۲۸",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "مساحت",
+                "subtitle": "مرحله ۲",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "مساحت",
+                    "subLabel": "تمرین مساحت",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "نمونه: مساحت مستطیلی به طول ۷ و عرض ۴ سانتی‌متر چند سانتی‌متر مربع است؟ پاسخ: ۲۸",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g3_u7_l2_practice",
+                  "type": "tap_correct",
+                  "instruction": "مساحت مستطیلی به طول ۸ و عرض ۵ سانتی‌متر چند سانتی‌متر مربع است؟",
+                  "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "۴۰",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "۴۸",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "۳۵",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g3_u7_l2_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: مساحت مستطیلی به طول ۱۵ و عرض ۴ سانتی‌متر چند سانتی‌متر مربع است؟",
+                "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "wrong2",
+                    "label": "۷۵",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "correct",
+                    "label": "۶۰",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "۵۶",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "math_g3_u7_l3",
+              "levelNumber": 3,
+              "title": "مساحت، مرحله ۳",
+              "learningGoal": "تمرین مساحت",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق نهایی با کتاب رسمی همان سال",
+              "rewardCoins": 25,
+              "explanation": "نمونه: مساحت مستطیلی به طول ۱۳ و عرض ۵ سانتی‌متر چند سانتی‌متر مربع است؟ پاسخ: ۶۵",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree",
+                "number_3"
+              ],
+              "storySlides": [
+                {
+                  "id": "story1",
+                  "text": "بیا با دانوک مساحت تمرین کنیم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "story2",
+                  "text": "نمونه: مساحت مستطیلی به طول ۱۳ و عرض ۵ سانتی‌متر چند سانتی‌متر مربع است؟ پاسخ: ۶۵",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "مساحت",
+                "subtitle": "مرحله ۳",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "مساحت",
+                    "subLabel": "تمرین مساحت",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "نمونه: مساحت مستطیلی به طول ۱۳ و عرض ۵ سانتی‌متر چند سانتی‌متر مربع است؟ پاسخ: ۶۵",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "تمرین",
+                    "subLabel": "پاسخ درست را با دلیل انتخاب کن.",
+                    "mediaId": "number_3",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "math_g3_u7_l3_practice",
+                  "type": "tap_correct",
+                  "instruction": "مساحت مستطیلی به طول ۱۳ و عرض ۴ سانتی‌متر چند سانتی‌متر مربع است؟",
+                  "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "wrong1",
+                      "label": "۴۸",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "۶۵",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "correct",
+                      "label": "۵۲",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "math_g3_u7_l3_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: مساحت مستطیلی به طول ۷ و عرض ۵ سانتی‌متر چند سانتی‌متر مربع است؟",
+                "hint": "آرام و مرحله‌به‌مرحله حساب کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "۳۵",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "۴۲",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "۳۰",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
         }
       ],
       "bookCode": 305,
