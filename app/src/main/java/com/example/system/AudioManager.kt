@@ -99,6 +99,8 @@ class AudioManager(private val context: Context) {
     private val soundIds = HashMap<SoundEffect, Int>()
 
 
+    private val voiceClips: Map<String, ByteArray> by lazy { loadVoiceClips() }
+
     private val cacheDir: File by lazy {
         File(context.cacheDir, "danook_voice").apply { mkdirs() }
     }
@@ -264,6 +266,8 @@ class AudioManager(private val context: Context) {
     }
 
     fun speak(text: String, audioId: String = "") {
+        lastText = text
+        lastAudioId = audioId
         val clip = voiceClips[voiceKey(text)]
         if (soundEnabled && clip != null) {
             stopPlayback()
