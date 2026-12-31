@@ -13626,6 +13626,1639 @@
               }
             }
           ]
+        },
+        {
+          "id": "quran_g3_exp_u2",
+          "unitNumber": 2,
+          "title": "آموزش قرآن سوم | مسیر تکمیلی 2",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "سرفصل کتاب رسمی chap.sch.ir؛ محتوای تألیفی دانوک",
+          "levels": [
+            {
+              "id": "quran_g3_exp_u2_l1",
+              "levelNumber": 1,
+              "title": "روان‌خوانی قرآن",
+              "learningGoal": "خواندن آرام، درست و پیوستهٔ کلمه‌های قرآنی",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک هم‌راستا با سرفصل کتاب رسمی وزارت آموزش‌وپرورش (chap.sch.ir)؛ نیازمند بازبینی نهایی",
+              "rewardCoins": 30,
+              "explanation": "در روان‌خوانی، کلمه‌ها را درست و بدون عجله و با مکث مناسب می‌خوانیم.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا با دانوک درس «روان‌خوانی قرآن» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "در روان‌خوانی، کلمه‌ها را درست و بدون عجله و با مکث مناسب می‌خوانیم.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "روان‌خوانی قرآن",
+                "subtitle": "خواندن آرام، درست و پیوستهٔ کلمه‌های قرآنی",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "روان‌خوانی قرآن",
+                    "subLabel": "خواندن آرام، درست و پیوستهٔ کلمه‌های قرآنی",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "در روان‌خوانی، کلمه‌ها را درست و بدون عجله و با مکث مناسب می‌خوانیم.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "واژه کلیدی",
+                    "subLabel": "روان‌خوانی",
+                    "mediaId": "tree",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "quran_g3_exp_u2_l1_stage1",
+                  "type": "tap_correct",
+                  "instruction": "روان‌خوانی یعنی چه؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "فقط نگاه کردن به صفحه",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "بسیار تند و نادرست خواندن",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "درست و پیوسته خواندن",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    }
+                  ]
+                },
+                {
+                  "id": "quran_g3_exp_u2_l1_stage2",
+                  "type": "tap_correct",
+                  "instruction": "هنگام خواندن قرآن چه کاری بهتر است؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "عجله کردن و رد کردن کلمه‌ها",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "بلند فریاد زدن",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "با آرامش و دقت خواندن",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    }
+                  ]
+                },
+                {
+                  "id": "quran_g3_exp_u2_l1_stage3",
+                  "type": "tap_correct",
+                  "instruction": "کدام واژه کلیدی با درس «روان‌خوانی قرآن» مرتبط است؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "قدر",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "تشدید",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "روان‌خوانی",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "quran_g3_exp_u2_l1_stage4",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام جمله درباره «روان‌خوانی قرآن» درست است؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "opt1",
+                    "label": "حرف ساکن حرکت ندارد و هنگام خواندن، صدای آن کوتاه و بدون واکه شنیده می‌شود.",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "opt2",
+                    "label": "در پایان آیه مکث می‌کنیم و سپس خواندن را از آغاز آیهٔ بعد ادامه می‌دهیم.",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "opt3",
+                    "label": "در روان‌خوانی، کلمه‌ها را درست و بدون عجله و با مکث مناسب می‌خوانیم.",
+                    "mediaId": "star",
+                    "audioId": "",
+                    "isCorrect": true
+                  }
+                ]
+              }
+            },
+            {
+              "id": "quran_g3_exp_u2_l2",
+              "levelNumber": 2,
+              "title": "نشانهٔ تشدید",
+              "learningGoal": "شناخت تشدید و خواندن حرف مشدد با فشار بیشتر",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک هم‌راستا با سرفصل کتاب رسمی وزارت آموزش‌وپرورش (chap.sch.ir)؛ نیازمند بازبینی نهایی",
+              "rewardCoins": 30,
+              "explanation": "نشانهٔ تشدید روی یک حرف نشان می‌دهد آن حرف محکم‌تر و با تکرار خوانده می‌شود.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا با دانوک درس «نشانهٔ تشدید» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "نشانهٔ تشدید روی یک حرف نشان می‌دهد آن حرف محکم‌تر و با تکرار خوانده می‌شود.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "نشانهٔ تشدید",
+                "subtitle": "شناخت تشدید و خواندن حرف مشدد با فشار بیشتر",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "نشانهٔ تشدید",
+                    "subLabel": "شناخت تشدید و خواندن حرف مشدد با فشار بیشتر",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "نشانهٔ تشدید روی یک حرف نشان می‌دهد آن حرف محکم‌تر و با تکرار خوانده می‌شود.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "واژه کلیدی",
+                    "subLabel": "تشدید",
+                    "mediaId": "tree",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "quran_g3_exp_u2_l2_stage1",
+                  "type": "tap_correct",
+                  "instruction": "تشدید چه کاری می‌کند؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "حرف را محکم‌تر می‌خوانیم",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "حرف را حذف می‌کنیم",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "صدای حرف را عوض می‌کنیم به صدای دیگر",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                },
+                {
+                  "id": "quran_g3_exp_u2_l2_stage2",
+                  "type": "tap_correct",
+                  "instruction": "تشدید کجا قرار می‌گیرد؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "روی حرف",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "پایان کتاب",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "زیر صفحه",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                },
+                {
+                  "id": "quran_g3_exp_u2_l2_stage3",
+                  "type": "tap_correct",
+                  "instruction": "کدام واژه کلیدی با درس «نشانهٔ تشدید» مرتبط است؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "پناه",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "روان‌خوانی",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "تشدید",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "quran_g3_exp_u2_l2_stage4",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام جمله درباره «نشانهٔ تشدید» درست است؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "opt1",
+                    "label": "در روان‌خوانی، کلمه‌ها را درست و بدون عجله و با مکث مناسب می‌خوانیم.",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "opt2",
+                    "label": "نشانهٔ تشدید روی یک حرف نشان می‌دهد آن حرف محکم‌تر و با تکرار خوانده می‌شود.",
+                    "mediaId": "star",
+                    "audioId": "",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "opt3",
+                    "label": "حرف ساکن حرکت ندارد و هنگام خواندن، صدای آن کوتاه و بدون واکه شنیده می‌شود.",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "quran_g3_exp_u2_l3",
+              "levelNumber": 3,
+              "title": "نشانهٔ سکون",
+              "learningGoal": "شناخت سکون و خواندن حرف ساکن بدون حرکت",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک هم‌راستا با سرفصل کتاب رسمی وزارت آموزش‌وپرورش (chap.sch.ir)؛ نیازمند بازبینی نهایی",
+              "rewardCoins": 30,
+              "explanation": "حرف ساکن حرکت ندارد و هنگام خواندن، صدای آن کوتاه و بدون واکه شنیده می‌شود.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا با دانوک درس «نشانهٔ سکون» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "حرف ساکن حرکت ندارد و هنگام خواندن، صدای آن کوتاه و بدون واکه شنیده می‌شود.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "نشانهٔ سکون",
+                "subtitle": "شناخت سکون و خواندن حرف ساکن بدون حرکت",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "نشانهٔ سکون",
+                    "subLabel": "شناخت سکون و خواندن حرف ساکن بدون حرکت",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "حرف ساکن حرکت ندارد و هنگام خواندن، صدای آن کوتاه و بدون واکه شنیده می‌شود.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "واژه کلیدی",
+                    "subLabel": "سکون",
+                    "mediaId": "tree",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "quran_g3_exp_u2_l3_stage1",
+                  "type": "tap_correct",
+                  "instruction": "حرف ساکن چه ویژگی‌ای دارد؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "حرکت ندارد",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "دو بار نوشته می‌شود",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "همیشه کشیده خوانده می‌شود",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                },
+                {
+                  "id": "quran_g3_exp_u2_l3_stage2",
+                  "type": "tap_correct",
+                  "instruction": "نشانهٔ سکون شبیه چیست؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "خط بلند زیر حرف",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "سه نقطه بالای حرف",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "دایرهٔ کوچک روی حرف",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    }
+                  ]
+                },
+                {
+                  "id": "quran_g3_exp_u2_l3_stage3",
+                  "type": "tap_correct",
+                  "instruction": "کدام واژه کلیدی با درس «نشانهٔ سکون» مرتبط است؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "سکون",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "روان‌خوانی",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "وقف",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "quran_g3_exp_u2_l3_stage4",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام جمله درباره «نشانهٔ سکون» درست است؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "opt1",
+                    "label": "حرف ساکن حرکت ندارد و هنگام خواندن، صدای آن کوتاه و بدون واکه شنیده می‌شود.",
+                    "mediaId": "star",
+                    "audioId": "",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "opt2",
+                    "label": "هنگام خواندن قرآن با ادب گوش می‌دهیم و در زندگی راستگو و مهربان هستیم.",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "opt3",
+                    "label": "سورهٔ قدر از شب بسیار ارزشمندی سخن می‌گوید که قرآن در آن نازل شده است.",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "quran_g3_exp_u2_l4",
+              "levelNumber": 4,
+              "title": "تنوین",
+              "learningGoal": "آشنایی با تنوین و صدای ن در پایان کلمه",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک هم‌راستا با سرفصل کتاب رسمی وزارت آموزش‌وپرورش (chap.sch.ir)؛ نیازمند بازبینی نهایی",
+              "rewardCoins": 30,
+              "explanation": "تنوین در پایان کلمه خوانده می‌شود و صدای ن کوتاهی به پایان کلمه می‌دهد.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا با دانوک درس «تنوین» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "تنوین در پایان کلمه خوانده می‌شود و صدای ن کوتاهی به پایان کلمه می‌دهد.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "تنوین",
+                "subtitle": "آشنایی با تنوین و صدای ن در پایان کلمه",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "تنوین",
+                    "subLabel": "آشنایی با تنوین و صدای ن در پایان کلمه",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "تنوین در پایان کلمه خوانده می‌شود و صدای ن کوتاهی به پایان کلمه می‌دهد.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "واژه کلیدی",
+                    "subLabel": "تنوین",
+                    "mediaId": "tree",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "quran_g3_exp_u2_l4_stage1",
+                  "type": "tap_correct",
+                  "instruction": "تنوین بیشتر کجای کلمه می‌آید؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "در پایان کلمه",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "در آغاز کلمه",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "میان دو کتاب",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                },
+                {
+                  "id": "quran_g3_exp_u2_l4_stage2",
+                  "type": "tap_correct",
+                  "instruction": "تنوین چه صدایی به پایان کلمه می‌دهد؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "هیچ صدایی",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "صدای م بلند",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "صدای ن کوتاه",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    }
+                  ]
+                },
+                {
+                  "id": "quran_g3_exp_u2_l4_stage3",
+                  "type": "tap_correct",
+                  "instruction": "کدام واژه کلیدی با درس «تنوین» مرتبط است؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "تنوین",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "تشدید",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "قدر",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "quran_g3_exp_u2_l4_stage4",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام جمله درباره «تنوین» درست است؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "opt1",
+                    "label": "هنگام خواندن قرآن با ادب گوش می‌دهیم و در زندگی راستگو و مهربان هستیم.",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "opt2",
+                    "label": "تنوین در پایان کلمه خوانده می‌شود و صدای ن کوتاهی به پایان کلمه می‌دهد.",
+                    "mediaId": "star",
+                    "audioId": "",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "opt3",
+                    "label": "در روان‌خوانی، کلمه‌ها را درست و بدون عجله و با مکث مناسب می‌خوانیم.",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "quran_g3_exp_u2_l5",
+              "levelNumber": 5,
+              "title": "نشانهٔ مد و کشش صدا",
+              "learningGoal": "شناخت کشیدن صدا هنگام وجود نشانهٔ مد",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک هم‌راستا با سرفصل کتاب رسمی وزارت آموزش‌وپرورش (chap.sch.ir)؛ نیازمند بازبینی نهایی",
+              "rewardCoins": 30,
+              "explanation": "نشانهٔ مد نشان می‌دهد صدا باید کمی کشیده‌تر خوانده شود.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا با دانوک درس «نشانهٔ مد و کشش صدا» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "نشانهٔ مد نشان می‌دهد صدا باید کمی کشیده‌تر خوانده شود.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "نشانهٔ مد و کشش صدا",
+                "subtitle": "شناخت کشیدن صدا هنگام وجود نشانهٔ مد",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "نشانهٔ مد و کشش صدا",
+                    "subLabel": "شناخت کشیدن صدا هنگام وجود نشانهٔ مد",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "نشانهٔ مد نشان می‌دهد صدا باید کمی کشیده‌تر خوانده شود.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "واژه کلیدی",
+                    "subLabel": "مد",
+                    "mediaId": "tree",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "quran_g3_exp_u2_l5_stage1",
+                  "type": "tap_correct",
+                  "instruction": "نشانهٔ مد چه معنایی دارد؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "کشیدن صدا",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "حذف حرف",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "قطع کردن صدا",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                },
+                {
+                  "id": "quran_g3_exp_u2_l5_stage2",
+                  "type": "tap_correct",
+                  "instruction": "هنگام دیدن نشانهٔ مد چگونه می‌خوانیم؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "کلمه را نمی‌خوانیم",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "صدا را بسیار کوتاه می‌کنیم",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "صدا را کمی می‌کشیم",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    }
+                  ]
+                },
+                {
+                  "id": "quran_g3_exp_u2_l5_stage3",
+                  "type": "tap_correct",
+                  "instruction": "کدام واژه کلیدی با درس «نشانهٔ مد و کشش صدا» مرتبط است؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "مد",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "وقف",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "اخلاق",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "quran_g3_exp_u2_l5_stage4",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام جمله درباره «نشانهٔ مد و کشش صدا» درست است؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "opt1",
+                    "label": "سورهٔ قدر از شب بسیار ارزشمندی سخن می‌گوید که قرآن در آن نازل شده است.",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "opt2",
+                    "label": "نشانهٔ تشدید روی یک حرف نشان می‌دهد آن حرف محکم‌تر و با تکرار خوانده می‌شود.",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "opt3",
+                    "label": "نشانهٔ مد نشان می‌دهد صدا باید کمی کشیده‌تر خوانده شود.",
+                    "mediaId": "star",
+                    "audioId": "",
+                    "isCorrect": true
+                  }
+                ]
+              }
+            },
+            {
+              "id": "quran_g3_exp_u2_l6",
+              "levelNumber": 6,
+              "title": "وقف و آغاز دوباره",
+              "learningGoal": "آشنایی ساده با مکث در پایان آیه و آغاز درست خواندن",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک هم‌راستا با سرفصل کتاب رسمی وزارت آموزش‌وپرورش (chap.sch.ir)؛ نیازمند بازبینی نهایی",
+              "rewardCoins": 30,
+              "explanation": "در پایان آیه مکث می‌کنیم و سپس خواندن را از آغاز آیهٔ بعد ادامه می‌دهیم.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا با دانوک درس «وقف و آغاز دوباره» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "در پایان آیه مکث می‌کنیم و سپس خواندن را از آغاز آیهٔ بعد ادامه می‌دهیم.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "وقف و آغاز دوباره",
+                "subtitle": "آشنایی ساده با مکث در پایان آیه و آغاز درست خواندن",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "وقف و آغاز دوباره",
+                    "subLabel": "آشنایی ساده با مکث در پایان آیه و آغاز درست خواندن",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "در پایان آیه مکث می‌کنیم و سپس خواندن را از آغاز آیهٔ بعد ادامه می‌دهیم.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "واژه کلیدی",
+                    "subLabel": "وقف",
+                    "mediaId": "tree",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "quran_g3_exp_u2_l6_stage1",
+                  "type": "tap_correct",
+                  "instruction": "وقف یعنی چه؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "مکث کردن هنگام خواندن",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "دویدن هنگام خواندن",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "بستن کتاب",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                },
+                {
+                  "id": "quran_g3_exp_u2_l6_stage2",
+                  "type": "tap_correct",
+                  "instruction": "پس از پایان یک آیه چه می‌کنیم؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "همهٔ کلمه‌ها را حذف می‌کنیم",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "از وسط کلمه ادامه می‌دهیم",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "کمی مکث می‌کنیم",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    }
+                  ]
+                },
+                {
+                  "id": "quran_g3_exp_u2_l6_stage3",
+                  "type": "tap_correct",
+                  "instruction": "کدام واژه کلیدی با درس «وقف و آغاز دوباره» مرتبط است؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "تنوین",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "وقف",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "تشدید",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "quran_g3_exp_u2_l6_stage4",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام جمله درباره «وقف و آغاز دوباره» درست است؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "opt1",
+                    "label": "نشانهٔ تشدید روی یک حرف نشان می‌دهد آن حرف محکم‌تر و با تکرار خوانده می‌شود.",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "opt2",
+                    "label": "در پایان آیه مکث می‌کنیم و سپس خواندن را از آغاز آیهٔ بعد ادامه می‌دهیم.",
+                    "mediaId": "star",
+                    "audioId": "",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "opt3",
+                    "label": "تنوین در پایان کلمه خوانده می‌شود و صدای ن کوتاهی به پایان کلمه می‌دهد.",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "quran_g3_exp_u3",
+          "unitNumber": 3,
+          "title": "آموزش قرآن سوم | مسیر تکمیلی 3",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "سرفصل کتاب رسمی chap.sch.ir؛ محتوای تألیفی دانوک",
+          "levels": [
+            {
+              "id": "quran_g3_exp_u3_l1",
+              "levelNumber": 1,
+              "title": "سوره‌های فلق و ناس",
+              "learningGoal": "آشنایی کلی با مفهوم پناه بردن به خدا",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک هم‌راستا با سرفصل کتاب رسمی وزارت آموزش‌وپرورش (chap.sch.ir)؛ نیازمند بازبینی نهایی",
+              "rewardCoins": 30,
+              "explanation": "در سوره‌های فلق و ناس از خدا می‌خواهیم ما را از بدی‌ها حفظ کند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا با دانوک درس «سوره‌های فلق و ناس» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "در سوره‌های فلق و ناس از خدا می‌خواهیم ما را از بدی‌ها حفظ کند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "سوره‌های فلق و ناس",
+                "subtitle": "آشنایی کلی با مفهوم پناه بردن به خدا",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "سوره‌های فلق و ناس",
+                    "subLabel": "آشنایی کلی با مفهوم پناه بردن به خدا",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "در سوره‌های فلق و ناس از خدا می‌خواهیم ما را از بدی‌ها حفظ کند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "واژه کلیدی",
+                    "subLabel": "پناه",
+                    "mediaId": "tree",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "quran_g3_exp_u3_l1_stage1",
+                  "type": "tap_correct",
+                  "instruction": "در سوره‌های فلق و ناس به چه کسی پناه می‌بریم؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "خدا",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "دوستان",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "خودمان به تنهایی",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                },
+                {
+                  "id": "quran_g3_exp_u3_l1_stage2",
+                  "type": "tap_correct",
+                  "instruction": "پناه بردن به خدا یعنی چه؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "از همه دوری کردن",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "از خدا کمک و حفاظت خواستن",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "ترسیدن از یادگیری",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                },
+                {
+                  "id": "quran_g3_exp_u3_l1_stage3",
+                  "type": "tap_correct",
+                  "instruction": "کدام واژه کلیدی با درس «سوره‌های فلق و ناس» مرتبط است؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "روان‌خوانی",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "وقف",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "پناه",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "quran_g3_exp_u3_l1_stage4",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام جمله درباره «سوره‌های فلق و ناس» درست است؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "opt1",
+                    "label": "در سوره‌های فلق و ناس از خدا می‌خواهیم ما را از بدی‌ها حفظ کند.",
+                    "mediaId": "star",
+                    "audioId": "",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "opt2",
+                    "label": "نشانهٔ مد نشان می‌دهد صدا باید کمی کشیده‌تر خوانده شود.",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "opt3",
+                    "label": "سورهٔ قدر از شب بسیار ارزشمندی سخن می‌گوید که قرآن در آن نازل شده است.",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "quran_g3_exp_u3_l2",
+              "levelNumber": 2,
+              "title": "سورهٔ قدر و ارزش قرآن",
+              "learningGoal": "آشنایی کلی با شب قدر و ارزش قرآن",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک هم‌راستا با سرفصل کتاب رسمی وزارت آموزش‌وپرورش (chap.sch.ir)؛ نیازمند بازبینی نهایی",
+              "rewardCoins": 30,
+              "explanation": "سورهٔ قدر از شب بسیار ارزشمندی سخن می‌گوید که قرآن در آن نازل شده است.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا با دانوک درس «سورهٔ قدر و ارزش قرآن» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "سورهٔ قدر از شب بسیار ارزشمندی سخن می‌گوید که قرآن در آن نازل شده است.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "سورهٔ قدر و ارزش قرآن",
+                "subtitle": "آشنایی کلی با شب قدر و ارزش قرآن",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "سورهٔ قدر و ارزش قرآن",
+                    "subLabel": "آشنایی کلی با شب قدر و ارزش قرآن",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "سورهٔ قدر از شب بسیار ارزشمندی سخن می‌گوید که قرآن در آن نازل شده است.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "واژه کلیدی",
+                    "subLabel": "قدر",
+                    "mediaId": "tree",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "quran_g3_exp_u3_l2_stage1",
+                  "type": "tap_correct",
+                  "instruction": "سورهٔ قدر دربارهٔ چیست؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "شب ارزشمند نزول قرآن",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "فصل بهار",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "سفر به دریا",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                },
+                {
+                  "id": "quran_g3_exp_u3_l2_stage2",
+                  "type": "tap_correct",
+                  "instruction": "چرا شب قدر ارزشمند است؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "در آن بازی می‌کنیم",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "قرآن در آن نازل شده است",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "مدرسه تعطیل است",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                },
+                {
+                  "id": "quran_g3_exp_u3_l2_stage3",
+                  "type": "tap_correct",
+                  "instruction": "کدام واژه کلیدی با درس «سورهٔ قدر و ارزش قرآن» مرتبط است؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "مد",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "قدر",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "روان‌خوانی",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "quran_g3_exp_u3_l2_stage4",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام جمله درباره «سورهٔ قدر و ارزش قرآن» درست است؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "opt1",
+                    "label": "نشانهٔ مد نشان می‌دهد صدا باید کمی کشیده‌تر خوانده شود.",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "opt2",
+                    "label": "سورهٔ قدر از شب بسیار ارزشمندی سخن می‌گوید که قرآن در آن نازل شده است.",
+                    "mediaId": "star",
+                    "audioId": "",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "opt3",
+                    "label": "در سوره‌های فلق و ناس از خدا می‌خواهیم ما را از بدی‌ها حفظ کند.",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "quran_g3_exp_u3_l3",
+              "levelNumber": 3,
+              "title": "آداب خواندن و اخلاق قرآنی",
+              "learningGoal": "رعایت ادب هنگام خواندن و عمل به مهربانی و راستی",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک هم‌راستا با سرفصل کتاب رسمی وزارت آموزش‌وپرورش (chap.sch.ir)؛ نیازمند بازبینی نهایی",
+              "rewardCoins": 30,
+              "explanation": "هنگام خواندن قرآن با ادب گوش می‌دهیم و در زندگی راستگو و مهربان هستیم.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا با دانوک درس «آداب خواندن و اخلاق قرآنی» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "هنگام خواندن قرآن با ادب گوش می‌دهیم و در زندگی راستگو و مهربان هستیم.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "آداب خواندن و اخلاق قرآنی",
+                "subtitle": "رعایت ادب هنگام خواندن و عمل به مهربانی و راستی",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "آداب خواندن و اخلاق قرآنی",
+                    "subLabel": "رعایت ادب هنگام خواندن و عمل به مهربانی و راستی",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "هنگام خواندن قرآن با ادب گوش می‌دهیم و در زندگی راستگو و مهربان هستیم.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "واژه کلیدی",
+                    "subLabel": "اخلاق",
+                    "mediaId": "tree",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "quran_g3_exp_u3_l3_stage1",
+                  "type": "tap_correct",
+                  "instruction": "هنگام خواندن قرآن دیگران چه رفتاری درست است؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "مسخره کردن خواننده",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "با ادب گوش دادن",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "وسط خواندن سر و صدا کردن",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                },
+                {
+                  "id": "quran_g3_exp_u3_l3_stage2",
+                  "type": "tap_correct",
+                  "instruction": "کدام رفتار با اخلاق قرآنی سازگار است؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "دروغ و آزار",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "راستگویی و مهربانی",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "بی‌احترامی به دیگران",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                },
+                {
+                  "id": "quran_g3_exp_u3_l3_stage3",
+                  "type": "tap_correct",
+                  "instruction": "کدام واژه کلیدی با درس «آداب خواندن و اخلاق قرآنی» مرتبط است؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "تشدید",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "اخلاق",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "پناه",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "quran_g3_exp_u3_l3_stage4",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام جمله درباره «آداب خواندن و اخلاق قرآنی» درست است؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "opt1",
+                    "label": "هنگام خواندن قرآن با ادب گوش می‌دهیم و در زندگی راستگو و مهربان هستیم.",
+                    "mediaId": "star",
+                    "audioId": "",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "opt2",
+                    "label": "نشانهٔ مد نشان می‌دهد صدا باید کمی کشیده‌تر خوانده شود.",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "opt3",
+                    "label": "سورهٔ قدر از شب بسیار ارزشمندی سخن می‌گوید که قرآن در آن نازل شده است.",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
         }
       ]
     }
