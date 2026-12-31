@@ -217,6 +217,22 @@ class DanookViewModel(application: Application) : AndroidViewModel(application) 
         }
     }
 
+    /** Parent-gated (Parent Area) irreversible profile + data deletion. */
+    fun deleteProfile(profileId: Long) {
+        viewModelScope.launch {
+            val deleted = repository.deleteProfile(profileId)
+            if (deleted) {
+                val nextActiveId = repository.getOrCreateSettings().activeProfileId
+                if (nextActiveId > 0L) {
+                    repository.getProfileOnce(nextActiveId)?.let { profile ->
+                        _selectedGrade.value = profile.grade
+                    }
+                }
+                hapticHelper.lightTap()
+            }
+        }
+    }
+
     fun switchProfile(profileId: Long) {
         viewModelScope.launch {
             repository.switchActiveProfile(profileId)
@@ -405,6 +421,11 @@ class DanookViewModel(application: Application) : AndroidViewModel(application) 
     fun requestVipPurchase(sku: String) {
         viewModelScope.launch {
             val result = currentBillingRepository().purchaseVip(sku)
+            if (result is BillingResult.Success || result is BillingResult.AlreadyOwned) {
+                // Only a verified store success may unlock VIP.
+                val current = repository.getOrCreateSettings()
+                repository.updateSettings(current.copy(isVipUnlocked = true))
+            }
             _billingNotice.value = when (result) {
                 is BillingResult.GatewayNotActive -> result.messagePersian
                 is BillingResult.Error -> result.messagePersian
@@ -417,6 +438,10 @@ class DanookViewModel(application: Application) : AndroidViewModel(application) 
     fun requestRestorePurchases() {
         viewModelScope.launch {
             val result = currentBillingRepository().restorePurchases()
+            if (result is BillingResult.Success || result is BillingResult.AlreadyOwned) {
+                val current = repository.getOrCreateSettings()
+                repository.updateSettings(current.copy(isVipUnlocked = true))
+            }
             _billingNotice.value = when (result) {
                 is BillingResult.GatewayNotActive -> result.messagePersian
                 is BillingResult.Error -> result.messagePersian

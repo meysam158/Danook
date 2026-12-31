@@ -260,6 +260,7 @@ private fun DanookApp(vm: DanookViewModel = viewModel()) {
                             onSetDailyLimit = vm::setDailyLimitMinutes,
                             onSelectStore = vm::selectBillingStore,
                             onSwitchProfile = vm::switchProfile,
+                            onDeleteProfile = vm::deleteProfile,
                             onAddNewProfile = { showCreateProfile = true },
                             onPurchaseVip = vm::requestVipPurchase,
                             onRestorePurchases = vm::requestRestorePurchases,
