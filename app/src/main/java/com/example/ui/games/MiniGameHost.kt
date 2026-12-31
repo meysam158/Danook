@@ -16,9 +16,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.example.data.model.MiniGameConfig
-import com.example.ui.components.TactileButton
 import com.example.ui.theme.DanookPurple
-import com.example.ui.theme.DanookPurpleDark
 import com.example.ui.theme.InkDark
 import com.example.ui.theme.SoftBorder
 
@@ -42,7 +40,8 @@ enum class MiniGameType(val wireName: String) {
     TIMED_CHALLENGE("timed_challenge"),
     CHARACTER_RESCUE("character_rescue"),
     LAB_SIM("lab_sim"),
-    TIMELINE_MAP("timeline_map");
+    TIMELINE_MAP("timeline_map"),
+    UNSUPPORTED("unsupported");
 
     companion object {
         fun fromConfigType(raw: String): MiniGameType = when (raw.lowercase()) {
@@ -66,7 +65,7 @@ enum class MiniGameType(val wireName: String) {
             "character_rescue" -> CHARACTER_RESCUE
             "lab_sim" -> LAB_SIM
             "timeline_map" -> TIMELINE_MAP
-            else -> TAP_PICTURE
+            else -> UNSUPPORTED
         }
     }
 }
@@ -78,7 +77,7 @@ fun MiniGameHost(
 ) {
     when (MiniGameType.fromConfigType(config.type)) {
         MiniGameType.DRAG_DROP -> DragAndDropGame(config, callbacks)
-        MiniGameType.TAP_PICTURE -> TapCorrectPictureGame(config, callbacks)
+        MiniGameType.TAP_PICTURE -> VariedChoiceGame(config, callbacks)
         MiniGameType.MATCHING -> MatchingPairsGame(config, callbacks)
         MiniGameType.MEMORY_CARDS -> MemoryCardsGame(config, callbacks)
         MiniGameType.LETTER_TRACING -> LetterTracingGame(config, callbacks)
@@ -97,13 +96,15 @@ fun MiniGameHost(
         MiniGameType.CHARACTER_RESCUE -> CharacterRescueGame(config, callbacks)
         MiniGameType.LAB_SIM -> ComingSoonAdvancedModule(
             title = "آزمایشگاه و شبیه‌سازی علوم (به‌زودی)",
-            description = config.instruction.ifBlank { "این ماژول تعاملی برای پایه‌های چهارم تا ششم در نسخه بعدی فعال می‌شود." },
-            onContinue = callbacks::onGameWon
+            description = config.instruction.ifBlank { "این ماژول تعاملی برای پایه‌های چهارم تا ششم در نسخه بعدی فعال می‌شود." }
         )
         MiniGameType.TIMELINE_MAP -> ComingSoonAdvancedModule(
             title = "نقشه جغرافیا و خط زمان (به‌زودی)",
-            description = config.instruction.ifBlank { "این ماژول تعاملی برای پایه‌های چهارم تا ششم در نسخه بعدی فعال می‌شود." },
-            onContinue = callbacks::onGameWon
+            description = config.instruction.ifBlank { "این ماژول تعاملی برای پایه‌های چهارم تا ششم در نسخه بعدی فعال می‌شود." }
+        )
+        MiniGameType.UNSUPPORTED -> ComingSoonAdvancedModule(
+            title = "این بازی هنوز پشتیبانی نمی‌شود",
+            description = config.instruction.ifBlank { "این فعالیت پس از پیاده‌سازی و آزمون در نسخه بعدی فعال می‌شود." }
         )
     }
 }
@@ -111,8 +112,7 @@ fun MiniGameHost(
 @Composable
 private fun ComingSoonAdvancedModule(
     title: String,
-    description: String,
-    onContinue: () -> Unit
+    description: String
 ) {
     Surface(
         modifier = Modifier.fillMaxWidth(),
@@ -127,15 +127,12 @@ private fun ComingSoonAdvancedModule(
         ) {
             Text(title, style = MaterialTheme.typography.headlineMedium, color = DanookPurple, textAlign = TextAlign.Center)
             Text(description, style = MaterialTheme.typography.bodyMedium, color = InkDark, textAlign = TextAlign.Center)
-            TactileButton(
-                onClick = onContinue,
-                backgroundColor = DanookPurple,
-                borderColor = DanookPurpleDark,
-                minHeight = 56.dp,
-                modifier = Modifier.fillMaxWidth()
-            ) {
-                Text("بازگشت و ادامه", style = MaterialTheme.typography.labelLarge)
-            }
+            Text(
+                "این بازی هنوز آماده نیست و تا زمان تکمیل، امکان عبور از آن وجود ندارد.",
+                style = MaterialTheme.typography.bodySmall,
+                color = InkDark,
+                textAlign = TextAlign.Center
+            )
         }
     }
 }

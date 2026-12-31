@@ -2,14 +2,14 @@
   "grade": 1,
   "title": "پایه اول",
   "landTitle": "سرزمین اول: باغ دانه‌ها",
-  "status": "verified",
+  "status": "needs_review",
   "subjects": [
     {
       "id": "farsi",
       "title": "فارسی اول",
       "iconMediaId": "book",
       "colorKey": "pink",
-      "status": "verified",
+      "status": "needs_review",
       "units": [
         {
           "id": "fa_g1_u1",
@@ -28,7 +28,14 @@
               "status": "verified",
               "rewardCoins": 25,
               "explanation": "در این درس کودک با دیدن تصاویر مدرسه و شنیدن صداها آماده شروع نوشتن و خواندن می‌شود.",
-              "mediaIds": ["school", "book", "pencil", "bag", "sun", "apple"],
+              "mediaIds": [
+                "school",
+                "book",
+                "pencil",
+                "bag",
+                "sun",
+                "apple"
+              ],
               "storySlides": [
                 {
                   "id": "s1",
@@ -50,10 +57,30 @@
                 "subtitle": "روی هر تصویر بزن تا اسمش را بشنوی",
                 "audioId": "vo_fa_l1_teach",
                 "items": [
-                  { "label": "کتاب", "subLabel": "قصه می‌خوانیم", "mediaId": "book", "audioId": "vo_word_ketab" },
-                  { "label": "مداد", "subLabel": "خط می‌کشیم", "mediaId": "pencil", "audioId": "vo_word_medad" },
-                  { "label": "کیف", "subLabel": "وسایل را می‌گذاریم", "mediaId": "bag", "audioId": "vo_word_kif" },
-                  { "label": "سیب", "subLabel": "خوراکی سالم", "mediaId": "apple", "audioId": "vo_word_sib" }
+                  {
+                    "label": "کتاب",
+                    "subLabel": "قصه می‌خوانیم",
+                    "mediaId": "book",
+                    "audioId": "vo_word_ketab"
+                  },
+                  {
+                    "label": "مداد",
+                    "subLabel": "خط می‌کشیم",
+                    "mediaId": "pencil",
+                    "audioId": "vo_word_medad"
+                  },
+                  {
+                    "label": "کیف",
+                    "subLabel": "وسایل را می‌گذاریم",
+                    "mediaId": "bag",
+                    "audioId": "vo_word_kif"
+                  },
+                  {
+                    "label": "سیب",
+                    "subLabel": "خوراکی سالم",
+                    "mediaId": "apple",
+                    "audioId": "vo_word_sib"
+                  }
                 ]
               },
               "miniGames": [
@@ -64,10 +91,30 @@
                   "hint": "کتابی که پر از قصه‌های قشنگه!",
                   "audioId": "vo_fa_l1_g1",
                   "options": [
-                    { "id": "o1", "label": "توپ", "mediaId": "ball", "isCorrect": false },
-                    { "id": "o2", "label": "کتاب", "mediaId": "book", "isCorrect": true },
-                    { "id": "o3", "label": "درخت", "mediaId": "tree", "isCorrect": false },
-                    { "id": "o4", "label": "گل", "mediaId": "flower", "isCorrect": false }
+                    {
+                      "id": "o1",
+                      "label": "توپ",
+                      "mediaId": "ball",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "o2",
+                      "label": "کتاب",
+                      "mediaId": "book",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "o3",
+                      "label": "درخت",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "o4",
+                      "label": "گل",
+                      "mediaId": "flower",
+                      "isCorrect": false
+                    }
                   ]
                 },
                 {
@@ -77,9 +124,27 @@
                   "hint": "روی یکی از کارت‌های راست و بعد جفتش در چپ بزن.",
                   "audioId": "vo_fa_l1_g2",
                   "pairs": [
-                    { "id": "p1", "leftLabel": "مداد", "leftMediaId": "pencil", "rightLabel": "کتاب", "rightMediaId": "book" },
-                    { "id": "p2", "leftLabel": "سیب", "leftMediaId": "apple", "rightLabel": "درخت", "rightMediaId": "tree" },
-                    { "id": "p3", "leftLabel": "ماهی", "leftMediaId": "fish", "rightLabel": "آب", "rightMediaId": "water" }
+                    {
+                      "id": "p1",
+                      "leftLabel": "مداد",
+                      "leftMediaId": "pencil",
+                      "rightLabel": "کتاب",
+                      "rightMediaId": "book"
+                    },
+                    {
+                      "id": "p2",
+                      "leftLabel": "سیب",
+                      "leftMediaId": "apple",
+                      "rightLabel": "درخت",
+                      "rightMediaId": "tree"
+                    },
+                    {
+                      "id": "p3",
+                      "leftLabel": "ماهی",
+                      "leftMediaId": "fish",
+                      "rightLabel": "آب",
+                      "rightMediaId": "water"
+                    }
                   ]
                 },
                 {
@@ -90,9 +155,27 @@
                   "audioId": "vo_fa_l1_g3",
                   "targetValue": "سیب",
                   "options": [
-                    { "id": "o1", "label": "سیب", "mediaId": "apple", "audioId": "vo_word_sib", "isCorrect": true },
-                    { "id": "o2", "label": "خورشید", "mediaId": "sun", "audioId": "vo_word_khorshid", "isCorrect": false },
-                    { "id": "o3", "label": "پروانه", "mediaId": "butterfly", "audioId": "vo_word_parvaneh", "isCorrect": false }
+                    {
+                      "id": "o1",
+                      "label": "سیب",
+                      "mediaId": "apple",
+                      "audioId": "vo_word_sib",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "o2",
+                      "label": "خورشید",
+                      "mediaId": "sun",
+                      "audioId": "vo_word_khorshid",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "o3",
+                      "label": "پروانه",
+                      "mediaId": "butterfly",
+                      "audioId": "vo_word_parvaneh",
+                      "isCorrect": false
+                    }
                   ]
                 }
               ],
@@ -104,12 +187,36 @@
                 "audioId": "vo_fa_l1_final",
                 "targetValue": "ب",
                 "options": [
-                  { "id": "b1", "label": "ب", "isCorrect": true },
-                  { "id": "b2", "label": "م", "isCorrect": false },
-                  { "id": "b3", "label": "ب", "isCorrect": true },
-                  { "id": "b4", "label": "س", "isCorrect": false },
-                  { "id": "b5", "label": "ب", "isCorrect": true },
-                  { "id": "b6", "label": "آ", "isCorrect": false }
+                  {
+                    "id": "b1",
+                    "label": "ب",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "b2",
+                    "label": "م",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "b3",
+                    "label": "ب",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "b4",
+                    "label": "س",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "b5",
+                    "label": "ب",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "b6",
+                    "label": "آ",
+                    "isCorrect": false
+                  }
                 ]
               }
             },
@@ -122,7 +229,13 @@
               "status": "verified",
               "rewardCoins": 30,
               "explanation": "نشانه «آ» اولین حرفی است که بچه‌ها در نگاره‌ها با آن آشنا می‌شوند و مثل کلاه قشنگ روی سر الف می‌نشیند.",
-              "mediaIds": ["water", "apple", "sun", "star", "cloud"],
+              "mediaIds": [
+                "water",
+                "apple",
+                "sun",
+                "star",
+                "cloud"
+              ],
               "storySlides": [
                 {
                   "id": "s1",
@@ -144,10 +257,30 @@
                 "subtitle": "گوش کن و تکرار کن",
                 "audioId": "vo_fa_l2_teach",
                 "items": [
-                  { "label": "آب", "subLabel": "صدای اول: آ", "mediaId": "water", "audioId": "vo_word_ab" },
-                  { "label": "آفتاب", "subLabel": "صدای اول: آ", "mediaId": "sun", "audioId": "vo_word_aftab" },
-                  { "label": "آسمان", "subLabel": "صدای اول: آ", "mediaId": "cloud", "audioId": "vo_word_aseman" },
-                  { "label": "آناناس", "subLabel": "میوه شیرین", "mediaId": "apple", "audioId": "vo_word_sib" }
+                  {
+                    "label": "آب",
+                    "subLabel": "صدای اول: آ",
+                    "mediaId": "water",
+                    "audioId": "vo_word_ab"
+                  },
+                  {
+                    "label": "آفتاب",
+                    "subLabel": "صدای اول: آ",
+                    "mediaId": "sun",
+                    "audioId": "vo_word_aftab"
+                  },
+                  {
+                    "label": "آسمان",
+                    "subLabel": "صدای اول: آ",
+                    "mediaId": "cloud",
+                    "audioId": "vo_word_aseman"
+                  },
+                  {
+                    "label": "آناناس",
+                    "subLabel": "میوه شیرین",
+                    "mediaId": "apple",
+                    "audioId": "vo_word_sib"
+                  }
                 ]
               },
               "miniGames": [
@@ -166,14 +299,42 @@
                   "hint": "«آب» و «آفتاب» صدای اول‌شان «آ» است.",
                   "audioId": "vo_fa_l2_g2",
                   "baskets": [
-                    { "id": "b_aa", "label": "شروع با «آ»", "mediaId": "water" },
-                    { "id": "b_s", "label": "شروع با «س»", "mediaId": "apple" }
+                    {
+                      "id": "b_aa",
+                      "label": "شروع با «آ»",
+                      "mediaId": "water"
+                    },
+                    {
+                      "id": "b_s",
+                      "label": "شروع با «س»",
+                      "mediaId": "apple"
+                    }
                   ],
                   "options": [
-                    { "id": "d1", "label": "آب", "mediaId": "water", "basketId": "b_aa" },
-                    { "id": "d2", "label": "سیب", "mediaId": "apple", "basketId": "b_s" },
-                    { "id": "d3", "label": "آفتاب", "mediaId": "sun", "basketId": "b_aa" },
-                    { "id": "d4", "label": "ستاره", "mediaId": "star", "basketId": "b_s" }
+                    {
+                      "id": "d1",
+                      "label": "آب",
+                      "mediaId": "water",
+                      "basketId": "b_aa"
+                    },
+                    {
+                      "id": "d2",
+                      "label": "سیب",
+                      "mediaId": "apple",
+                      "basketId": "b_s"
+                    },
+                    {
+                      "id": "d3",
+                      "label": "آفتاب",
+                      "mediaId": "sun",
+                      "basketId": "b_aa"
+                    },
+                    {
+                      "id": "d4",
+                      "label": "ستاره",
+                      "mediaId": "star",
+                      "basketId": "b_s"
+                    }
                   ]
                 },
                 {
@@ -183,9 +344,27 @@
                   "hint": "روی دو کارت بزن و جای آن‌ها را یادت نگه دار.",
                   "audioId": "vo_fa_l2_g3",
                   "pairs": [
-                    { "id": "m1", "leftLabel": "آب", "leftMediaId": "water", "rightLabel": "آب", "rightMediaId": "water" },
-                    { "id": "m2", "leftLabel": "آفتاب", "leftMediaId": "sun", "rightLabel": "آفتاب", "rightMediaId": "sun" },
-                    { "id": "m3", "leftLabel": "ستاره", "leftMediaId": "star", "rightLabel": "ستاره", "rightMediaId": "star" }
+                    {
+                      "id": "m1",
+                      "leftLabel": "آب",
+                      "leftMediaId": "water",
+                      "rightLabel": "آب",
+                      "rightMediaId": "water"
+                    },
+                    {
+                      "id": "m2",
+                      "leftLabel": "آفتاب",
+                      "leftMediaId": "sun",
+                      "rightLabel": "آفتاب",
+                      "rightMediaId": "sun"
+                    },
+                    {
+                      "id": "m3",
+                      "leftLabel": "ستاره",
+                      "leftMediaId": "star",
+                      "rightLabel": "ستاره",
+                      "rightMediaId": "star"
+                    }
                   ]
                 }
               ],
@@ -197,12 +376,36 @@
                 "audioId": "vo_fa_l2_final",
                 "targetValue": "آ",
                 "options": [
-                  { "id": "b1", "label": "آ", "isCorrect": true },
-                  { "id": "b2", "label": "د", "isCorrect": false },
-                  { "id": "b3", "label": "آ", "isCorrect": true },
-                  { "id": "b4", "label": "ر", "isCorrect": false },
-                  { "id": "b5", "label": "آ", "isCorrect": true },
-                  { "id": "b6", "label": "ب", "isCorrect": false }
+                  {
+                    "id": "b1",
+                    "label": "آ",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "b2",
+                    "label": "د",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "b3",
+                    "label": "آ",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "b4",
+                    "label": "ر",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "b5",
+                    "label": "آ",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "b6",
+                    "label": "ب",
+                    "isCorrect": false
+                  }
                 ]
               }
             },
@@ -215,7 +418,12 @@
               "status": "verified",
               "rewardCoins": 35,
               "explanation": "ترکیب دو نشانه ساده «آ» و «ب» نخستین تجربه خواندن مستقل کودک است.",
-              "mediaIds": ["water", "bird", "house", "flower"],
+              "mediaIds": [
+                "water",
+                "bird",
+                "house",
+                "flower"
+              ],
               "storySlides": [
                 {
                   "id": "s1",
@@ -237,9 +445,24 @@
                 "subtitle": "از راست به چپ می‌خوانیم",
                 "audioId": "vo_fa_l3_teach",
                 "items": [
-                  { "label": "آ", "subLabel": "حرف اول", "mediaId": "sun", "audioId": "vo_letter_aa" },
-                  { "label": "ب", "subLabel": "حرف دوم", "mediaId": "bird", "audioId": "vo_letter_b" },
-                  { "label": "آب", "subLabel": "کلمه ساخته‌شده", "mediaId": "water", "audioId": "vo_word_ab" }
+                  {
+                    "label": "آ",
+                    "subLabel": "حرف اول",
+                    "mediaId": "sun",
+                    "audioId": "vo_letter_aa"
+                  },
+                  {
+                    "label": "ب",
+                    "subLabel": "حرف دوم",
+                    "mediaId": "bird",
+                    "audioId": "vo_letter_b"
+                  },
+                  {
+                    "label": "آب",
+                    "subLabel": "کلمه ساخته‌شده",
+                    "mediaId": "water",
+                    "audioId": "vo_word_ab"
+                  }
                 ]
               },
               "miniGames": [
@@ -250,7 +473,12 @@
                   "hint": "اول «آ» و بعد «ب» را بزن.",
                   "audioId": "vo_fa_l3_g1",
                   "targetValue": "آب",
-                  "letters": ["آ", "ب", "س", "م"],
+                  "letters": [
+                    "آ",
+                    "ب",
+                    "س",
+                    "م"
+                  ],
                   "mediaId": "water"
                 },
                 {
@@ -269,9 +497,24 @@
                   "audioId": "vo_fa_l3_g3",
                   "targetValue": "پرنده",
                   "options": [
-                    { "id": "o1", "label": "خانه", "mediaId": "house", "isCorrect": false },
-                    { "id": "o2", "label": "پرنده", "mediaId": "bird", "isCorrect": true },
-                    { "id": "o3", "label": "نان", "mediaId": "bread", "isCorrect": false }
+                    {
+                      "id": "o1",
+                      "label": "خانه",
+                      "mediaId": "house",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "o2",
+                      "label": "پرنده",
+                      "mediaId": "bird",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "o3",
+                      "label": "نان",
+                      "mediaId": "bread",
+                      "isCorrect": false
+                    }
                   ]
                 }
               ],
@@ -282,7 +525,13 @@
                 "hint": "ب + ا + ب + ا = بابا!",
                 "audioId": "vo_fa_l3_final",
                 "targetValue": "بابا",
-                "letters": ["ب", "ا", "ب", "ا", "د"],
+                "letters": [
+                  "ب",
+                  "ا",
+                  "ب",
+                  "ا",
+                  "د"
+                ],
                 "mediaId": "smile"
               }
             },
@@ -381,35 +630,677 @@
           "id": "fa_g1_u2",
           "unitNumber": 2,
           "title": "فصل ۲: نشانه‌های تازه (ب، م، س)",
-          "isFree": false,
-          "isPlayable": false,
+          "isFree": true,
+          "isPlayable": true,
           "status": "needs_review",
           "sourceRef": "chap.sch.ir — فارسی اول فصل ۲ (نیازمند بررسی توالی نشانه‌ها)",
           "levels": [
-            { "id": "fa_g1_u2_l1", "levelNumber": 1, "title": "نشانه ب و م", "learningGoal": "نیازمند بررسی نهایی ترتیب نشانه‌ها", "isPlayable": false, "status": "needs_review" },
-            { "id": "fa_g1_u2_l2", "levelNumber": 2, "title": "نشانه س و د", "learningGoal": "نیازمند بررسی نهایی", "isPlayable": false, "status": "needs_review" }
+            {
+              "id": "fa_g1_u2_l1",
+              "levelNumber": 1,
+              "title": "نشانه «ب» در واژه‌ها",
+              "learningGoal": "شنیدن و تشخیص صدای «ب» در آغاز و میان واژه",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "تألیف اختصاصی دانوک؛ نیازمند تطبیق با کتاب رسمی",
+              "rewardCoins": 25,
+              "explanation": "واژه بابا با نشانه ب آغاز می‌شود.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا در دانوک «نشانه «ب» در واژه‌ها» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "واژه بابا با نشانه ب آغاز می‌شود.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "نشانه «ب» در واژه‌ها",
+                "subtitle": "شنیدن و تشخیص صدای «ب» در آغاز و میان واژه",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "نشانه «ب» در واژه‌ها",
+                    "subLabel": "شنیدن و تشخیص صدای «ب» در آغاز و میان واژه",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "یادمان باشد",
+                    "subLabel": "واژه بابا با نشانه ب آغاز می‌شود.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "fa_g1_u2_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "کدام واژه با صدای «ب» آغاز می‌شود؟",
+                  "hint": "به آموزش نگاه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "بابا",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "سیب",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "آب",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "fa_g1_u2_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام واژه با صدای «ب» آغاز می‌شود؟",
+                "hint": "به آموزش نگاه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "بابا",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "سیب",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "آب",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fa_g1_u2_l2",
+              "levelNumber": 2,
+              "title": "نشانه «م» در واژه‌ها",
+              "learningGoal": "تشخیص صدای «م» و خواندن واژه ساده",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "تألیف اختصاصی دانوک؛ نیازمند تطبیق با کتاب رسمی",
+              "rewardCoins": 25,
+              "explanation": "ماه با صدای م شروع می‌شود.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا در دانوک «نشانه «م» در واژه‌ها» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "ماه با صدای م شروع می‌شود.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "نشانه «م» در واژه‌ها",
+                "subtitle": "تشخیص صدای «م» و خواندن واژه ساده",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "نشانه «م» در واژه‌ها",
+                    "subLabel": "تشخیص صدای «م» و خواندن واژه ساده",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "یادمان باشد",
+                    "subLabel": "ماه با صدای م شروع می‌شود.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "fa_g1_u2_l2_practice",
+                  "type": "tap_correct",
+                  "instruction": "کدام واژه با «م» آغاز می‌شود؟",
+                  "hint": "به آموزش نگاه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "ماه",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "نان",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "آب",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "fa_g1_u2_l2_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام واژه با «م» آغاز می‌شود؟",
+                "hint": "به آموزش نگاه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "ماه",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "نان",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "آب",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fa_g1_u2_l3",
+              "levelNumber": 3,
+              "title": "نشانه «س» در واژه‌ها",
+              "learningGoal": "تشخیص نشانه س در واژه‌های آشنا",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "تألیف اختصاصی دانوک؛ نیازمند تطبیق با کتاب رسمی",
+              "rewardCoins": 25,
+              "explanation": "سیب با نشانه س آغاز می‌شود.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا در دانوک «نشانه «س» در واژه‌ها» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "سیب با نشانه س آغاز می‌شود.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "نشانه «س» در واژه‌ها",
+                "subtitle": "تشخیص نشانه س در واژه‌های آشنا",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "نشانه «س» در واژه‌ها",
+                    "subLabel": "تشخیص نشانه س در واژه‌های آشنا",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "یادمان باشد",
+                    "subLabel": "سیب با نشانه س آغاز می‌شود.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "fa_g1_u2_l3_practice",
+                  "type": "tap_correct",
+                  "instruction": "کدام واژه با «س» آغاز می‌شود؟",
+                  "hint": "به آموزش نگاه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "سیب",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "باد",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "ماه",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "fa_g1_u2_l3_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام واژه با «س» آغاز می‌شود؟",
+                "hint": "به آموزش نگاه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "سیب",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "باد",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "ماه",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
           ]
         },
         {
           "id": "fa_g1_u3",
           "unitNumber": 3,
           "title": "فصل ۳: داستان‌های کوتاه من",
-          "isFree": false,
-          "isPlayable": false,
+          "isFree": true,
+          "isPlayable": true,
           "status": "needs_review",
           "sourceRef": "chap.sch.ir — فارسی اول فصل ۳ (نیازمند بررسی نهایی)",
           "levels": [
-            { "id": "fa_g1_u3_l1", "levelNumber": 1, "title": "خواندن جمله‌های ساده", "learningGoal": "نیازمند بررسی نهایی", "isPlayable": false, "status": "needs_review" }
+            {
+              "id": "fa_g1_u3_l1",
+              "levelNumber": 1,
+              "title": "خواندن واژه‌های ساده",
+              "learningGoal": "ترکیب نشانه‌های آشنا برای خواندن واژه",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "تألیف اختصاصی دانوک؛ نیازمند تطبیق با کتاب رسمی",
+              "rewardCoins": 25,
+              "explanation": "حروف وقتی درست کنار هم قرار بگیرند واژه می‌سازند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا در دانوک «خواندن واژه‌های ساده» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "حروف وقتی درست کنار هم قرار بگیرند واژه می‌سازند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "خواندن واژه‌های ساده",
+                "subtitle": "ترکیب نشانه‌های آشنا برای خواندن واژه",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "خواندن واژه‌های ساده",
+                    "subLabel": "ترکیب نشانه‌های آشنا برای خواندن واژه",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "یادمان باشد",
+                    "subLabel": "حروف وقتی درست کنار هم قرار بگیرند واژه می‌سازند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "fa_g1_u3_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "کدام گزینه یک واژه کامل است؟",
+                  "hint": "به آموزش نگاه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "بابا",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "ب ب",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "آ ا",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "fa_g1_u3_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام گزینه یک واژه کامل است؟",
+                "hint": "به آموزش نگاه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "بابا",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "ب ب",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "آ ا",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fa_g1_u3_l2",
+              "levelNumber": 2,
+              "title": "ساخت جمله کوتاه",
+              "learningGoal": "درک جمله ساده و ارتباط واژه‌ها",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "تألیف اختصاصی دانوک؛ نیازمند تطبیق با کتاب رسمی",
+              "rewardCoins": 25,
+              "explanation": "جمله کوتاه باید پیام روشن داشته باشد.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا در دانوک «ساخت جمله کوتاه» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "جمله کوتاه باید پیام روشن داشته باشد.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "ساخت جمله کوتاه",
+                "subtitle": "درک جمله ساده و ارتباط واژه‌ها",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "ساخت جمله کوتاه",
+                    "subLabel": "درک جمله ساده و ارتباط واژه‌ها",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "یادمان باشد",
+                    "subLabel": "جمله کوتاه باید پیام روشن داشته باشد.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "fa_g1_u3_l2_practice",
+                  "type": "tap_correct",
+                  "instruction": "کدام جمله معنی کامل دارد؟",
+                  "hint": "به آموزش نگاه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "بابا آمد.",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "بابا آ",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "آمد بابا؟",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "fa_g1_u3_l2_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام جمله معنی کامل دارد؟",
+                "hint": "به آموزش نگاه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "بابا آمد.",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "بابا آ",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "آمد بابا؟",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fa_g1_u3_l3",
+              "levelNumber": 3,
+              "title": "فهمیدن داستان",
+              "learningGoal": "پاسخ به پرسش ساده از متن شنیده‌شده",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "تألیف اختصاصی دانوک؛ نیازمند تطبیق با کتاب رسمی",
+              "rewardCoins": 25,
+              "explanation": "از رفتار شخصیت داستان می‌توان پیام آن را فهمید.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا در دانوک «فهمیدن داستان» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "از رفتار شخصیت داستان می‌توان پیام آن را فهمید.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "فهمیدن داستان",
+                "subtitle": "پاسخ به پرسش ساده از متن شنیده‌شده",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "فهمیدن داستان",
+                    "subLabel": "پاسخ به پرسش ساده از متن شنیده‌شده",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "یادمان باشد",
+                    "subLabel": "از رفتار شخصیت داستان می‌توان پیام آن را فهمید.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "fa_g1_u3_l3_practice",
+                  "type": "tap_correct",
+                  "instruction": "اگر سارا به دوستش کمک کرد، سارا چه رفتاری داشت؟",
+                  "hint": "به آموزش نگاه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "مهربانی",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "بی‌توجهی",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "دعوا",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "fa_g1_u3_l3_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: اگر سارا به دوستش کمک کرد، سارا چه رفتاری داشت؟",
+                "hint": "به آموزش نگاه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "مهربانی",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "بی‌توجهی",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "دعوا",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
           ]
         }
-      ]
+      ],
+      "bookCode": 103,
+      "officialBookUrl": "https://chap.sch.ir/books/14143",
+      "sourceRef": "کتاب رسمی فارسی اول، کد 103، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق"
     },
     {
       "id": "math",
       "title": "ریاضی اول",
       "iconMediaId": "number_3",
       "colorKey": "turquoise",
-      "status": "verified",
+      "status": "needs_review",
       "units": [
         {
           "id": "ma_g1_u1",
@@ -428,7 +1319,12 @@
               "status": "verified",
               "rewardCoins": 25,
               "explanation": "کودک با لمس هر شیء و شنیدن نام عدد، مفهوم شمارش یک‌به‌یک (تطابق یک به یک) را یاد می‌گیرد.",
-              "mediaIds": ["apple", "star", "ball", "train"],
+              "mediaIds": [
+                "apple",
+                "star",
+                "ball",
+                "train"
+              ],
               "storySlides": [
                 {
                   "id": "s1",
@@ -450,9 +1346,24 @@
                 "subtitle": "روی هر عدد بزن تا بشنوی",
                 "audioId": "vo_ma_l1_teach",
                 "items": [
-                  { "label": "۱ (یک)", "subLabel": "یک خورشید", "mediaId": "sun", "audioId": "vo_num_1" },
-                  { "label": "۲ (دو)", "subLabel": "دو پرنده", "mediaId": "bird", "audioId": "vo_num_2" },
-                  { "label": "۳ (سه)", "subLabel": "سه سیب", "mediaId": "apple", "audioId": "vo_num_3" }
+                  {
+                    "label": "۱ (یک)",
+                    "subLabel": "یک خورشید",
+                    "mediaId": "sun",
+                    "audioId": "vo_num_1"
+                  },
+                  {
+                    "label": "۲ (دو)",
+                    "subLabel": "دو پرنده",
+                    "mediaId": "bird",
+                    "audioId": "vo_num_2"
+                  },
+                  {
+                    "label": "۳ (سه)",
+                    "subLabel": "سه سیب",
+                    "mediaId": "apple",
+                    "audioId": "vo_num_3"
+                  }
                 ]
               },
               "miniGames": [
@@ -472,9 +1383,24 @@
                   "hint": "عدد دو مثل یک سرکج قشنگه!",
                   "audioId": "vo_ma_l1_g2",
                   "options": [
-                    { "id": "n1", "label": "۱", "mediaId": "number_1", "isCorrect": false },
-                    { "id": "n2", "label": "۲", "mediaId": "number_2", "isCorrect": true },
-                    { "id": "n3", "label": "۳", "mediaId": "number_3", "isCorrect": false }
+                    {
+                      "id": "n1",
+                      "label": "۱",
+                      "mediaId": "number_1",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "n2",
+                      "label": "۲",
+                      "mediaId": "number_2",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "n3",
+                      "label": "۳",
+                      "mediaId": "number_3",
+                      "isCorrect": false
+                    }
                   ]
                 },
                 {
@@ -484,9 +1410,27 @@
                   "hint": "هر عدد دو تا کارت هم‌شکل دارد.",
                   "audioId": "vo_ma_l1_g3",
                   "pairs": [
-                    { "id": "p1", "leftLabel": "۱", "leftMediaId": "number_1", "rightLabel": "۱", "rightMediaId": "number_1" },
-                    { "id": "p2", "leftLabel": "۲", "leftMediaId": "number_2", "rightLabel": "۲", "rightMediaId": "number_2" },
-                    { "id": "p3", "leftLabel": "۳", "leftMediaId": "number_3", "rightLabel": "۳", "rightMediaId": "number_3" }
+                    {
+                      "id": "p1",
+                      "leftLabel": "۱",
+                      "leftMediaId": "number_1",
+                      "rightLabel": "۱",
+                      "rightMediaId": "number_1"
+                    },
+                    {
+                      "id": "p2",
+                      "leftLabel": "۲",
+                      "leftMediaId": "number_2",
+                      "rightLabel": "۲",
+                      "rightMediaId": "number_2"
+                    },
+                    {
+                      "id": "p3",
+                      "leftLabel": "۳",
+                      "leftMediaId": "number_3",
+                      "rightLabel": "۳",
+                      "rightMediaId": "number_3"
+                    }
                   ]
                 }
               ],
@@ -496,7 +1440,11 @@
                 "instruction": "واگن‌های قطار را از کوچک به بزرگ بچین!",
                 "hint": "اول ۱، بعد ۲ و آخر ۳!",
                 "audioId": "vo_ma_l1_final",
-                "numbers": [3, 1, 2],
+                "numbers": [
+                  3,
+                  1,
+                  2
+                ],
                 "ascending": true
               }
             },
@@ -509,7 +1457,12 @@
               "status": "verified",
               "rewardCoins": 30,
               "explanation": "تسلط بر شمارش و ترتیب عددهای ۱ تا ۵ پایه درک جمع و تفریق در فصل‌های بعدی است.",
-              "mediaIds": ["star", "ball", "train", "flower"],
+              "mediaIds": [
+                "star",
+                "ball",
+                "train",
+                "flower"
+              ],
               "storySlides": [
                 {
                   "id": "s1",
@@ -531,8 +1484,18 @@
                 "subtitle": "یک دست کامل ۵ انگشت دارد!",
                 "audioId": "vo_ma_l2_teach",
                 "items": [
-                  { "label": "۴ (چهار)", "subLabel": "چهار گل", "mediaId": "number_4", "audioId": "vo_num_4" },
-                  { "label": "۵ (پنج)", "subLabel": "پنج ستاره", "mediaId": "number_5", "audioId": "vo_num_5" }
+                  {
+                    "label": "۴ (چهار)",
+                    "subLabel": "چهار گل",
+                    "mediaId": "number_4",
+                    "audioId": "vo_num_4"
+                  },
+                  {
+                    "label": "۵ (پنج)",
+                    "subLabel": "پنج ستاره",
+                    "mediaId": "number_5",
+                    "audioId": "vo_num_5"
+                  }
                 ]
               },
               "miniGames": [
@@ -551,7 +1514,13 @@
                   "instruction": "واگن‌ها را از ۱ تا ۵ مرتب کن!",
                   "hint": "از کوچک‌ترین عدد شروع کن.",
                   "audioId": "vo_ma_l2_g2",
-                  "numbers": [4, 2, 5, 1, 3],
+                  "numbers": [
+                    4,
+                    2,
+                    5,
+                    1,
+                    3
+                  ],
                   "ascending": true
                 },
                 {
@@ -561,14 +1530,42 @@
                   "hint": "۱ و ۲ کوچک‌تر از ۳ هستند، ۴ و ۵ بزرگ‌تر از ۳!",
                   "audioId": "vo_ma_l2_g3",
                   "baskets": [
-                    { "id": "b_small", "label": "کوچک‌تر از ۳", "mediaId": "number_1" },
-                    { "id": "b_big", "label": "بزرگ‌تر از ۳", "mediaId": "number_5" }
+                    {
+                      "id": "b_small",
+                      "label": "کوچک‌تر از ۳",
+                      "mediaId": "number_1"
+                    },
+                    {
+                      "id": "b_big",
+                      "label": "بزرگ‌تر از ۳",
+                      "mediaId": "number_5"
+                    }
                   ],
                   "options": [
-                    { "id": "d1", "label": "۱", "mediaId": "number_1", "basketId": "b_small" },
-                    { "id": "d2", "label": "۲", "mediaId": "number_2", "basketId": "b_small" },
-                    { "id": "d3", "label": "۴", "mediaId": "number_4", "basketId": "b_big" },
-                    { "id": "d4", "label": "۵", "mediaId": "number_5", "basketId": "b_big" }
+                    {
+                      "id": "d1",
+                      "label": "۱",
+                      "mediaId": "number_1",
+                      "basketId": "b_small"
+                    },
+                    {
+                      "id": "d2",
+                      "label": "۲",
+                      "mediaId": "number_2",
+                      "basketId": "b_small"
+                    },
+                    {
+                      "id": "d3",
+                      "label": "۴",
+                      "mediaId": "number_4",
+                      "basketId": "b_big"
+                    },
+                    {
+                      "id": "d4",
+                      "label": "۵",
+                      "mediaId": "number_5",
+                      "basketId": "b_big"
+                    }
                   ]
                 }
               ],
@@ -580,12 +1577,36 @@
                 "audioId": "vo_ma_l2_final",
                 "targetValue": "۵",
                 "options": [
-                  { "id": "b1", "label": "۵", "isCorrect": true },
-                  { "id": "b2", "label": "۲", "isCorrect": false },
-                  { "id": "b3", "label": "۴", "isCorrect": false },
-                  { "id": "b4", "label": "۵", "isCorrect": true },
-                  { "id": "b5", "label": "۳", "isCorrect": false },
-                  { "id": "b6", "label": "۵", "isCorrect": true }
+                  {
+                    "id": "b1",
+                    "label": "۵",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "b2",
+                    "label": "۲",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "b3",
+                    "label": "۴",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "b4",
+                    "label": "۵",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "b5",
+                    "label": "۳",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "b6",
+                    "label": "۵",
+                    "isCorrect": true
+                  }
                 ]
               }
             },
@@ -598,7 +1619,13 @@
               "status": "verified",
               "rewardCoins": 35,
               "explanation": "فروشگاه بازی دانوک جمع ساده عددهای ۱ تا ۵ را در موقعیت واقعی و شاد تمرین می‌دهد.",
-              "mediaIds": ["cookie", "milk", "flower", "ball", "teddy"],
+              "mediaIds": [
+                "cookie",
+                "milk",
+                "flower",
+                "ball",
+                "teddy"
+              ],
               "storySlides": [
                 {
                   "id": "s1",
@@ -620,9 +1647,24 @@
                 "subtitle": "دو تا سکه ۱ + یک سکه ۲ = ۴ سکه",
                 "audioId": "vo_ma_l3_teach",
                 "items": [
-                  { "label": "کلوچه", "subLabel": "۳ سکه", "mediaId": "cookie", "audioId": "vo_word_cookie" },
-                  { "label": "شیر", "subLabel": "۴ سکه", "mediaId": "milk", "audioId": "vo_word_milk" },
-                  { "label": "توپ", "subLabel": "۵ سکه", "mediaId": "ball", "audioId": "vo_word_ball" }
+                  {
+                    "label": "کلوچه",
+                    "subLabel": "۳ سکه",
+                    "mediaId": "cookie",
+                    "audioId": "vo_word_cookie"
+                  },
+                  {
+                    "label": "شیر",
+                    "subLabel": "۴ سکه",
+                    "mediaId": "milk",
+                    "audioId": "vo_word_milk"
+                  },
+                  {
+                    "label": "توپ",
+                    "subLabel": "۵ سکه",
+                    "mediaId": "ball",
+                    "audioId": "vo_word_ball"
+                  }
                 ]
               },
               "miniGames": [
@@ -633,9 +1675,27 @@
                   "hint": "شکل‌ها و رنگ‌های مشابه را جفت کن.",
                   "audioId": "vo_ma_l3_g1",
                   "pairs": [
-                    { "id": "p1", "leftLabel": "گل", "leftMediaId": "flower", "rightLabel": "پروانه", "rightMediaId": "butterfly" },
-                    { "id": "p2", "leftLabel": "شیر", "leftMediaId": "milk", "rightLabel": "کلوچه", "rightMediaId": "cookie" },
-                    { "id": "p3", "leftLabel": "خورشید", "leftMediaId": "sun", "rightLabel": "ابر", "rightMediaId": "cloud" }
+                    {
+                      "id": "p1",
+                      "leftLabel": "گل",
+                      "leftMediaId": "flower",
+                      "rightLabel": "پروانه",
+                      "rightMediaId": "butterfly"
+                    },
+                    {
+                      "id": "p2",
+                      "leftLabel": "شیر",
+                      "leftMediaId": "milk",
+                      "rightLabel": "کلوچه",
+                      "rightMediaId": "cookie"
+                    },
+                    {
+                      "id": "p3",
+                      "leftLabel": "خورشید",
+                      "leftMediaId": "sun",
+                      "rightLabel": "ابر",
+                      "rightMediaId": "cloud"
+                    }
                   ]
                 },
                 {
@@ -647,7 +1707,12 @@
                   "targetValue": "کلوچه خوشمزه",
                   "targetNumber": 3,
                   "mediaId": "cookie",
-                  "shopCoins": [1, 1, 2, 3]
+                  "shopCoins": [
+                    1,
+                    1,
+                    2,
+                    3
+                  ]
                 },
                 {
                   "id": "ma_l3_g3",
@@ -655,7 +1720,12 @@
                   "instruction": "قطار را از بزرگ به کوچک بچین!",
                   "hint": "این بار از ۴ شروع کن و به سمت ۱ برو.",
                   "audioId": "vo_ma_l3_g3",
-                  "numbers": [2, 4, 1, 3],
+                  "numbers": [
+                    2,
+                    4,
+                    1,
+                    3
+                  ],
                   "ascending": false
                 }
               ],
@@ -668,7 +1738,13 @@
                 "targetValue": "خرس مهربان",
                 "targetNumber": 5,
                 "mediaId": "teddy",
-                "shopCoins": [1, 2, 2, 3, 1]
+                "shopCoins": [
+                  1,
+                  2,
+                  2,
+                  3,
+                  1
+                ]
               }
             },
             {
@@ -771,17 +1847,232 @@
         {
           "id": "ma_g1_u2",
           "unitNumber": 2,
-          "title": "فصل ۲: جمع و تفریق (به‌زودی)",
-          "isFree": false,
-          "isPlayable": false,
+          "title": "فصل ۲: جمع و تفریق",
+          "isFree": true,
+          "isPlayable": true,
           "status": "needs_review",
           "sourceRef": "chap.sch.ir — ریاضی اول فصل ۲ (نیازمند بررسی نهایی)",
           "levels": [
-            { "id": "ma_g1_u2_l1", "levelNumber": 1, "title": "جمع با انگشت‌ها", "learningGoal": "نیازمند بررسی نهایی", "isPlayable": false, "status": "needs_review" },
-            { "id": "ma_g1_u2_l2", "levelNumber": 2, "title": "تفریق داستانی", "learningGoal": "نیازمند بررسی نهایی", "isPlayable": false, "status": "needs_review" }
+            {
+              "id": "ma_g1_u2_l1",
+              "levelNumber": 1,
+              "title": "جمع با انگشت‌ها",
+              "learningGoal": "ترکیب دو گروه کوچک برای به‌دست آوردن جمع",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "تألیف اختصاصی دانوک؛ نیازمند تطبیق با کتاب رسمی",
+              "rewardCoins": 25,
+              "explanation": "دو شیء و یک شیء روی هم سه شیء می‌شود.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا در دانوک «جمع با انگشت‌ها» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "دو شیء و یک شیء روی هم سه شیء می‌شود.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "جمع با انگشت‌ها",
+                "subtitle": "ترکیب دو گروه کوچک برای به‌دست آوردن جمع",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "جمع با انگشت‌ها",
+                    "subLabel": "ترکیب دو گروه کوچک برای به‌دست آوردن جمع",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "یادمان باشد",
+                    "subLabel": "دو شیء و یک شیء روی هم سه شیء می‌شود.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "ma_g1_u2_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "۲ سیب و ۱ سیب روی هم چند سیب است؟",
+                  "hint": "به آموزش نگاه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "۳",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "۲",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "۴",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "ma_g1_u2_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: ۲ سیب و ۱ سیب روی هم چند سیب است؟",
+                "hint": "به آموزش نگاه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "۳",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "۲",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "۴",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ma_g1_u2_l2",
+              "levelNumber": 2,
+              "title": "تفریق داستانی",
+              "learningGoal": "برداشتن چند شیء از یک گروه کوچک",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "تألیف اختصاصی دانوک؛ نیازمند تطبیق با کتاب رسمی",
+              "rewardCoins": 25,
+              "explanation": "با برداشتن یک توپ از چهار توپ، سه توپ می‌ماند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا در دانوک «تفریق داستانی» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "با برداشتن یک توپ از چهار توپ، سه توپ می‌ماند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "تفریق داستانی",
+                "subtitle": "برداشتن چند شیء از یک گروه کوچک",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "تفریق داستانی",
+                    "subLabel": "برداشتن چند شیء از یک گروه کوچک",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "یادمان باشد",
+                    "subLabel": "با برداشتن یک توپ از چهار توپ، سه توپ می‌ماند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "ma_g1_u2_l2_practice",
+                  "type": "tap_correct",
+                  "instruction": "۴ توپ داشتیم و ۱ توپ را دادیم؛ چند توپ ماند؟",
+                  "hint": "به آموزش نگاه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "۳",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "۲",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "۵",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "ma_g1_u2_l2_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: ۴ توپ داشتیم و ۱ توپ را دادیم؛ چند توپ ماند؟",
+                "hint": "به آموزش نگاه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "۳",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "۲",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "۵",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
           ]
         }
-      ]
+      ],
+      "bookCode": 105,
+      "officialBookUrl": "https://chap.sch.ir/books/14145",
+      "sourceRef": "کتاب رسمی ریاضی اول، کد 105، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق"
     },
     {
       "id": "science",
@@ -789,20 +2080,342 @@
       "iconMediaId": "tree",
       "colorKey": "green",
       "status": "needs_review",
-      "sourceRef": "chap.sch.ir — علوم اول دبستان (نیازمند بررسی نهایی)",
+      "sourceRef": "کتاب رسمی علوم اول، کد 106، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
       "units": [
         {
           "id": "sc_g1_u1",
           "unitNumber": 1,
-          "title": "زنگ علوم: دنیای زنده (به‌زودی)",
+          "title": "زنگ علوم: دنیای زنده",
           "isFree": true,
-          "isPlayable": false,
+          "isPlayable": true,
           "status": "needs_review",
           "levels": [
-            { "id": "sc_g1_u1_l1", "levelNumber": 1, "title": "گیاهان و حیوانات باغ", "learningGoal": "نیازمند بررسی نهایی", "isPlayable": false, "status": "needs_review" }
+            {
+              "id": "sc_g1_u1_l1",
+              "levelNumber": 1,
+              "title": "گیاهان زنده‌اند",
+              "learningGoal": "شناخت نیازهای ابتدایی گیاه",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "تألیف اختصاصی دانوک؛ نیازمند تطبیق با کتاب رسمی",
+              "rewardCoins": 25,
+              "explanation": "گیاه برای رشد به آب، نور و هوا نیاز دارد.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا در دانوک «گیاهان زنده‌اند» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "گیاه برای رشد به آب، نور و هوا نیاز دارد.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "گیاهان زنده‌اند",
+                "subtitle": "شناخت نیازهای ابتدایی گیاه",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "گیاهان زنده‌اند",
+                    "subLabel": "شناخت نیازهای ابتدایی گیاه",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "یادمان باشد",
+                    "subLabel": "گیاه برای رشد به آب، نور و هوا نیاز دارد.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "sc_g1_u1_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "گیاه برای رشد به کدام مورد نیاز دارد؟",
+                  "hint": "به آموزش نگاه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "آب",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "سنگ",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "اسباب‌بازی",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "sc_g1_u1_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: گیاه برای رشد به کدام مورد نیاز دارد؟",
+                "hint": "به آموزش نگاه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "آب",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "سنگ",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "اسباب‌بازی",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "sc_g1_u1_l2",
+              "levelNumber": 2,
+              "title": "جانوران و نیازهایشان",
+              "learningGoal": "شناخت نیازهای جانداران",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "تألیف اختصاصی دانوک؛ نیازمند تطبیق با کتاب رسمی",
+              "rewardCoins": 25,
+              "explanation": "ماهی جانوری آبزی است.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا در دانوک «جانوران و نیازهایشان» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "ماهی جانوری آبزی است.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "جانوران و نیازهایشان",
+                "subtitle": "شناخت نیازهای جانداران",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "جانوران و نیازهایشان",
+                    "subLabel": "شناخت نیازهای جانداران",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "یادمان باشد",
+                    "subLabel": "ماهی جانوری آبزی است.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "sc_g1_u1_l2_practice",
+                  "type": "tap_correct",
+                  "instruction": "ماهی بیشتر در کجا زندگی می‌کند؟",
+                  "hint": "به آموزش نگاه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "آب",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "روی درخت خشک",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "داخل خاک",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "sc_g1_u1_l2_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: ماهی بیشتر در کجا زندگی می‌کند؟",
+                "hint": "به آموزش نگاه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "آب",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "روی درخت خشک",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "داخل خاک",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "sc_g1_u1_l3",
+              "levelNumber": 3,
+              "title": "پاکیزگی محیط",
+              "learningGoal": "تشخیص رفتار درست در طبیعت",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "تألیف اختصاصی دانوک؛ نیازمند تطبیق با کتاب رسمی",
+              "rewardCoins": 25,
+              "explanation": "با مراقبت از گیاهان و پاکیزگی، محیط سالم می‌ماند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا در دانوک «پاکیزگی محیط» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "با مراقبت از گیاهان و پاکیزگی، محیط سالم می‌ماند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "پاکیزگی محیط",
+                "subtitle": "تشخیص رفتار درست در طبیعت",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "پاکیزگی محیط",
+                    "subLabel": "تشخیص رفتار درست در طبیعت",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "یادمان باشد",
+                    "subLabel": "با مراقبت از گیاهان و پاکیزگی، محیط سالم می‌ماند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "sc_g1_u1_l3_practice",
+                  "type": "tap_correct",
+                  "instruction": "کدام کار به باغ کمک می‌کند؟",
+                  "hint": "به آموزش نگاه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "زباله را در سطل بیندازیم.",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "گل‌ها را لگد کنیم.",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "شاخه‌ها را بشکنیم.",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "sc_g1_u1_l3_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام کار به باغ کمک می‌کند؟",
+                "hint": "به آموزش نگاه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "زباله را در سطل بیندازیم.",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "گل‌ها را لگد کنیم.",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "شاخه‌ها را بشکنیم.",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
           ]
         }
-      ]
+      ],
+      "bookCode": 106,
+      "officialBookUrl": "https://chap.sch.ir/books/14146"
     },
     {
       "id": "quran",
@@ -810,20 +2423,687 @@
       "iconMediaId": "star",
       "colorKey": "purple",
       "status": "needs_review",
-      "sourceRef": "chap.sch.ir — قرآن و هدیه‌های آسمان اول دبستان (نیازمند بررسی نهایی)",
+      "sourceRef": "کتاب رسمی قرآن و هدیه‌ها، کد 101، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
       "units": [
         {
           "id": "qr_g1_u1",
           "unitNumber": 1,
-          "title": "با یاد خدا (به‌زودی)",
+          "title": "با یاد خدا",
           "isFree": true,
-          "isPlayable": false,
+          "isPlayable": true,
           "status": "needs_review",
           "levels": [
-            { "id": "qr_g1_u1_l1", "levelNumber": 1, "title": "مهربانی با هم", "learningGoal": "نیازمند بررسی نهایی", "isPlayable": false, "status": "needs_review" }
+            {
+              "id": "qr_g1_u1_l1",
+              "levelNumber": 1,
+              "title": "مهربانی با هم",
+              "learningGoal": "شناخت رفتار مهربانانه در کلاس",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "تألیف اختصاصی دانوک؛ نیازمند تطبیق با کتاب رسمی",
+              "rewardCoins": 25,
+              "explanation": "کمک و همدلی رفتار پسندیده است.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا در دانوک «مهربانی با هم» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "کمک و همدلی رفتار پسندیده است.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "مهربانی با هم",
+                "subtitle": "شناخت رفتار مهربانانه در کلاس",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "مهربانی با هم",
+                    "subLabel": "شناخت رفتار مهربانانه در کلاس",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "یادمان باشد",
+                    "subLabel": "کمک و همدلی رفتار پسندیده است.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "qr_g1_u1_l1_practice",
+                  "type": "tap_correct",
+                  "instruction": "اگر دوستی زمین خورد چه کنیم؟",
+                  "hint": "به آموزش نگاه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "کمکش کنیم.",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "به او بخندیم.",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "از کنارش رد شویم.",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "qr_g1_u1_l1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: اگر دوستی زمین خورد چه کنیم؟",
+                "hint": "به آموزش نگاه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "کمکش کنیم.",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "به او بخندیم.",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "از کنارش رد شویم.",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "qr_g1_u1_l2",
+              "levelNumber": 2,
+              "title": "سپاس از نعمت‌ها",
+              "learningGoal": "شناخت راه ساده شکرگزاری",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "تألیف اختصاصی دانوک؛ نیازمند تطبیق با کتاب رسمی",
+              "rewardCoins": 25,
+              "explanation": "استفاده درست از نعمت‌ها نشانه سپاسگزاری است.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا در دانوک «سپاس از نعمت‌ها» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "استفاده درست از نعمت‌ها نشانه سپاسگزاری است.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "سپاس از نعمت‌ها",
+                "subtitle": "شناخت راه ساده شکرگزاری",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "سپاس از نعمت‌ها",
+                    "subLabel": "شناخت راه ساده شکرگزاری",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "یادمان باشد",
+                    "subLabel": "استفاده درست از نعمت‌ها نشانه سپاسگزاری است.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "qr_g1_u1_l2_practice",
+                  "type": "tap_correct",
+                  "instruction": "برای سپاس از نعمت آب چه کنیم؟",
+                  "hint": "به آموزش نگاه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "آب را هدر ندهیم.",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "شیر آب را باز بگذاریم.",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "آب را کثیف کنیم.",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "qr_g1_u1_l2_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: برای سپاس از نعمت آب چه کنیم؟",
+                "hint": "به آموزش نگاه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "آب را هدر ندهیم.",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "شیر آب را باز بگذاریم.",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "آب را کثیف کنیم.",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "qr_g1_u1_l3",
+              "levelNumber": 3,
+              "title": "راستگویی",
+              "learningGoal": "تمرین گفتن حقیقت",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "تألیف اختصاصی دانوک؛ نیازمند تطبیق با کتاب رسمی",
+              "rewardCoins": 25,
+              "explanation": "راستگویی به حل درست مشکل کمک می‌کند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا در دانوک «راستگویی» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "راستگویی به حل درست مشکل کمک می‌کند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "راستگویی",
+                "subtitle": "تمرین گفتن حقیقت",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "راستگویی",
+                    "subLabel": "تمرین گفتن حقیقت",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "یادمان باشد",
+                    "subLabel": "راستگویی به حل درست مشکل کمک می‌کند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "qr_g1_u1_l3_practice",
+                  "type": "tap_correct",
+                  "instruction": "اگر لیوانی را ناخواسته شکستیم چه کنیم؟",
+                  "hint": "به آموزش نگاه کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "correct",
+                      "label": "راستش را بگوییم.",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "wrong1",
+                      "label": "دیگری را متهم کنیم.",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "wrong2",
+                      "label": "پنهان‌کاری کنیم.",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "qr_g1_u1_l3_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: اگر لیوانی را ناخواسته شکستیم چه کنیم؟",
+                "hint": "به آموزش نگاه کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "correct",
+                    "label": "راستش را بگوییم.",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "wrong1",
+                    "label": "دیگری را متهم کنیم.",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "wrong2",
+                    "label": "پنهان‌کاری کنیم.",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "bookCode": 101,
+      "officialBookUrl": "https://chap.sch.ir/books/14142"
+    },
+    {
+      "id": "writing",
+      "title": "نگارش فارسی اول",
+      "iconMediaId": "book",
+      "colorKey": "pink",
+      "status": "needs_review",
+      "bookCode": 104,
+      "officialBookUrl": "https://chap.sch.ir/books/14144",
+      "sourceRef": "کتاب رسمی نگارش فارسی اول، کد ۱۰۴، سال ۱۴۰۵–۱۴۰۶؛ محتوای تمرینی دانوک نیازمند تطبیق",
+      "units": [
+        {
+          "id": "writing_g1_u1",
+          "unitNumber": 1,
+          "title": "آمادگی نوشتن",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "کتاب نگارش فارسی اول",
+          "levels": [
+            {
+              "id": "writing_g1_extra1",
+              "levelNumber": 1,
+              "title": "شکل و صدای نشانه",
+              "learningGoal": "پیوند نشانه و صدا",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق با کتاب رسمی ۱۴۰۵–۱۴۰۶",
+              "rewardCoins": 30,
+              "explanation": "ماه با صدای م شروع می‌شود.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "در این درس با «شکل و صدای نشانه» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "ماه با صدای م شروع می‌شود.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "شکل و صدای نشانه",
+                "subtitle": "پیوند نشانه و صدا",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "شکل و صدای نشانه",
+                    "subLabel": "پیوند نشانه و صدا",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته",
+                    "subLabel": "ماه با صدای م شروع می‌شود.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "writing_g1_extra1_practice",
+                  "type": "tap_correct",
+                  "instruction": "کدام واژه با صدای «م» آغاز می‌شود؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "a",
+                      "label": "ماه",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "b",
+                      "label": "سیب",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "c",
+                      "label": "باد",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "writing_g1_extra1_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام واژه با صدای «م» آغاز می‌شود؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "ماه",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "b",
+                    "label": "سیب",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "c",
+                    "label": "باد",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "writing_g1_extra2",
+              "levelNumber": 2,
+              "title": "واژه‌سازی",
+              "learningGoal": "ترکیب نشانه‌ها",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق با کتاب رسمی ۱۴۰۵–۱۴۰۶",
+              "rewardCoins": 30,
+              "explanation": "حروف وقتی درست کنار هم قرار بگیرند واژه می‌سازند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "در این درس با «واژه‌سازی» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "حروف وقتی درست کنار هم قرار بگیرند واژه می‌سازند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "واژه‌سازی",
+                "subtitle": "ترکیب نشانه‌ها",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "واژه‌سازی",
+                    "subLabel": "ترکیب نشانه‌ها",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته",
+                    "subLabel": "حروف وقتی درست کنار هم قرار بگیرند واژه می‌سازند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "writing_g1_extra2_practice",
+                  "type": "tap_correct",
+                  "instruction": "کدام گزینه یک واژه کامل است؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "a",
+                      "label": "بابا",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "b",
+                      "label": "ب ب",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "c",
+                      "label": "آ ا",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "writing_g1_extra2_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام گزینه یک واژه کامل است؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "بابا",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "b",
+                    "label": "ب ب",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "c",
+                    "label": "آ ا",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "writing_g1_extra3",
+              "levelNumber": 3,
+              "title": "جمله‌نویسی آغازین",
+              "learningGoal": "درک و ساخت جمله ساده",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک؛ نیازمند تطبیق با کتاب رسمی ۱۴۰۵–۱۴۰۶",
+              "rewardCoins": 30,
+              "explanation": "جمله کوتاه باید پیام روشن داشته باشد.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "در این درس با «جمله‌نویسی آغازین» آشنا می‌شویم.",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "جمله کوتاه باید پیام روشن داشته باشد.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "جمله‌نویسی آغازین",
+                "subtitle": "درک و ساخت جمله ساده",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "جمله‌نویسی آغازین",
+                    "subLabel": "درک و ساخت جمله ساده",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته",
+                    "subLabel": "جمله کوتاه باید پیام روشن داشته باشد.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "writing_g1_extra3_practice",
+                  "type": "tap_correct",
+                  "instruction": "کدام جمله معنی کامل دارد؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "a",
+                      "label": "بابا آمد.",
+                      "mediaId": "star",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "b",
+                      "label": "بابا آ",
+                      "mediaId": "book",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "c",
+                      "label": "آمد بابا؟",
+                      "mediaId": "tree",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "writing_g1_extra3_final",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام جمله معنی کامل دارد؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "بابا آمد.",
+                    "mediaId": "star",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "b",
+                    "label": "بابا آ",
+                    "mediaId": "book",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "c",
+                    "label": "آمد بابا؟",
+                    "mediaId": "tree",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            }
           ]
         }
       ]
     }
-  ]
+  ],
+  "sourceRef": "فهرست رسمی کتاب‌های پایه اول، سال ۱۴۰۵–۱۴۰۶، پایگاه chap.sch.ir؛ محتوای تعاملی دانوک تألیفی و نیازمند تطبیق درس‌به‌درس."
 }

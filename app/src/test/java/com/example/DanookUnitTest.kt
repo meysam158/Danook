@@ -58,7 +58,7 @@ class DanookUnitTest {
 
     @Test
     fun `all twenty mini game types resolve from wire names and aliases`() {
-        assertEquals(20, MiniGameType.entries.size)
+        assertEquals(20, MiniGameType.entries.count { it != MiniGameType.UNSUPPORTED })
         MiniGameType.entries.forEach { entry ->
             assertEquals(
                 "Wire name mismatch for $entry",
@@ -77,6 +77,6 @@ class DanookUnitTest {
         assertEquals(MiniGameType.COUNTING, MiniGameType.fromConfigType("counting"))
         assertEquals(MiniGameType.SHOP_ADDITION, MiniGameType.fromConfigType("shop_addition"))
         // Safe fallback for unknown type
-        assertEquals(MiniGameType.TAP_PICTURE, MiniGameType.fromConfigType("unknown_future_type"))
+        assertEquals(MiniGameType.UNSUPPORTED, MiniGameType.fromConfigType("unknown_future_type"))
     }
 }

@@ -4,7 +4,8 @@ import android.content.Context
 import android.media.AudioManager as SysAudioManager
 import android.media.MediaPlayer
 import android.media.PlaybackParams
-import android.media.ToneGenerator
+import android.media.SoundPool
+import android.media.AudioAttributes
 import android.os.Build
 import android.speech.tts.TextToSpeech
 import android.util.Log
@@ -86,7 +87,19 @@ class AudioManager(private val context: Context) {
 
     private var tts: TextToSpeech? = null
     private var mediaPlayer: MediaPlayer? = null
-    private var toneGenerator: ToneGenerator? = null
+    private val soundPool: SoundPool = SoundPool.Builder()
+        .setMaxStreams(4)
+        .setAudioAttributes(
+            AudioAttributes.Builder()
+                .setUsage(AudioAttributes.USAGE_GAME)
+                .setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION)
+                .build()
+        )
+        .build()
+    private val soundIds = HashMap<SoundEffect, Int>()
+
+
+    private val voiceClips: Map<String, ByteArray> by lazy { loadVoiceClips() }
 
     private val cacheDir: File by lazy {
         File(context.cacheDir, "danook_voice").apply { mkdirs() }
@@ -134,17 +147,43 @@ class AudioManager(private val context: Context) {
     var neuralVoiceEnabled: Boolean = true
 
     init {
-        initToneGenerator()
+        loadSoundEffects()
         initTts()
     }
 
-    private fun initToneGenerator() {
-        try {
-            toneGenerator = ToneGenerator(SysAudioManager.STREAM_MUSIC, 65)
-        } catch (_: Exception) {
-            toneGenerator = null
+    private fun loadSoundEffects() {
+        SoundEffect.entries.forEach { effect ->
+            try {
+                context.assets.openFd("sfx/${effect.name.lowercase(Locale.US)}.ogg").use {
+                    soundIds[effect] = soundPool.load(it, 1)
+                }
+            } catch (e: Exception) {
+                android.util.Log.e("DanookAudio", "Missing sound effect $effect", e)
+            }
         }
     }
+
+    private fun loadVoiceClips(): Map<String, ByteArray> = try {
+        val clips = HashMap<String, ByteArray>()
+        java.util.zip.ZipInputStream(context.assets.open("voice_fa.zip")).use { zip ->
+            while (true) {
+                val entry = zip.nextEntry ?: break
+                clips[entry.name.substringAfterLast('/').removeSuffix(".ogg")] = zip.readBytes()
+            }
+        }
+        clips
+    } catch (e: Exception) {
+        android.util.Log.e("DanookAudio", "Voice pack failed to load", e)
+        emptyMap()
+    }
+
+    internal fun voiceKey(text: String): String =
+        java.security.MessageDigest.getInstance("SHA-1")
+            .digest(text.trim().toByteArray(Charsets.UTF_8))
+            .joinToString("") { "%02x".format(Locale.US, it) }
+            .take(16)
+
+    internal fun hasVoice(text: String): Boolean = voiceClips.containsKey(voiceKey(text))
 
     private fun initTts() {
         try {
@@ -227,6 +266,15 @@ class AudioManager(private val context: Context) {
     }
 
     fun speak(text: String, audioId: String = "") {
+        lastText = text
+        lastAudioId = audioId
+        val clip = voiceClips[voiceKey(text)]
+        if (soundEnabled && clip != null) {
+            stopPlayback()
+            val file = File(context.cacheDir, "danook_voice_clip.ogg")
+            file.writeBytes(clip)
+            if (playAudioFile(file)) return
+        }
         if (!soundEnabled || text.isBlank()) return
         lastText = text
         lastAudioId = audioId
@@ -408,17 +456,7 @@ class AudioManager(private val context: Context) {
 
     fun playSfx(effect: SoundEffect) {
         if (!soundEnabled) return
-        val tg = toneGenerator ?: return
-        try {
-            when (effect) {
-                SoundEffect.TAP -> tg.startTone(ToneGenerator.TONE_PROP_BEEP, 45)
-                SoundEffect.CORRECT -> tg.startTone(ToneGenerator.TONE_PROP_ACK, 120)
-                SoundEffect.WRONG_GENTLE -> tg.startTone(ToneGenerator.TONE_PROP_BEEP2, 100)
-                SoundEffect.POP -> tg.startTone(ToneGenerator.TONE_CDMA_PIP, 60)
-                SoundEffect.COIN -> tg.startTone(ToneGenerator.TONE_DTMF_9, 75)
-                SoundEffect.CELEBRATION -> tg.startTone(ToneGenerator.TONE_CDMA_ALERT_CALL_GUARD, 260)
-            }
-        } catch (_: Exception) {}
+        soundIds[effect]?.let { soundPool.play(it, 0.8f, 0.8f, 1, 0, 1f) }
     }
 
     fun stopPlayback() {
@@ -440,8 +478,7 @@ class AudioManager(private val context: Context) {
             tts = null
         } catch (_: Exception) {}
         try {
-            toneGenerator?.release()
-            toneGenerator = null
+        soundPool.release()
         } catch (_: Exception) {}
     }
 }

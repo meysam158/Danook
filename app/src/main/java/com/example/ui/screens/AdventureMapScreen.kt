@@ -161,7 +161,7 @@ fun AdventureMapScreen(
         ) {
             (1..6).forEach { g ->
                 val isSelected = g == selectedGrade
-                val isPlayableGrade = g == 1
+                val isPlayableGrade = allCurriculums.firstOrNull { it.grade == g }?.subjects?.any { subject -> subject.units.any { unit -> unit.isPlayable && unit.levels.any { level -> level.isPlayable } } } == true
                 Surface(
                     onClick = { onSelectGrade(g) },
                     modifier = Modifier
