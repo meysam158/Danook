@@ -90,6 +90,30 @@ class DanookRepository(
         dao.updateProfile(profile)
     }
 
+    /**
+     * Parent-gated deletion of one child profile and ALL of its local data
+     * (progress, room items, badges, daily missions). Irreversible.
+     * If the deleted profile was active, the oldest remaining profile becomes
+     * active; if none remain, activeProfileId resets to 0 (onboarding).
+     * Returns false when the profile does not exist.
+     */
+    suspend fun deleteProfile(profileId: Long): Boolean {
+        if (dao.getProfileOnce(profileId) == null) return false
+        dao.deleteLevelProgressByProfile(profileId)
+        dao.deletePurchasedItemsByProfile(profileId)
+        dao.deleteBadgesByProfile(profileId)
+        dao.deleteDailyMissionsByProfile(profileId)
+        dao.deleteProfileById(profileId)
+        val settings = getOrCreateSettings()
+        if (settings.activeProfileId == profileId) {
+            val remainingIds = dao.getProfilesOnce().map { it.id }
+            val nextActiveId = chooseNextActiveProfileId(remainingIds)
+            dao.upsertSettings(settings.copy(activeProfileId = nextActiveId))
+            if (nextActiveId > 0L) ensureDailyMissions(nextActiveId)
+        }
+        return true
+    }
+
     suspend fun ensureDailyMissions(profileId: Long) {
         val today = currentDayKey()
         val existing = dao.observeDailyMissions(profileId, today).first()
@@ -305,3 +329,7 @@ class DanookRepository(
 
     fun loadAllCurriculums(): List<GradeCurriculum> = (1..6).map { loadCurriculum(it) }
 }
+
+/** Oldest remaining profile (list is createdAt-ordered), or 0 when none remain. */
+internal fun chooseNextActiveProfileId(remainingProfileIds: List<Long>): Long =
+    remainingProfileIds.firstOrNull() ?: 0L

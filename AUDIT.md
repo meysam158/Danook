@@ -33,8 +33,29 @@ Official Ministry textbook portal: https://chap.sch.ir/school-books
 
 ## Other known release blockers
 
-- Bazaar/Myket billing adapters remain placeholders.
-- AI/Gemini is not implemented in the offline Android app.
-- Parent-only child profile/data deletion flow is not implemented.
-- Room schema export and explicit migrations still need to be established.
+- Bazaar/Myket billing adapters remain placeholders (fail-safe; see docs/BILLING.md).
+- AI/Gemini tutor needs internet/Firebase; the rest of the app is offline.
 - Device QA (RTL, accessibility, font scaling, offline cold start, and process-death restoration) remains outstanding.
+
+## Release-readiness work (branch feature/release-readiness)
+
+- Parent-gated child profile/data deletion implemented: Parent Area (behind the
+  math gate) now has per-profile delete with an explicit irreversible-confirmation
+  dialog. Repository deletes progress, room items, badges and daily missions,
+  then the profile; the oldest remaining profile becomes active (or onboarding
+  when none remain). Covered by ProfileDeletionTest (Robolectric, in-memory Room).
+- Room schema export enabled (`exportSchema = true`, KSP `room.schemaLocation`
+  -> `app/schemas/`). The generated `2.json` must be committed from the first
+  local/CI build that produces it (no JDK was available where this branch was
+  prepared, so it is not hand-written). Migrations are registered in
+  `AppDatabase.ALL_MIGRATIONS`; destructive fallback is forbidden and
+  MigrationCoverageTest guards a contiguous 1..current chain.
+- Billing placeholders hardened fail-safe: `isConfigured` is always false until
+  the real SDKs are integrated, unknown SKUs return an error, purchases never
+  fake success, and VIP unlocks only on verified Success/AlreadyOwned.
+  Exact owner steps (store accounts, SKUs, RSA keys) are in docs/BILLING.md.
+  Covered by BillingFailSafeTest.
+- Persian README.md added (features, build, curriculum status, release notes).
+- Still needs the owner: Bazaar/Myket developer accounts + products + RSA keys,
+  physical-device QA, curriculum content review (`needs_review` -> verified),
+  and committing the generated Room schema JSON after the first build.

@@ -38,6 +38,23 @@ interface DanookDao {
     @Query("DELETE FROM child_profiles WHERE id = :profileId")
     suspend fun deleteProfileById(profileId: Long)
 
+    @Query("SELECT * FROM child_profiles ORDER BY createdAt ASC")
+    suspend fun getProfilesOnce(): List<ChildProfileEntity>
+
+    // Parent-gated profile/data deletion: every child-owned table is cleared
+    // explicitly (no foreign-key cascades exist in schema v2).
+    @Query("DELETE FROM level_progress WHERE profileId = :profileId")
+    suspend fun deleteLevelProgressByProfile(profileId: Long)
+
+    @Query("DELETE FROM room_item_purchases WHERE profileId = :profileId")
+    suspend fun deletePurchasedItemsByProfile(profileId: Long)
+
+    @Query("DELETE FROM earned_badges WHERE profileId = :profileId")
+    suspend fun deleteBadgesByProfile(profileId: Long)
+
+    @Query("DELETE FROM daily_missions WHERE profileId = :profileId")
+    suspend fun deleteDailyMissionsByProfile(profileId: Long)
+
     // Level Progress
     @Query("SELECT * FROM level_progress WHERE profileId = :profileId")
     fun observeLevelProgress(profileId: Long): Flow<List<LevelProgressEntity>>

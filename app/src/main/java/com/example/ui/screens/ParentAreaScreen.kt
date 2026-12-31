@@ -19,6 +19,7 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Add
+import androidx.compose.material.icons.rounded.DeleteForever
 import androidx.compose.material.icons.rounded.Info
 import androidx.compose.material.icons.rounded.Lock
 import androidx.compose.material.icons.rounded.RecordVoiceOver
@@ -83,12 +84,14 @@ fun ParentAreaScreen(
     onSetDailyLimit: (Int) -> Unit,
     onSelectStore: (BillingStore) -> Unit,
     onSwitchProfile: (Long) -> Unit,
+    onDeleteProfile: (Long) -> Unit,
     onAddNewProfile: () -> Unit,
     onPurchaseVip: (String) -> Unit,
     onRestorePurchases: () -> Unit,
     onDismissBillingNotice: () -> Unit
 ) {
     var gateUnlocked by remember { mutableStateOf(false) }
+    var profilePendingDeletion by remember { mutableStateOf<ChildProfileEntity?>(null) }
     var gateQuestion by remember { mutableStateOf(generateParentalGateQuestion()) }
     var gateError by remember { mutableStateOf(false) }
 
@@ -266,6 +269,11 @@ fun ParentAreaScreen(
             ) {
                 Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                     Text("پروفایل‌های کودکان (کاملاً آفلاین)", style = MaterialTheme.typography.titleMedium, color = InkDark)
+                    Text(
+                        "حذف پروفایل فقط در همین بخش والدین ممکن است و پیشرفت، ستاره‌ها، سکه‌ها و نشان‌های آن کودک را برای همیشه از گوشی پاک می‌کند.",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = InkMuted
+                    )
                     profiles.forEach { p ->
                         val isCurrent = p.id == activeProfile?.id
                         Surface(
@@ -285,7 +293,22 @@ fun ParentAreaScreen(
                                     style = MaterialTheme.typography.titleSmall,
                                     color = InkDark
                                 )
-                                if (isCurrent) Text("فعال", style = MaterialTheme.typography.labelLarge, color = DanookPurple)
+                                Row(verticalAlignment = Alignment.CenterVertically) {
+                                    if (isCurrent) Text("فعال", style = MaterialTheme.typography.labelLarge, color = DanookPurple)
+                                    TextButton(
+                                        onClick = { profilePendingDeletion = p },
+                                        modifier = Modifier.testTag("delete_profile_${p.id}")
+                                    ) {
+                                        Icon(
+                                            Icons.Rounded.DeleteForever,
+                                            contentDescription = "حذف پروفایل ${p.nickname}",
+                                            tint = DanookPinkDark,
+                                            modifier = Modifier.size(20.dp)
+                                        )
+                                        Spacer(Modifier.width(4.dp))
+                                        Text("حذف", style = MaterialTheme.typography.labelLarge, color = DanookPinkDark)
+                                    }
+                                }
                             }
                         }
                     }
@@ -456,6 +479,43 @@ fun ParentAreaScreen(
             }
         }
         item { Spacer(Modifier.height(20.dp)) }
+    }
+
+    profilePendingDeletion?.let { profile ->
+        AlertDialog(
+            onDismissRequest = { profilePendingDeletion = null },
+            containerColor = Color.White,
+            title = {
+                Text(
+                    "حذف پروفایل ${profile.nickname}؟",
+                    style = MaterialTheme.typography.headlineMedium,
+                    color = DanookPinkDark
+                )
+            },
+            text = {
+                Text(
+                    "همه اطلاعات این کودک روی گوشی حذف می‌شود: پیشرفت درس‌ها، ستاره‌ها، سکه‌ها، نشان‌ها و وسایل اتاق. این کار برگشت‌پذیر نیست.",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = InkDark
+                )
+            },
+            confirmButton = {
+                TextButton(
+                    onClick = {
+                        onDeleteProfile(profile.id)
+                        profilePendingDeletion = null
+                    },
+                    modifier = Modifier.testTag("confirm_delete_profile")
+                ) {
+                    Text("بله، برای همیشه حذف کن", style = MaterialTheme.typography.labelLarge, color = DanookPinkDark)
+                }
+            },
+            dismissButton = {
+                TextButton(onClick = { profilePendingDeletion = null }) {
+                    Text("انصراف", style = MaterialTheme.typography.labelLarge, color = DanookTurquoiseDark)
+                }
+            }
+        )
     }
 
     billingNotice?.let { msg ->

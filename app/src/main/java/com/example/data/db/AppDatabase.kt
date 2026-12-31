@@ -17,7 +17,9 @@ import androidx.sqlite.db.SupportSQLiteDatabase
         AppSettingsEntity::class
     ],
     version = 2,
-    exportSchema = false
+    // Schema JSON is exported to app/schemas/ (see ksp arg in app/build.gradle.kts)
+    // and must be committed on every version bump for migration tests/review.
+    exportSchema = true
 )
 abstract class AppDatabase : RoomDatabase() {
     abstract fun danookDao(): DanookDao
@@ -39,6 +41,14 @@ abstract class AppDatabase : RoomDatabase() {
             }
         }
 
+        /**
+         * Every migration ever shipped, oldest first. Release builds must
+         * NEVER use fallbackToDestructiveMigration: child progress is the
+         * product. When bumping [Database.version], add a Migration here,
+         * commit the newly exported schema JSON, and add a migration test.
+         */
+        val ALL_MIGRATIONS: Array<Migration> = arrayOf(MIGRATION_1_2)
+
         fun getInstance(context: Context): AppDatabase {
             return INSTANCE ?: synchronized(this) {
                 INSTANCE ?: Room.databaseBuilder(
@@ -46,7 +56,7 @@ abstract class AppDatabase : RoomDatabase() {
                     AppDatabase::class.java,
                     "danook_db"
                 )
-                    .addMigrations(MIGRATION_1_2)
+                    .addMigrations(*ALL_MIGRATIONS)
                     .build()
                     .also { INSTANCE = it }
             }

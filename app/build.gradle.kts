@@ -63,6 +63,12 @@ android {
 
 googleServices { missingGoogleServicesStrategy = MissingGoogleServicesStrategy.WARN }
 
+// Export Room schemas next to the module so they can be committed and used
+// by migration tests (app/schemas/com.example.data.db.AppDatabase/<version>.json).
+ksp {
+  arg("room.schemaLocation", "$projectDir/schemas")
+}
+
 dependencies {
   implementation(platform(libs.androidx.compose.bom))
   implementation(platform(libs.firebase.bom))

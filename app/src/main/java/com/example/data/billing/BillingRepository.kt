@@ -51,18 +51,26 @@ val defaultDanookVipProducts = listOf(
 )
 
 /**
- * Cafe Bazaar (Poolakey) billing implementation placeholder.
- * Add Poolakey SDK dependency + real RSA public key before setting isConfigured = true.
+ * Cafe Bazaar (Poolakey) billing placeholder — FAIL-SAFE.
+ * [rsaPublicKey] is accepted for future wiring but intentionally unused:
+ * isConfigured stays false and every purchase returns GatewayNotActive until
+ * the Poolakey SDK is integrated per docs/BILLING.md.
  * NEVER fakes a successful purchase.
  */
 class CafeBazaarBillingImpl(
     private val rsaPublicKey: String = ""
 ) : BillingRepository {
     override val store: BillingStore = BillingStore.CAFE_BAZAAR
-    override val isConfigured: Boolean = rsaPublicKey.isNotBlank()
+
+    // Fail-safe: stays false until the real store SDK is integrated and
+    // verified (see docs/BILLING.md). A key alone must never enable sales.
+    override val isConfigured: Boolean = false
     override val products: List<VipProduct> = defaultDanookVipProducts
 
     override suspend fun purchaseVip(sku: String): BillingResult {
+        if (products.none { it.sku == sku }) {
+            return BillingResult.Error("این بسته در دانوک وجود ندارد.")
+        }
         return BillingResult.GatewayNotActive(gatewayInactiveMessage(store))
     }
 
@@ -72,18 +80,26 @@ class CafeBazaarBillingImpl(
 }
 
 /**
- * Myket (IAB) billing implementation placeholder.
- * Add Myket billing SDK dependency + real RSA public key before setting isConfigured = true.
+ * Myket (IAB) billing placeholder — FAIL-SAFE.
+ * [rsaPublicKey] is accepted for future wiring but intentionally unused:
+ * isConfigured stays false and every purchase returns GatewayNotActive until
+ * the Myket billing SDK is integrated per docs/BILLING.md.
  * NEVER fakes a successful purchase.
  */
 class MyketBillingImpl(
     private val rsaPublicKey: String = ""
 ) : BillingRepository {
     override val store: BillingStore = BillingStore.MYKET
-    override val isConfigured: Boolean = rsaPublicKey.isNotBlank()
+
+    // Fail-safe: stays false until the real store SDK is integrated and
+    // verified (see docs/BILLING.md). A key alone must never enable sales.
+    override val isConfigured: Boolean = false
     override val products: List<VipProduct> = defaultDanookVipProducts
 
     override suspend fun purchaseVip(sku: String): BillingResult {
+        if (products.none { it.sku == sku }) {
+            return BillingResult.Error("این بسته در دانوک وجود ندارد.")
+        }
         return BillingResult.GatewayNotActive(gatewayInactiveMessage(store))
     }
 
