@@ -38,3 +38,19 @@ Official Ministry textbook portal: https://chap.sch.ir/school-books
 - Parent-only child profile/data deletion flow is not implemented.
 - Room schema export and explicit migrations still need to be established.
 - Device QA (RTL, accessibility, font scaling, offline cold start, and process-death restoration) remains outstanding.
+
+## Curriculum expansion branch (2026-12-31)
+
+Branch: `feature/curriculum-grades-1-6-expansion` (separate branch for owner review; not merged to main).
+
+- Playable lessons expanded from **381 to 626** (+245 original supplementary lessons).
+  - Grade 1: 25 → 63 (farsi 18, math 14, science 11, quran 10, writing 10)
+  - Grade 2: 106 (unchanged)
+  - Grade 3: 115 → 124 (Quran gap filled: 3 → 12)
+  - Grade 4: 51 → 104 (farsi 15, writing 11, math 21, science 15, hediye 15, social 17, quran 10)
+  - Grade 5: 39 → 102 (farsi 15, writing 11, math 21, science 15, hediye 15, social 15, quran 10)
+  - Grade 6: 45 → 127 (farsi 16, writing 11, math 21, science 17, hediye 15, social 17, quran 10, thinking 10, technology 10)
+- Each new lesson has **3 game stages + 1 final challenge** (980 new stages) using the existing supported `tap_correct` mechanic; no schema or game-engine code changed.
+- Alignment: official Ministry textbook titles/chapters via https://chap.sch.ir/school-books (book codes already recorded per subject, e.g. 101–106, 301, 401–407, 501–507, 601–607/612/617). Science grade 5 (12 lessons) and grade 6 (14 lessons) follow official lesson order; Farsi/Hediyeh/Social follow official chapter themes.
+- All new content is original supplementary material (no copied textbook passages), marked `needs_review`. Review sequence, terminology and answer keys against official PDFs before changing any status to `verified`.
+- Validation: programmatic check of all six assets — 626 unique playable lesson IDs, every playable lesson has mini-games, every `tap_correct` game/final has exactly one correct option. `CurriculumAssetsTest` expected count updated 381 → 626.
