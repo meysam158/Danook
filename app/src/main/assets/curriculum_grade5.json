@@ -3578,6 +3578,2176 @@
               }
             }
           ]
+        },
+        {
+          "id": "science_g5_exp_u2",
+          "unitNumber": 2,
+          "title": "علوم تجربی پنجم | مسیر تکمیلی 2",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "سرفصل کتاب رسمی chap.sch.ir؛ محتوای تألیفی دانوک",
+          "levels": [
+            {
+              "id": "science_g5_exp_u2_l1",
+              "levelNumber": 1,
+              "title": "زنگ علوم",
+              "learningGoal": "شناخت روش بررسی علمی",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک هم‌راستا با سرفصل کتاب رسمی وزارت آموزش‌وپرورش (chap.sch.ir)؛ نیازمند بازبینی نهایی",
+              "rewardCoins": 30,
+              "explanation": "دانشمندان با مشاهده، پرسش، آزمایش و نتیجه‌گیری پدیده‌ها را بررسی می‌کنند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا با دانوک درس «زنگ علوم» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "دانشمندان با مشاهده، پرسش، آزمایش و نتیجه‌گیری پدیده‌ها را بررسی می‌کنند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "زنگ علوم",
+                "subtitle": "شناخت روش بررسی علمی",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "زنگ علوم",
+                    "subLabel": "شناخت روش بررسی علمی",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "دانشمندان با مشاهده، پرسش، آزمایش و نتیجه‌گیری پدیده‌ها را بررسی می‌کنند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "واژه کلیدی",
+                    "subLabel": "مشاهده",
+                    "mediaId": "tree",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "science_g5_exp_u2_l1_stage1",
+                  "type": "tap_correct",
+                  "instruction": "نخستین گام بررسی علمی چیست؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "مشاهده و پرسش",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "نتیجه‌گیری بدون آزمایش",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "حدس قطعی",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                },
+                {
+                  "id": "science_g5_exp_u2_l1_stage2",
+                  "type": "tap_correct",
+                  "instruction": "برای بررسی رشد یک گیاه، چه چیزی را ثبت کنیم؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "اندازهٔ گیاه در روزهای مختلف",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "نام هم‌کلاسی‌ها",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "فقط رنگ مداد",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                },
+                {
+                  "id": "science_g5_exp_u2_l1_stage3",
+                  "type": "tap_correct",
+                  "instruction": "دو گلدان یکسان داریم و می‌خواهیم اثر نور را بر رشد گیاه بدانیم. چه کنیم؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "فقط یک بار به گلدان‌ها نگاه کنیم",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "فقط مقدار نور دو گلدان فرق کند",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "نور و آب و خاک هر دو فرق کند",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "science_g5_exp_u2_l1_stage4",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: سارا دید یخ در آفتاب زودتر آب شد. این کار او کدام است؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "opt1",
+                    "label": "مشاهده",
+                    "mediaId": "star",
+                    "audioId": "",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "opt2",
+                    "label": "حدس بدون دیدن",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "opt3",
+                    "label": "اختراع",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "science_g5_exp_u2_l2",
+              "levelNumber": 2,
+              "title": "ماده تغییر می‌کند",
+              "learningGoal": "شناخت تغییرهای فیزیکی و شیمیایی",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک هم‌راستا با سرفصل کتاب رسمی وزارت آموزش‌وپرورش (chap.sch.ir)؛ نیازمند بازبینی نهایی",
+              "rewardCoins": 30,
+              "explanation": "برخی تغییرها فقط شکل ماده را عوض می‌کنند و برخی مادهٔ تازه‌ای می‌سازند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا با دانوک درس «ماده تغییر می‌کند» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "برخی تغییرها فقط شکل ماده را عوض می‌کنند و برخی مادهٔ تازه‌ای می‌سازند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "ماده تغییر می‌کند",
+                "subtitle": "شناخت تغییرهای فیزیکی و شیمیایی",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "ماده تغییر می‌کند",
+                    "subLabel": "شناخت تغییرهای فیزیکی و شیمیایی",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "برخی تغییرها فقط شکل ماده را عوض می‌کنند و برخی مادهٔ تازه‌ای می‌سازند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "واژه کلیدی",
+                    "subLabel": "تغییر ماده",
+                    "mediaId": "tree",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "science_g5_exp_u2_l2_stage1",
+                  "type": "tap_correct",
+                  "instruction": "کدام تغییر فیزیکی است؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "زنگ زدن آهن",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "سوختن کاغذ",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "ذوب شدن یخ",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    }
+                  ]
+                },
+                {
+                  "id": "science_g5_exp_u2_l2_stage2",
+                  "type": "tap_correct",
+                  "instruction": "کدام تغییر شیمیایی است؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "بریدن کاغذ",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "ذوب شدن کره",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "سوختن چوب",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    }
+                  ]
+                },
+                {
+                  "id": "science_g5_exp_u2_l2_stage3",
+                  "type": "tap_correct",
+                  "instruction": "کاغذی را پاره می‌کنیم و کاغذ دیگری را می‌سوزانیم. کدام مادهٔ تازه می‌سازد؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "پاره کردن",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "هیچ‌کدام",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "سوزاندن",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "science_g5_exp_u2_l2_stage4",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: چرا آب شدن یخ تغییر فیزیکی است؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "opt1",
+                    "label": "چون هنوز همان آب است",
+                    "mediaId": "star",
+                    "audioId": "",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "opt2",
+                    "label": "چون مادهٔ تازه‌ای می‌شود",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "opt3",
+                    "label": "چون دیگر برنمی‌گردد",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "science_g5_exp_u2_l3",
+              "levelNumber": 3,
+              "title": "رنگین‌کمان",
+              "learningGoal": "شناخت شکست نور در قطره‌های آب",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک هم‌راستا با سرفصل کتاب رسمی وزارت آموزش‌وپرورش (chap.sch.ir)؛ نیازمند بازبینی نهایی",
+              "rewardCoins": 30,
+              "explanation": "نور خورشید در قطره‌های آب شکسته می‌شود و رنگ‌های گوناگون آن دیده می‌شود.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا با دانوک درس «رنگین‌کمان» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "نور خورشید در قطره‌های آب شکسته می‌شود و رنگ‌های گوناگون آن دیده می‌شود.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "رنگین‌کمان",
+                "subtitle": "شناخت شکست نور در قطره‌های آب",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "رنگین‌کمان",
+                    "subLabel": "شناخت شکست نور در قطره‌های آب",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "نور خورشید در قطره‌های آب شکسته می‌شود و رنگ‌های گوناگون آن دیده می‌شود.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "واژه کلیدی",
+                    "subLabel": "رنگین‌کمان",
+                    "mediaId": "tree",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "science_g5_exp_u2_l3_stage1",
+                  "type": "tap_correct",
+                  "instruction": "رنگین‌کمان بیشتر پس از چه چیزی دیده می‌شود؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "شب بدون نور",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "برف در اتاق",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "باران و تابش خورشید",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    }
+                  ]
+                },
+                {
+                  "id": "science_g5_exp_u2_l3_stage2",
+                  "type": "tap_correct",
+                  "instruction": "نور سفید از چه رنگ‌هایی تشکیل شده است؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "فقط سیاه",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "چند رنگ گوناگون",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "هیچ رنگی",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                },
+                {
+                  "id": "science_g5_exp_u2_l3_stage3",
+                  "type": "tap_correct",
+                  "instruction": "برای دیدن رنگین‌کمان، خورشید بهتر است کجا باشد؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "پشت ابر ضخیم",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "پشت سر ما",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "روبه‌روی ما",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "science_g5_exp_u2_l3_stage4",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام وسیله هم می‌تواند نور سفید را به چند رنگ جدا کند؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "opt1",
+                    "label": "منشور",
+                    "mediaId": "star",
+                    "audioId": "",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "opt2",
+                    "label": "خط‌کش چوبی",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "opt3",
+                    "label": "آینهٔ تخت",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "science_g5_exp_u2_l4",
+              "levelNumber": 4,
+              "title": "برگی از تاریخ زمین",
+              "learningGoal": "شناخت فسیل و گذشتهٔ زمین",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک هم‌راستا با سرفصل کتاب رسمی وزارت آموزش‌وپرورش (chap.sch.ir)؛ نیازمند بازبینی نهایی",
+              "rewardCoins": 30,
+              "explanation": "فسیل بقایای جانداران گذشته است که در سنگ‌ها باقی مانده است.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا با دانوک درس «برگی از تاریخ زمین» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "فسیل بقایای جانداران گذشته است که در سنگ‌ها باقی مانده است.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "برگی از تاریخ زمین",
+                "subtitle": "شناخت فسیل و گذشتهٔ زمین",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "برگی از تاریخ زمین",
+                    "subLabel": "شناخت فسیل و گذشتهٔ زمین",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "فسیل بقایای جانداران گذشته است که در سنگ‌ها باقی مانده است.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "واژه کلیدی",
+                    "subLabel": "فسیل",
+                    "mediaId": "tree",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "science_g5_exp_u2_l4_stage1",
+                  "type": "tap_correct",
+                  "instruction": "فسیل به ما دربارهٔ چه چیزی آگاهی می‌دهد؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "غذای امروز ما",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "آب‌وهوای قطعی فردا",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "جانداران گذشتهٔ زمین",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    }
+                  ]
+                },
+                {
+                  "id": "science_g5_exp_u2_l4_stage2",
+                  "type": "tap_correct",
+                  "instruction": "فسیل بیشتر کجا پیدا می‌شود؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "در لایه‌های سنگی",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "در شعلهٔ آتش",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "در ابرها",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                },
+                {
+                  "id": "science_g5_exp_u2_l4_stage3",
+                  "type": "tap_correct",
+                  "instruction": "اگر در کوهی فسیل ماهی پیدا شود، چه می‌فهمیم؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "آنجا روزگاری زیر آب بوده است",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "آن کوه تازه ساخته شده است",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "ماهی‌ها از کوه بالا می‌روند",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "science_g5_exp_u2_l4_stage4",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام‌یک می‌تواند فسیل باشد؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "opt1",
+                    "label": "برگ تازهٔ درخت",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "opt2",
+                    "label": "رد پای جانور قدیمی در سنگ",
+                    "mediaId": "star",
+                    "audioId": "",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "opt3",
+                    "label": "لیوان پلاستیکی نو",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "science_g5_exp_u2_l5",
+              "levelNumber": 5,
+              "title": "حرکت بدن",
+              "learningGoal": "شناخت نقش استخوان و ماهیچه",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک هم‌راستا با سرفصل کتاب رسمی وزارت آموزش‌وپرورش (chap.sch.ir)؛ نیازمند بازبینی نهایی",
+              "rewardCoins": 30,
+              "explanation": "استخوان‌ها چارچوب بدن‌اند و ماهیچه‌ها با کشیدن استخوان‌ها حرکت می‌سازند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا با دانوک درس «حرکت بدن» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "استخوان‌ها چارچوب بدن‌اند و ماهیچه‌ها با کشیدن استخوان‌ها حرکت می‌سازند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "حرکت بدن",
+                "subtitle": "شناخت نقش استخوان و ماهیچه",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "حرکت بدن",
+                    "subLabel": "شناخت نقش استخوان و ماهیچه",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "استخوان‌ها چارچوب بدن‌اند و ماهیچه‌ها با کشیدن استخوان‌ها حرکت می‌سازند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "واژه کلیدی",
+                    "subLabel": "ماهیچه",
+                    "mediaId": "tree",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "science_g5_exp_u2_l5_stage1",
+                  "type": "tap_correct",
+                  "instruction": "کدام بخش چارچوب بدن را می‌سازد؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "ناخن‌ها",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "اسکلت و استخوان‌ها",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "موها",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                },
+                {
+                  "id": "science_g5_exp_u2_l5_stage2",
+                  "type": "tap_correct",
+                  "instruction": "برای خم کردن بازو چه چیزی کمک می‌کند؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "پوست سر",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "گوش خارجی",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "ماهیچه‌ها",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    }
+                  ]
+                },
+                {
+                  "id": "science_g5_exp_u2_l5_stage3",
+                  "type": "tap_correct",
+                  "instruction": "وقتی بازو را خم می‌کنیم، ماهیچهٔ جلوی بازو چه می‌شود؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "از استخوان جدا می‌شود",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "بلند و شل می‌شود",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "کوتاه و سفت می‌شود",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "science_g5_exp_u2_l5_stage4",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: محل اتصال دو استخوان که حرکت را ممکن می‌کند چه نام دارد؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "opt1",
+                    "label": "مردمک",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "opt2",
+                    "label": "ریشه",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "opt3",
+                    "label": "مفصل",
+                    "mediaId": "star",
+                    "audioId": "",
+                    "isCorrect": true
+                  }
+                ]
+              }
+            },
+            {
+              "id": "science_g5_exp_u2_l6",
+              "levelNumber": 6,
+              "title": "چه خبر؟۱",
+              "learningGoal": "شناخت چشم و گوش",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک هم‌راستا با سرفصل کتاب رسمی وزارت آموزش‌وپرورش (chap.sch.ir)؛ نیازمند بازبینی نهایی",
+              "rewardCoins": 30,
+              "explanation": "چشم نور و گوش صدا را دریافت می‌کند و پیام آن‌ها به مغز می‌رسد.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا با دانوک درس «چه خبر؟۱» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "چشم نور و گوش صدا را دریافت می‌کند و پیام آن‌ها به مغز می‌رسد.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "چه خبر؟۱",
+                "subtitle": "شناخت چشم و گوش",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "چه خبر؟۱",
+                    "subLabel": "شناخت چشم و گوش",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "چشم نور و گوش صدا را دریافت می‌کند و پیام آن‌ها به مغز می‌رسد.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "واژه کلیدی",
+                    "subLabel": "بینایی و شنوایی",
+                    "mediaId": "tree",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "science_g5_exp_u2_l6_stage1",
+                  "type": "tap_correct",
+                  "instruction": "مردمک چشم چه کاری می‌کند؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "صدا را می‌شنود",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "مزه را می‌چشد",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "مقدار نور ورودی چشم را تنظیم می‌کند",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    }
+                  ]
+                },
+                {
+                  "id": "science_g5_exp_u2_l6_stage2",
+                  "type": "tap_correct",
+                  "instruction": "پردهٔ گوش با چه چیزی می‌لرزد؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "بوی گل",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "صدا",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "نور خورشید",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                },
+                {
+                  "id": "science_g5_exp_u2_l6_stage3",
+                  "type": "tap_correct",
+                  "instruction": "در جای تاریک، مردمک چشم چه می‌شود؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "بزرگ‌تر می‌شود",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "کوچک‌تر می‌شود",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "هیچ تغییری نمی‌کند",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "science_g5_exp_u2_l6_stage4",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام کار برای سلامت گوش خطرناک است؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "opt1",
+                    "label": "خشک کردن آرام بیرون گوش",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "opt2",
+                    "label": "دوری از صدای بلند",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "opt3",
+                    "label": "گوش دادن به صدای بسیار بلند",
+                    "mediaId": "star",
+                    "audioId": "",
+                    "isCorrect": true
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "science_g5_exp_u3",
+          "unitNumber": 3,
+          "title": "علوم تجربی پنجم | مسیر تکمیلی 3",
+          "isFree": true,
+          "isPlayable": true,
+          "status": "needs_review",
+          "sourceRef": "سرفصل کتاب رسمی chap.sch.ir؛ محتوای تألیفی دانوک",
+          "levels": [
+            {
+              "id": "science_g5_exp_u3_l1",
+              "levelNumber": 1,
+              "title": "چه خبر؟۲",
+              "learningGoal": "شناخت چشایی، بویایی و لامسه",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک هم‌راستا با سرفصل کتاب رسمی وزارت آموزش‌وپرورش (chap.sch.ir)؛ نیازمند بازبینی نهایی",
+              "rewardCoins": 30,
+              "explanation": "زبان مزه، بینی بو و پوست لمس و گرما و سرما را حس می‌کند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا با دانوک درس «چه خبر؟۲» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "زبان مزه، بینی بو و پوست لمس و گرما و سرما را حس می‌کند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "چه خبر؟۲",
+                "subtitle": "شناخت چشایی، بویایی و لامسه",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "چه خبر؟۲",
+                    "subLabel": "شناخت چشایی، بویایی و لامسه",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "زبان مزه، بینی بو و پوست لمس و گرما و سرما را حس می‌کند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "واژه کلیدی",
+                    "subLabel": "حواس",
+                    "mediaId": "tree",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "science_g5_exp_u3_l1_stage1",
+                  "type": "tap_correct",
+                  "instruction": "حس چشایی با کدام اندام است؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "چشم",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "گوش",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "زبان",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    }
+                  ]
+                },
+                {
+                  "id": "science_g5_exp_u3_l1_stage2",
+                  "type": "tap_correct",
+                  "instruction": "پوست چه چیزی را حس می‌کند؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "رنگ‌های دور",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "صدای بسیار دور",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "گرما، سرما و لمس",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    }
+                  ]
+                },
+                {
+                  "id": "science_g5_exp_u3_l1_stage3",
+                  "type": "tap_correct",
+                  "instruction": "وقتی سرما خورده‌ایم، چرا مزهٔ غذا را خوب نمی‌فهمیم؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "چون بوی غذا را کمتر حس می‌کنیم",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "چون گوش کمتر می‌شنود",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "چون چشم کمتر می‌بیند",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "science_g5_exp_u3_l1_stage4",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: بدون نگاه کردن، با کدام می‌فهمیم لیوان داغ است؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "opt1",
+                    "label": "مو",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "opt2",
+                    "label": "پوست",
+                    "mediaId": "star",
+                    "audioId": "",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "opt3",
+                    "label": "گوش",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "science_g5_exp_u3_l2",
+              "levelNumber": 2,
+              "title": "کارها آسان می‌شود۱",
+              "learningGoal": "شناخت اهرم و تکیه‌گاه",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک هم‌راستا با سرفصل کتاب رسمی وزارت آموزش‌وپرورش (chap.sch.ir)؛ نیازمند بازبینی نهایی",
+              "rewardCoins": 30,
+              "explanation": "اهرم با کمک تکیه‌گاه می‌تواند جابه‌جا کردن بار را آسان کند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا با دانوک درس «کارها آسان می‌شود۱» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "اهرم با کمک تکیه‌گاه می‌تواند جابه‌جا کردن بار را آسان کند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "کارها آسان می‌شود۱",
+                "subtitle": "شناخت اهرم و تکیه‌گاه",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "کارها آسان می‌شود۱",
+                    "subLabel": "شناخت اهرم و تکیه‌گاه",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "اهرم با کمک تکیه‌گاه می‌تواند جابه‌جا کردن بار را آسان کند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "واژه کلیدی",
+                    "subLabel": "اهرم",
+                    "mediaId": "tree",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "science_g5_exp_u3_l2_stage1",
+                  "type": "tap_correct",
+                  "instruction": "در اهرم، نقطهٔ چرخش چه نام دارد؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "تکیه‌گاه",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "قطب‌نما",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "منبع نور",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                },
+                {
+                  "id": "science_g5_exp_u3_l2_stage2",
+                  "type": "tap_correct",
+                  "instruction": "کدام وسیله مانند اهرم کار می‌کند؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "لیوان آب",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "دماسنج",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "قیچی",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    }
+                  ]
+                },
+                {
+                  "id": "science_g5_exp_u3_l2_stage3",
+                  "type": "tap_correct",
+                  "instruction": "در الاکلنگ، کودک سبک‌تر کجا بنشیند تا دوست سنگین‌ترش را بلند کند؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "نزدیک تکیه‌گاه",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "درست روی تکیه‌گاه",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "دورتر از تکیه‌گاه",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "science_g5_exp_u3_l2_stage4",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام وسیله اهرم است؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "opt1",
+                    "label": "قیچی",
+                    "mediaId": "star",
+                    "audioId": "",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "opt2",
+                    "label": "توپ",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "opt3",
+                    "label": "لیوان",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "science_g5_exp_u3_l3",
+              "levelNumber": 3,
+              "title": "کارها آسان می‌شود۲",
+              "learningGoal": "شناخت سطح شیب‌دار و قرقره",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک هم‌راستا با سرفصل کتاب رسمی وزارت آموزش‌وپرورش (chap.sch.ir)؛ نیازمند بازبینی نهایی",
+              "rewardCoins": 30,
+              "explanation": "سطح شیب‌دار بالا بردن بار را با نیروی کمتر آسان می‌کند.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا با دانوک درس «کارها آسان می‌شود۲» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "سطح شیب‌دار بالا بردن بار را با نیروی کمتر آسان می‌کند.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "کارها آسان می‌شود۲",
+                "subtitle": "شناخت سطح شیب‌دار و قرقره",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "کارها آسان می‌شود۲",
+                    "subLabel": "شناخت سطح شیب‌دار و قرقره",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "سطح شیب‌دار بالا بردن بار را با نیروی کمتر آسان می‌کند.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "واژه کلیدی",
+                    "subLabel": "ماشین ساده",
+                    "mediaId": "tree",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "science_g5_exp_u3_l3_stage1",
+                  "type": "tap_correct",
+                  "instruction": "برای بالا بردن بار سنگین روی کامیون، کدام مناسب است؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "سطح شیب‌دار",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "آینه",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "آهنربا",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                },
+                {
+                  "id": "science_g5_exp_u3_l3_stage2",
+                  "type": "tap_correct",
+                  "instruction": "قرقره چه کمکی می‌کند؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "دما را اندازه می‌گیرد",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "نور تولید می‌کند",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "بالا کشیدن بار را آسان می‌کند",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    }
+                  ]
+                },
+                {
+                  "id": "science_g5_exp_u3_l3_stage3",
+                  "type": "tap_correct",
+                  "instruction": "کدام سطح شیب‌دار نیروی کمتری می‌خواهد، اگر ارتفاع یکی باشد؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "سطح کوتاه‌تر با شیب زیاد",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "هر دو دقیقاً یکسان",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "سطح بلندتر با شیب کم",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "science_g5_exp_u3_l3_stage4",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: کدام نمونهٔ سطح شیب‌دار است؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "opt1",
+                    "label": "رمپ کنار پله‌ها",
+                    "mediaId": "star",
+                    "audioId": "",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "opt2",
+                    "label": "انبردست",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "opt3",
+                    "label": "چرخ چاه",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "science_g5_exp_u3_l4",
+              "levelNumber": 4,
+              "title": "خاک با ارزش",
+              "learningGoal": "شناخت ارزش و حفاظت از خاک",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک هم‌راستا با سرفصل کتاب رسمی وزارت آموزش‌وپرورش (chap.sch.ir)؛ نیازمند بازبینی نهایی",
+              "rewardCoins": 30,
+              "explanation": "خاک در زمان طولانی از خرد شدن سنگ‌ها و بقایای جانداران ساخته می‌شود.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا با دانوک درس «خاک با ارزش» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "خاک در زمان طولانی از خرد شدن سنگ‌ها و بقایای جانداران ساخته می‌شود.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "خاک با ارزش",
+                "subtitle": "شناخت ارزش و حفاظت از خاک",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "خاک با ارزش",
+                    "subLabel": "شناخت ارزش و حفاظت از خاک",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "خاک در زمان طولانی از خرد شدن سنگ‌ها و بقایای جانداران ساخته می‌شود.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "واژه کلیدی",
+                    "subLabel": "خاک",
+                    "mediaId": "tree",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "science_g5_exp_u3_l4_stage1",
+                  "type": "tap_correct",
+                  "instruction": "خاک برای گیاهان چه فراهم می‌کند؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "صدا",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "آب، مواد غذایی و جای ریشه",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "نور خورشید",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                },
+                {
+                  "id": "science_g5_exp_u3_l4_stage2",
+                  "type": "tap_correct",
+                  "instruction": "کدام کار از خاک محافظت می‌کند؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "قطع همهٔ درختان",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "رها کردن زباله در طبیعت",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "کاشتن گیاه و جلوگیری از فرسایش",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    }
+                  ]
+                },
+                {
+                  "id": "science_g5_exp_u3_l4_stage3",
+                  "type": "tap_correct",
+                  "instruction": "چرا ریشهٔ گیاهان از خاک محافظت می‌کند؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "جلوی باران را می‌گیرد",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "خاک را به سنگ تبدیل می‌کند",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "خاک را نگه می‌دارد تا شسته نشود",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "science_g5_exp_u3_l4_stage4",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: ساخته شدن خاک از سنگ معمولاً چقدر طول می‌کشد؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "opt1",
+                    "label": "یک شب",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "opt2",
+                    "label": "سال‌های بسیار زیاد",
+                    "mediaId": "star",
+                    "audioId": "",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "opt3",
+                    "label": "چند دقیقه",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "science_g5_exp_u3_l5",
+              "levelNumber": 5,
+              "title": "بکارید و بخورید",
+              "learningGoal": "شناخت نیازهای رشد گیاه",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک هم‌راستا با سرفصل کتاب رسمی وزارت آموزش‌وپرورش (chap.sch.ir)؛ نیازمند بازبینی نهایی",
+              "rewardCoins": 30,
+              "explanation": "گیاه برای رشد به نور، آب، هوا و خاک مناسب نیاز دارد.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا با دانوک درس «بکارید و بخورید» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "گیاه برای رشد به نور، آب، هوا و خاک مناسب نیاز دارد.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "بکارید و بخورید",
+                "subtitle": "شناخت نیازهای رشد گیاه",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "بکارید و بخورید",
+                    "subLabel": "شناخت نیازهای رشد گیاه",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "گیاه برای رشد به نور، آب، هوا و خاک مناسب نیاز دارد.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "واژه کلیدی",
+                    "subLabel": "رشد گیاه",
+                    "mediaId": "tree",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "science_g5_exp_u3_l5_stage1",
+                  "type": "tap_correct",
+                  "instruction": "دانه برای جوانه زدن به چه چیزی نیاز دارد؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "آب و دمای مناسب",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "یخ زدن",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "خشکی همیشگی",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                },
+                {
+                  "id": "science_g5_exp_u3_l5_stage2",
+                  "type": "tap_correct",
+                  "instruction": "کدام بخش گیاه آب را از خاک می‌گیرد؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "میوه",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "گلبرگ",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "ریشه",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    }
+                  ]
+                },
+                {
+                  "id": "science_g5_exp_u3_l5_stage3",
+                  "type": "tap_correct",
+                  "instruction": "دانه‌ای را در پنبهٔ خشک گذاشتیم و جوانه نزد. چه چیزی کم بود؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "آب",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "صدا",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "سنگ",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "science_g5_exp_u3_l5_stage4",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: وقتی هویج می‌خوریم، کدام بخش گیاه را می‌خوریم؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "opt1",
+                    "label": "گل",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "opt2",
+                    "label": "ریشه",
+                    "mediaId": "star",
+                    "audioId": "",
+                    "isCorrect": true
+                  },
+                  {
+                    "id": "opt3",
+                    "label": "برگ",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  }
+                ]
+              }
+            },
+            {
+              "id": "science_g5_exp_u3_l6",
+              "levelNumber": 6,
+              "title": "از ریشه تا برگ",
+              "learningGoal": "شناخت بخش‌های گیاه و کار آن‌ها",
+              "isPlayable": true,
+              "status": "needs_review",
+              "sourceRef": "محتوای تألیفی دانوک هم‌راستا با سرفصل کتاب رسمی وزارت آموزش‌وپرورش (chap.sch.ir)؛ نیازمند بازبینی نهایی",
+              "rewardCoins": 30,
+              "explanation": "ریشه آب می‌گیرد، ساقه آن را می‌رساند و برگ با نور خورشید غذا می‌سازد.",
+              "mediaIds": [
+                "book",
+                "star",
+                "tree"
+              ],
+              "storySlides": [
+                {
+                  "id": "s1",
+                  "text": "بیا با دانوک درس «از ریشه تا برگ» را یاد بگیریم!",
+                  "audioId": "",
+                  "mediaId": "book",
+                  "mood": "HAPPY"
+                },
+                {
+                  "id": "s2",
+                  "text": "ریشه آب می‌گیرد، ساقه آن را می‌رساند و برگ با نور خورشید غذا می‌سازد.",
+                  "audioId": "",
+                  "mediaId": "star",
+                  "mood": "THINKING"
+                }
+              ],
+              "teachingCard": {
+                "title": "از ریشه تا برگ",
+                "subtitle": "شناخت بخش‌های گیاه و کار آن‌ها",
+                "audioId": "",
+                "items": [
+                  {
+                    "label": "از ریشه تا برگ",
+                    "subLabel": "شناخت بخش‌های گیاه و کار آن‌ها",
+                    "mediaId": "book",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "نکته مهم",
+                    "subLabel": "ریشه آب می‌گیرد، ساقه آن را می‌رساند و برگ با نور خورشید غذا می‌سازد.",
+                    "mediaId": "star",
+                    "audioId": ""
+                  },
+                  {
+                    "label": "واژه کلیدی",
+                    "subLabel": "برگ",
+                    "mediaId": "tree",
+                    "audioId": ""
+                  }
+                ]
+              },
+              "miniGames": [
+                {
+                  "id": "science_g5_exp_u3_l6_stage1",
+                  "type": "tap_correct",
+                  "instruction": "غذاسازی گیاه بیشتر در کدام بخش انجام می‌شود؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "برگ",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "پوستهٔ خشک دانه",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "ریشهٔ زیر خاک",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                },
+                {
+                  "id": "science_g5_exp_u3_l6_stage2",
+                  "type": "tap_correct",
+                  "instruction": "ساقه چه کاری می‌کند؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "آب و مواد را بین ریشه و برگ می‌رساند",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "صدا را می‌شنود",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "خاک می‌سازد",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                },
+                {
+                  "id": "science_g5_exp_u3_l6_stage3",
+                  "type": "tap_correct",
+                  "instruction": "گیاهی مدت زیادی در تاریکی بماند چه می‌شود؟",
+                  "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                  "audioId": "",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "label": "دیگر به آب نیاز ندارد",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    },
+                    {
+                      "id": "opt2",
+                      "label": "نمی‌تواند خوب غذا بسازد",
+                      "mediaId": "star",
+                      "audioId": "",
+                      "isCorrect": true
+                    },
+                    {
+                      "id": "opt3",
+                      "label": "سریع‌تر غذا می‌سازد",
+                      "mediaId": "book",
+                      "audioId": "",
+                      "isCorrect": false
+                    }
+                  ]
+                }
+              ],
+              "finalChallenge": {
+                "id": "science_g5_exp_u3_l6_stage4",
+                "type": "tap_correct",
+                "instruction": "چالش پایانی: آب از چه مسیری به برگ می‌رسد؟",
+                "hint": "به نکته درس فکر کن و دوباره تلاش کن.",
+                "audioId": "",
+                "options": [
+                  {
+                    "id": "opt1",
+                    "label": "گل، میوه، برگ",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "opt2",
+                    "label": "برگ، گل، ریشه",
+                    "mediaId": "book",
+                    "audioId": "",
+                    "isCorrect": false
+                  },
+                  {
+                    "id": "opt3",
+                    "label": "ریشه، ساقه، برگ",
+                    "mediaId": "star",
+                    "audioId": "",
+                    "isCorrect": true
+                  }
+                ]
+              }
+            }
+          ]
         }
       ],
       "bookCode": 506,

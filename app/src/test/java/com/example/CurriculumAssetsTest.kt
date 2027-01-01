@@ -58,6 +58,6 @@ class CurriculumAssetsTest {
       }
     }
 
-    assertEquals("Expected the current six-grade playable lesson bank", 381, playableCount)
+    assertEquals("Expected the current six-grade playable lesson bank", 393, playableCount)
   }
 }
