@@ -266,54 +266,7 @@ class AudioManager(private val context: Context) {
     }
 
     fun speak(text: String, audioId: String = "") {
-        lastText = text
-        lastAudioId = audioId
-        val clip = voiceClips[voiceKey(text)]
-        if (soundEnabled && clip != null) {
-            stopPlayback()
-            val file = File(context.cacheDir, "danook_voice_clip.ogg")
-            file.writeBytes(clip)
-            if (playAudioFile(file)) return
-        }
-        if (!soundEnabled || text.isBlank()) return
-        lastText = text
-        lastAudioId = audioId
-        stopPlayback()
-        _lastVoiceNotice.value = null
-
-        // 1. Pre-recorded human audio in res/raw/
-        if (audioId.isNotBlank() && tryPlayRawAudio(audioId)) {
-            _activeVoiceSource.value = VoiceSource.RAW_ASSET
-            _playbackState.value = VoicePlaybackState.PLAYING
-            return
-        }
-
-        // 2. Cached Neural Female Persian audio on disk (offline instant playback!)
-        val cacheFile = cacheFileFor(audioId, text)
-        if (cacheFile.exists() && cacheFile.length() > 128L) {
-            if (playAudioFile(cacheFile)) {
-                _activeVoiceSource.value = VoiceSource.CACHED_NEURAL
-                return
-            }
-        }
-
-        // 3. Online Neural Female Persian AI Voice via Firebase AI Logic (gemini-3.1-flash-tts-preview)
-        if (neuralVoiceEnabled) {
-            voiceJob = scope.launch {
-                _playbackState.value = VoicePlaybackState.LOADING
-                val synthesizedFile = trySynthesizeFemalePersian(text, cacheFile)
-                if (synthesizedFile != null && synthesizedFile.exists()) {
-                    _activeVoiceSource.value = VoiceSource.NEURAL_FEMALE_AI
-                    if (!playAudioFile(synthesizedFile)) {
-                        fallbackToDeviceTts(text)
-                    }
-                } else {
-                    fallbackToDeviceTts(text)
-                }
-            }
-        } else {
-            fallbackToDeviceTts(text)
-        }
+        // Narration removed: the synthetic voice was not good enough. Sound effects remain.
     }
 
     private suspend fun trySynthesizeFemalePersian(text: String, outputFile: File): File? =
