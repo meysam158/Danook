@@ -1,5 +1,7 @@
 package com.example.ui.screens
 
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -101,7 +103,8 @@ fun ParentAreaScreen(
             modifier = Modifier
                 .fillMaxSize()
                 .background(CreamBackground)
-                .padding(24.dp),
+                .verticalScroll(rememberScrollState())
+                .padding(16.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.Center
         ) {
@@ -337,7 +340,7 @@ fun ParentAreaScreen(
             ) {
                 Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     Text("تنظیمات صدا و جلوه‌ها", style = MaterialTheme.typography.titleMedium, color = InkDark)
-                    SettingToggleRow("صدای طبیعی خانم معلم (هوشمند)", settings.neuralVoiceEnabled, onToggleNeuralVoice)
+                    
                     SettingToggleRow("موسیقی و افکت‌های صوتی", settings.soundEnabled, onToggleSound)
                     SettingToggleRow("لرزش ملایم (هپتیک)", settings.hapticsEnabled, onToggleHaptics)
                     SettingToggleRow("جلوه‌های تصویری و ستاره‌ها", settings.effectsEnabled, onToggleEffects)
