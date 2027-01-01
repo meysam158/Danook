@@ -202,42 +202,7 @@ fun ParentAreaScreen(
             }
         }
 
-        // Voice engine & local neural cache status banner
-        item {
-            val isHealthy = ttsStatus == TtsStatus.PERSIAN_READY || ttsStatus == TtsStatus.NEURAL_AND_DEVICE_READY
-            Surface(
-                modifier = Modifier.fillMaxWidth(),
-                shape = RoundedCornerShape(20.dp),
-                color = if (isHealthy) Color(0xFFE3FCEF) else DanookYellowSoft,
-                border = BorderStroke(2.dp, if (isHealthy) DanookGreen else DanookOrange)
-            ) {
-                Row(modifier = Modifier.padding(14.dp), verticalAlignment = Alignment.CenterVertically) {
-                    Icon(
-                        Icons.Rounded.RecordVoiceOver,
-                        contentDescription = null,
-                        tint = if (isHealthy) DanookGreen else DanookOrange
-                    )
-                    Spacer(Modifier.width(10.dp))
-                    Text(
-                        text = buildString {
-                            if (settings.neuralVoiceEnabled) {
-                                append("صدای طبیعی خانم معلم دانا فعال است. ")
-                            } else {
-                                append("صدای هوشمند خاموش است؛ از گوینده فارسی گوشی استفاده می‌شود. ")
-                            }
-                            if (!isHealthy) {
-                                append("موتور گوینده فارسی آفلاین (TTS) روی دستگاه آماده نیست. ")
-                            }
-                            append("فایل‌های صوتی ذخیره‌شده در حافظه: ${cachedVoiceCount.toPersianDigits()} مورد.")
-                        },
-                        style = MaterialTheme.typography.bodySmall,
-                        color = InkDark
-                    )
-                }
-            }
-        }
-
-        // Progress Report Card
+                // Progress Report Card
         item {
             Surface(
                 modifier = Modifier.fillMaxWidth(),
