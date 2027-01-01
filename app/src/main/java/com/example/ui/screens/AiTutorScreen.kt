@@ -146,7 +146,7 @@ fun AiTutorScreen(
                     Column {
                         Text("خانم معلم دانا", style = MaterialTheme.typography.headlineMedium, color = DanookPurple)
                         Text(
-                            "دستیار هوشمند ${(profile?.grade ?: 1).toPersianGradeTitle()} • صدای طبیعی",
+                            "دستیار هوشمند ${(profile?.grade ?: 1).toPersianGradeTitle()}",
                             style = MaterialTheme.typography.labelSmall,
                             color = InkMuted
                         )
@@ -281,7 +281,7 @@ fun AiTutorScreen(
                                 verticalAlignment = Alignment.CenterVertically
                             ) {
                                 Text("تمرین هوشمند جدید", style = MaterialTheme.typography.headlineMedium, color = DanookPurple)
-                                IconButton(onClick = { audioManager.speak(pq.question) }) {
+                                if (false) IconButton(onClick = {}) {
                                     Icon(Icons.Rounded.VolumeUp, contentDescription = "بخوان", tint = DanookTurquoiseDark)
                                 }
                             }
