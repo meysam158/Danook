@@ -252,7 +252,7 @@ fun CelebrationOverlay(
     isFullConfetti: Boolean = true,
     modifier: Modifier = Modifier
 ) {
-    if (!enabled || triggerKey <= 0) return
+    if (!enabled || triggerKey <= 0 || com.example.ui.theme.LocalSeniorMode.current) return
 
     val progress = remember(triggerKey) { Animatable(0f) }
     val particles = remember(triggerKey, isFullConfetti) {
