@@ -1,5 +1,7 @@
 package com.example.ui.screens
 
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -101,7 +103,8 @@ fun ParentAreaScreen(
             modifier = Modifier
                 .fillMaxSize()
                 .background(CreamBackground)
-                .padding(24.dp),
+                .verticalScroll(rememberScrollState())
+                .padding(16.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.Center
         ) {
@@ -199,42 +202,7 @@ fun ParentAreaScreen(
             }
         }
 
-        // Voice engine & local neural cache status banner
-        item {
-            val isHealthy = ttsStatus == TtsStatus.PERSIAN_READY || ttsStatus == TtsStatus.NEURAL_AND_DEVICE_READY
-            Surface(
-                modifier = Modifier.fillMaxWidth(),
-                shape = RoundedCornerShape(20.dp),
-                color = if (isHealthy) Color(0xFFE3FCEF) else DanookYellowSoft,
-                border = BorderStroke(2.dp, if (isHealthy) DanookGreen else DanookOrange)
-            ) {
-                Row(modifier = Modifier.padding(14.dp), verticalAlignment = Alignment.CenterVertically) {
-                    Icon(
-                        Icons.Rounded.RecordVoiceOver,
-                        contentDescription = null,
-                        tint = if (isHealthy) DanookGreen else DanookOrange
-                    )
-                    Spacer(Modifier.width(10.dp))
-                    Text(
-                        text = buildString {
-                            if (settings.neuralVoiceEnabled) {
-                                append("صدای طبیعی خانم معلم دانا فعال است. ")
-                            } else {
-                                append("صدای هوشمند خاموش است؛ از گوینده فارسی گوشی استفاده می‌شود. ")
-                            }
-                            if (!isHealthy) {
-                                append("موتور گوینده فارسی آفلاین (TTS) روی دستگاه آماده نیست. ")
-                            }
-                            append("فایل‌های صوتی ذخیره‌شده در حافظه: ${cachedVoiceCount.toPersianDigits()} مورد.")
-                        },
-                        style = MaterialTheme.typography.bodySmall,
-                        color = InkDark
-                    )
-                }
-            }
-        }
-
-        // Progress Report Card
+                // Progress Report Card
         item {
             Surface(
                 modifier = Modifier.fillMaxWidth(),
@@ -337,7 +305,7 @@ fun ParentAreaScreen(
             ) {
                 Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     Text("تنظیمات صدا و جلوه‌ها", style = MaterialTheme.typography.titleMedium, color = InkDark)
-                    SettingToggleRow("صدای طبیعی خانم معلم (هوشمند)", settings.neuralVoiceEnabled, onToggleNeuralVoice)
+                    
                     SettingToggleRow("موسیقی و افکت‌های صوتی", settings.soundEnabled, onToggleSound)
                     SettingToggleRow("لرزش ملایم (هپتیک)", settings.hapticsEnabled, onToggleHaptics)
                     SettingToggleRow("جلوه‌های تصویری و ستاره‌ها", settings.effectsEnabled, onToggleEffects)

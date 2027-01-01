@@ -410,18 +410,7 @@ fun ListenAndChooseGame(
         GameInstructionHeader(config, callbacks)
 
         // Extra-big replay button
-        TactileButton(
-            onClick = { callbacks.onSpeak(config.targetValue.ifBlank { config.instruction }, config.audioId) },
-            backgroundColor = DanookTurquoise,
-            borderColor = DanookTurquoiseDark,
-            minHeight = 68.dp,
-            modifier = Modifier.fillMaxWidth(0.75f),
-            testTag = "big_replay_audio"
-        ) {
-            Icon(Icons.Rounded.VolumeUp, contentDescription = null, modifier = Modifier.size(30.dp))
-            Spacer(Modifier.width(10.dp))
-            Text("دوباره گوش بده", style = MaterialTheme.typography.headlineMedium)
-        }
+        Text(config.targetValue.ifBlank { config.instruction }, style = MaterialTheme.typography.headlineLarge)
 
         Row(
             modifier = Modifier.fillMaxWidth(),
