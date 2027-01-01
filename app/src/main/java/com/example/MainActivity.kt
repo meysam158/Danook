@@ -73,8 +73,10 @@ class MainActivity : ComponentActivity() {
 
         enableEdgeToEdge()
         setContent {
-            DanookTheme {
-                DanookApp()
+            val vm: DanookViewModel = viewModel()
+            val grade by vm.selectedGrade.collectAsStateWithLifecycle()
+            DanookTheme(senior = grade >= 4) {
+                DanookApp(vm)
             }
         }
     }
@@ -143,7 +145,8 @@ private fun DanookApp(vm: DanookViewModel = viewModel()) {
             val (subjId, level) = activeLevel!!
             LevelFlowScreen(
                 subjectId = subjId,
-                level = level,
+                // Grades 4-6 play at most two games, then the final challenge.
+                level = if (selectedGrade >= 4) level.copy(miniGames = level.miniGames.takeLast(2)) else level,
                 profile = activeProfile,
                 audioManager = vm.audioManager,
                 hapticHelper = vm.hapticHelper,
