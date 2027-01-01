@@ -11,6 +11,9 @@ import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 
+/** True for grades 4-6: calmer colours, no mascot or confetti, fewer games. */
+val LocalSeniorMode = androidx.compose.runtime.staticCompositionLocalOf { false }
+
 private val DanookColorScheme = lightColorScheme(
     primary = DanookPink,
     onPrimary = Color.White,
@@ -33,6 +36,25 @@ private val DanookColorScheme = lightColorScheme(
     outline = SoftBorder
 )
 
+private val SeniorColorScheme = DanookColorScheme.copy(
+    primary = Color(0xFF2F4B7C),
+    primaryContainer = Color(0xFFDCE4F2),
+    onPrimaryContainer = Color(0xFF17294A),
+    secondary = Color(0xFF2E6F73),
+    secondaryContainer = Color(0xFFD7EAEA),
+    onSecondaryContainer = Color(0xFF123B3E),
+    background = Color(0xFFF5F6F8),
+    surface = Color.White,
+    surfaceVariant = Color(0xFFE9ECF2)
+)
+
+private val SeniorShapes = Shapes(
+    small = RoundedCornerShape(8.dp),
+    medium = RoundedCornerShape(12.dp),
+    large = RoundedCornerShape(16.dp),
+    extraLarge = RoundedCornerShape(20.dp)
+)
+
 val DanookShapes = Shapes(
     small = RoundedCornerShape(14.dp),
     medium = RoundedCornerShape(20.dp),
@@ -42,14 +64,15 @@ val DanookShapes = Shapes(
 
 @Composable
 fun DanookTheme(
+    senior: Boolean = false,
     content: @Composable () -> Unit
 ) {
     // Strictly enforce Right-to-Left (Persian) layout direction at root level
-    CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Rtl) {
+    CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Rtl, LocalSeniorMode provides senior) {
         MaterialTheme(
-            colorScheme = DanookColorScheme,
+            colorScheme = if (senior) SeniorColorScheme else DanookColorScheme,
             typography = DanookTypography,
-            shapes = DanookShapes,
+            shapes = if (senior) SeniorShapes else DanookShapes,
             content = content
         )
     }

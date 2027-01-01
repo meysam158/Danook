@@ -111,6 +111,8 @@ fun DanookMascot(
     size: Dp = 140.dp,
     modifier: Modifier = Modifier
 ) {
+    if (com.example.ui.theme.LocalSeniorMode.current) return
+
     val infinite = rememberInfiniteTransition(label = "danook_anim")
 
     val breath by infinite.animateFloat(
