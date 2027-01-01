@@ -159,6 +159,7 @@ fun ListenButton(
     label: String = "گوش کن",
     modifier: Modifier = Modifier
 ) {
+    return // narration removed
     Surface(
         onClick = onClick,
         modifier = modifier
