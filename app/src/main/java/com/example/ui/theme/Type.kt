@@ -32,32 +32,32 @@ val LalezarFontFamily = FontFamily(
 
 val DanookTypography = Typography(
     displayLarge = TextStyle(
-        fontFamily = LalezarFontFamily,
-        fontWeight = FontWeight.Normal,
-        fontSize = 44.sp,
+        fontFamily = VazirmatnFontFamily,
+        fontWeight = FontWeight.Bold,
+        fontSize = 34.sp,
         lineHeight = 56.sp
     ),
     displayMedium = TextStyle(
-        fontFamily = LalezarFontFamily,
-        fontWeight = FontWeight.Normal,
+        fontFamily = VazirmatnFontFamily,
+        fontWeight = FontWeight.Bold,
         fontSize = 34.sp,
         lineHeight = 44.sp
     ),
     displaySmall = TextStyle(
-        fontFamily = LalezarFontFamily,
-        fontWeight = FontWeight.Normal,
+        fontFamily = VazirmatnFontFamily,
+        fontWeight = FontWeight.Bold,
         fontSize = 28.sp,
         lineHeight = 36.sp
     ),
     headlineLarge = TextStyle(
-        fontFamily = LalezarFontFamily,
-        fontWeight = FontWeight.Normal,
+        fontFamily = VazirmatnFontFamily,
+        fontWeight = FontWeight.Bold,
         fontSize = 26.sp,
         lineHeight = 34.sp
     ),
     headlineMedium = TextStyle(
-        fontFamily = LalezarFontFamily,
-        fontWeight = FontWeight.Normal,
+        fontFamily = VazirmatnFontFamily,
+        fontWeight = FontWeight.Bold,
         fontSize = 22.sp,
         lineHeight = 30.sp
     ),
@@ -98,7 +98,7 @@ val DanookTypography = Typography(
         lineHeight = 20.sp
     ),
     labelLarge = TextStyle(
-        fontFamily = LalezarFontFamily,
+        fontFamily = VazirmatnFontFamily,
         fontWeight = FontWeight.Normal,
         fontSize = 20.sp,
         lineHeight = 26.sp

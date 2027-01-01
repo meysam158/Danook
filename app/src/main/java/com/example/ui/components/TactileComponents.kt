@@ -80,8 +80,8 @@ fun TactileButton(
     borderColor: Color = DanookPinkDark,
     contentColor: Color = Color.White,
     minHeight: Dp = 60.dp,
-    cornerRadius: Dp = 22.dp,
-    depth: Dp = 5.dp,
+    cornerRadius: Dp = 16.dp,
+    depth: Dp = 2.dp,
     testTag: String? = null,
     content: @Composable RowScope.() -> Unit
 ) {

@@ -3,34 +3,34 @@ package com.example.ui.theme
 import androidx.compose.ui.graphics.Color
 
 // Core Brand Palette — Vibrant, joyful, child-friendly pastel-bright
-val DanookPink = Color(0xFFFF5C8D)
-val DanookPinkLight = Color(0xFFFF9EBB)
-val DanookPinkDark = Color(0xFFD93B6B)
-val DanookPinkSoft = Color(0xFFFFE6EE)
+val DanookPink = Color(0xFFE0607E)
+val DanookPinkLight = Color(0xFFEE9DB0)
+val DanookPinkDark = Color(0xFFB84560)
+val DanookPinkSoft = Color(0xFFFCEBEF)
 
-val DanookTurquoise = Color(0xFF00C4B4)
-val DanookTurquoiseLight = Color(0xFF66E3D8)
-val DanookTurquoiseDark = Color(0xFF009689)
-val DanookTurquoiseSoft = Color(0xFFE0FBF8)
+val DanookTurquoise = Color(0xFF1F9E93)
+val DanookTurquoiseLight = Color(0xFF7CC8C1)
+val DanookTurquoiseDark = Color(0xFF14766E)
+val DanookTurquoiseSoft = Color(0xFFE6F4F2)
 
-val DanookYellow = Color(0xFFFFD166)
-val DanookYellowLight = Color(0xFFFFE5A3)
-val DanookYellowDark = Color(0xFFE0A82E)
-val DanookYellowSoft = Color(0xFFFFF7E0)
+val DanookYellow = Color(0xFFF2B84B)
+val DanookYellowLight = Color(0xFFF8D892)
+val DanookYellowDark = Color(0xFFC99130)
+val DanookYellowSoft = Color(0xFFFDF4E1)
 
-val DanookPurple = Color(0xFF9B5DE5)
-val DanookPurpleLight = Color(0xFFC7A3F4)
-val DanookPurpleDark = Color(0xFF7235BE)
-val DanookPurpleSoft = Color(0xFFF3EBFE)
+val DanookPurple = Color(0xFF5B5BD6)
+val DanookPurpleLight = Color(0xFFA5A5EA)
+val DanookPurpleDark = Color(0xFF4141A8)
+val DanookPurpleSoft = Color(0xFFEEEEFB)
 
-val DanookOrange = Color(0xFFFF8C42)
-val DanookOrangeDark = Color(0xFFD9661E)
-val DanookGreen = Color(0xFF38C976)
-val DanookGreenDark = Color(0xFF219E57)
-val DanookGreenSoft = Color(0xFFE3FCEF)
-val DanookBlue = Color(0xFF3B9EFF)
-val DanookBlueDark = Color(0xFF1F74CC)
-val DanookBlueSoft = Color(0xFFE5F2FF)
+val DanookOrange = Color(0xFFE8833A)
+val DanookOrangeDark = Color(0xFFBC6424)
+val DanookGreen = Color(0xFF2FA66A)
+val DanookGreenDark = Color(0xFF217A4D)
+val DanookGreenSoft = Color(0xFFE7F5ED)
+val DanookBlue = Color(0xFF3B82D6)
+val DanookBlueDark = Color(0xFF2862A6)
+val DanookBlueSoft = Color(0xFFE8F1FB)
 
 // Subject Theme Colors
 val SubjectFarsiColor = DanookPink
@@ -43,20 +43,20 @@ val SubjectQuranColor = DanookPurple
 val SubjectQuranDark = DanookPurpleDark
 
 // Neutral Warm Surfaces
-val CreamBackground = Color(0xFFFFFAF2)
+val CreamBackground = Color(0xFFF7F7FB)
 val WarmWhite = Color(0xFFFFFFFF)
-val SoftBorder = Color(0xFFEDE2D2)
-val InkDark = Color(0xFF2D2538)
-val InkMuted = Color(0xFF6F657A)
+val SoftBorder = Color(0xFFE6E6EF)
+val InkDark = Color(0xFF1F2233)
+val InkMuted = Color(0xFF626780)
 val LockedGray = Color(0xFFCBC4D4)
 val LockedGrayDark = Color(0xFF9E96AA)
 
 // Sky / Map Gradients
-val SkyTop = Color(0xFFDDF7FF)
-val SkyBottom = Color(0xFFFFF6E5)
-val MeadowGreen = Color(0xFFC8F3C2)
-val MeadowPath = Color(0xFFFFE9B8)
-val MeadowPathBorder = Color(0xFFF0C878)
+val SkyTop = Color(0xFFE9EEFB)
+val SkyBottom = Color(0xFFF7F7FB)
+val MeadowGreen = Color(0xFFDCEFE2)
+val MeadowPath = Color(0xFFEFE7D4)
+val MeadowPathBorder = Color(0xFFDCCFAE)
 
 // Room Theme Colors
 val RoomBgSunny = Color(0xFFFFF3CC)
