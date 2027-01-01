@@ -362,22 +362,7 @@ fun AiTutorScreen(
                                 style = MaterialTheme.typography.bodyMedium,
                                 color = InkDark
                             )
-                            if (!msg.isUser) {
-                                Surface(
-                                    onClick = { audioManager.speak(msg.text) },
-                                    shape = RoundedCornerShape(12.dp),
-                                    color = DanookTurquoiseSoft
-                                ) {
-                                    Row(
-                                        modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp),
-                                        verticalAlignment = Alignment.CenterVertically
-                                    ) {
-                                        Icon(Icons.Rounded.VolumeUp, contentDescription = null, tint = DanookTurquoiseDark, modifier = Modifier.size(16.dp))
-                                        Spacer(Modifier.width(4.dp))
-                                        Text("گوش کن با صدای خانم معلم", style = MaterialTheme.typography.labelSmall, color = DanookTurquoiseDark)
-                                    }
-                                }
-                            }
+                            
                         }
                     }
                 }
