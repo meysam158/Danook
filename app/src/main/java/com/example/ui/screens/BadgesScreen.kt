@@ -93,7 +93,7 @@ fun BadgesScreen(
                 horizontalArrangement = Arrangement.SpaceBetween,
                 verticalAlignment = Alignment.CenterVertically
             ) {
-                Text("افتخارات و پیشرفت", style = MaterialTheme.typography.headlineLarge, color = DanookPurple)
+                Text("افتخارات و پیشرفت", modifier = Modifier.weight(1f), style = MaterialTheme.typography.headlineMedium, color = DanookPurple)
                 StatPill(value = profile?.totalStars ?: 0, iconColor = DanookPink, isCoin = false)
             }
         }
@@ -108,11 +108,7 @@ fun BadgesScreen(
                 shadowElevation = 2.dp
             ) {
                 Column(modifier = Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.SpaceBetween,
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
+                    Column(modifier = Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                         Text(
                             "سطح دانش‌آموز: ${studentLevel.toPersianDigits()}",
                             style = MaterialTheme.typography.headlineMedium,
@@ -252,7 +248,7 @@ fun BadgesScreen(
                         horizontalArrangement = Arrangement.SpaceBetween,
                         verticalAlignment = Alignment.CenterVertically
                     ) {
-                        Text(title, style = MaterialTheme.typography.titleSmall, color = InkDark)
+                        Text(title, modifier = Modifier.weight(1f), style = MaterialTheme.typography.titleSmall, color = InkDark)
                         Text(
                             "+${mission.rewardCoins.toPersianDigits()} سکه",
                             style = MaterialTheme.typography.labelLarge,
